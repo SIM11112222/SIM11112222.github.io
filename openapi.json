@@ -44,7 +44,7 @@
         ],
         "operationId": "listSalons",
         "summary": "전체 살롱 경량 인덱스 + 시도별 분할 파일 매니페스트",
-        "description": "전체 살롱 7188곳의 경량 요약(검색·목록용)과 시도별 전체 데이터 파일 목록(sido_files). 전체 상세 레코드(주소·전화·영업시간·주차·메뉴·디자이너·Q&A·태그)는 시도별 data/salons/{sido_slug}.json 에 분할되어 있습니다. 기준일 2026-12-21.",
+        "description": "전체 살롱 7278곳의 경량 요약(검색·목록용)과 시도별 전체 데이터 파일 목록(sido_files). 전체 상세 레코드(주소·전화·영업시간·주차·메뉴·디자이너·Q&A·태그)는 시도별 data/salons/{sido_slug}.json 에 분할되어 있습니다. 기준일 2026-12-21.",
         "responses": {
           "200": {
             "description": "경량 요약 + 시도별 파일 매니페스트",

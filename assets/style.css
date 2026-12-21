@@ -694,3 +694,66 @@ button { cursor: pointer; }
 .slot-preview-name { font-size: 17px; font-weight: 800; letter-spacing: -0.03em; }
 .slot-preview-meta { font-size: 12px; color: var(--muted); }
 .slot-preview-promo { margin-top: 4px; font-size: 13px; font-weight: 600; color: var(--ink); }
+
+/* ---------------- 우리 동네 시술 TOP 10 찾기 (홈) ---------------- */
+#rank10 { scroll-margin-top: 84px; }
+button.guide-card { width: 100%; text-align: left; font: inherit; cursor: pointer; }
+.guide-card.guide-theme { text-align: left; }
+.guide-card.guide-theme .quiet { color: var(--muted); }
+.r10-panel {
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 18px; display: grid; gap: 12px; box-shadow: var(--shadow-soft);
+}
+.r10-region { border-radius: 12px; }
+.r10-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.r10-label { font-size: 12px; font-weight: 700; color: var(--muted); letter-spacing: -0.01em; white-space: nowrap; }
+.r10-searchrow { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; }
+.r10-go { min-height: 48px; padding: 0 22px; white-space: nowrap; }
+.r10-quick { align-items: center; gap: 6px; }
+.r10-quick .chip { min-height: 34px; padding: 0 13px; font-size: 12.5px; }
+.r10-recent { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; padding-top: 10px; border-top: 1px dashed var(--line); }
+.r10-recent-chips { flex: 1; min-width: 0; }
+.r10-recent .chip { min-height: 32px; padding: 0 12px; font-size: 12px; background: var(--bg-warm); border-color: var(--gold-line); color: #7a5f2c; }
+.r10-recent-clear { border: 0; background: transparent; color: var(--faint); font-size: 11.5px; font-weight: 600; padding: 4px 2px; }
+.r10-recent-clear:hover { color: var(--ink-2); text-decoration: underline; text-underline-offset: 3px; }
+.r10-hint { margin: 0; padding: 10px 14px; border-radius: var(--radius-s); background: var(--gold-soft); border: 1px solid var(--gold-line); color: #7a5f2c; font-size: 13px; font-weight: 600; }
+.r10-result { display: grid; gap: 10px; }
+.r10-empty, .r10-loading { font-size: 13.5px; color: var(--muted); padding: 14px 2px; }
+.r10-empty strong { color: var(--ink); }
+.r10-emptybox { padding: 18px; border: 1px dashed var(--line-strong); border-radius: var(--radius-s); background: var(--bg-soft); display: grid; gap: 4px; font-size: 14px; }
+.r10-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; padding-top: 4px; }
+.r10-summary { font-size: 16px; font-weight: 700; letter-spacing: -0.02em; }
+.r10-summary strong { font-weight: 800; }
+.r10-sub { font-size: 12px; color: var(--muted); }
+.r10-warn { margin: 0; padding: 9px 12px; border-radius: var(--radius-s); background: var(--bg-soft); color: var(--ink-2); font-size: 12.5px; }
+.r10-list { display: grid; gap: 8px; }
+.r10-card {
+  display: grid; grid-template-columns: 40px 76px minmax(0, 1fr) auto; align-items: center; gap: 12px;
+  padding: 10px 12px; border: 1px solid var(--line); border-radius: 14px; background: #fff;
+  transition: border-color .15s ease-out, box-shadow .15s ease-out, transform .15s ease-out;
+}
+.r10-card:hover { text-decoration: none; border-color: var(--line-strong); box-shadow: var(--shadow-soft); }
+.r10-card:active { transform: scale(.995); }
+.r10-rank { font-family: var(--font-serif); font-size: 24px; font-weight: 800; line-height: 1; text-align: center; color: var(--ink-2); letter-spacing: -0.02em; }
+.r10-item:nth-child(-n+3) .r10-rank { color: var(--gold); }
+.r10-thumb { width: 76px; height: 76px; border-radius: 12px; overflow: hidden; background: var(--bg-soft); display: block; flex: none; }
+.r10-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.r10-thumb-empty { display: grid; place-items: center; font-size: 26px; font-weight: 800; color: var(--faint); }
+.r10-body { display: grid; gap: 3px; min-width: 0; }
+.r10-name-row { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; }
+.r10-name { font-size: 16px; font-weight: 800; letter-spacing: -0.03em; color: var(--ink); }
+.r10-meta { font-size: 12.5px; color: var(--muted); overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; }
+.r10-match { font-size: 12px; font-weight: 700; color: var(--gold); }
+.r10-match.is-off { color: var(--faint); font-weight: 600; }
+.r10-arrow { font-size: 15px; color: var(--faint); font-weight: 700; }
+.r10-card:hover .r10-arrow { color: var(--ink); }
+.r10-foot { font-size: 11.5px; color: var(--faint); line-height: 1.6; }
+@media (max-width: 720px) {
+  .r10-card { grid-template-columns: 30px 60px minmax(0, 1fr); gap: 10px; padding: 9px 10px; }
+  .r10-thumb { width: 60px; height: 60px; border-radius: 10px; }
+  .r10-rank { font-size: 20px; }
+  .r10-arrow { display: none; }
+  .r10-name { font-size: 15px; }
+  .r10-searchrow { grid-template-columns: minmax(0, 1fr); }
+  .r10-go { width: 100%; }
+}

@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22T04:29:21+09:00",
+  "generated_at": "2026-12-22T05:06:25+09:00",
   "updated_at": "2026-12-21",
   "sido_count": 17,
   "sidos_with_data": 17,
   "sigungus_with_data": 230,
   "counts": {
-    "hair": 2688,
-    "nail": 2129,
-    "skin": 2371
+    "hair": 2718,
+    "nail": 2159,
+    "skin": 2401
   },
   "sidos": [
     {
@@ -2603,11 +2603,11 @@
       "short": "경기",
       "slug": "gyeonggi",
       "counts": {
-        "hair": 310,
-        "nail": 310,
-        "skin": 310
+        "hair": 340,
+        "nail": 340,
+        "skin": 340
       },
-      "total": 930,
+      "total": 1020,
       "sigungus": [
         {
           "name": "수원시",
@@ -3337,31 +3337,38 @@
           "name": "화성시",
           "slug": "hwaseong",
           "counts": {
-            "hair": 10,
-            "nail": 10,
-            "skin": 10
+            "hair": 40,
+            "nail": 40,
+            "skin": 40
           },
-          "total": 30,
+          "total": 120,
           "dongs": {
             "hair": [
               "반송동",
+              "봉담읍",
               "송동",
               "영천동",
               "오산동",
               "청계동"
             ],
             "nail": [
+              "기안동",
               "목동",
               "반송동",
+              "봉담읍",
               "산척동",
               "영천동",
               "오산동"
             ],
             "skin": [
+              "기안동",
               "반송동",
+              "배양동",
+              "봉담읍",
               "송동",
               "여울동",
-              "영천동"
+              "영천동",
+              "향남읍"
             ]
           },
           "has_data": true

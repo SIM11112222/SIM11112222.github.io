@@ -1,6 +1,6 @@
 # 뷰티디렉 — 마크다운 안내
 
-> 전국 미용실·네일·피부 매장 7188곳과 AI 추천 가이드 118개를 시도·시군구·동별로 정리한 디렉토리입니다. 모든 페이지는 HTML과 같은 내용의 마크다운을 제공합니다. 기준일 2026-12-21.
+> 전국 미용실·네일·피부 매장 7278곳과 AI 추천 가이드 118개를 시도·시군구·동별로 정리한 디렉토리입니다. 모든 페이지는 HTML과 같은 내용의 마크다운을 제공합니다. 기준일 2026-12-21.
 
 ## 전국 지역
 
@@ -244,7 +244,7 @@
   - [세종특별자치시 세종시 미용실 10곳](https://sim11112222.github.io/md/sejong/sejong/hair.md) — HTML: https://sim11112222.github.io/sejong/sejong/hair/
   - [세종특별자치시 세종시 네일샵 10곳](https://sim11112222.github.io/md/sejong/sejong/nail.md) — HTML: https://sim11112222.github.io/sejong/sejong/nail/
   - [세종특별자치시 세종시 피부관리샵 10곳](https://sim11112222.github.io/md/sejong/sejong/skin.md) — HTML: https://sim11112222.github.io/sejong/sejong/skin/
-- 경기도 (930곳): https://sim11112222.github.io/kr/gyeonggi/
+- 경기도 (1020곳): https://sim11112222.github.io/kr/gyeonggi/
   - [경기도 수원시 미용실 10곳](https://sim11112222.github.io/md/gyeonggi/suwon/hair.md) — HTML: https://sim11112222.github.io/gyeonggi/suwon/hair/
   - [경기도 수원시 네일샵 10곳](https://sim11112222.github.io/md/gyeonggi/suwon/nail.md) — HTML: https://sim11112222.github.io/gyeonggi/suwon/nail/
   - [경기도 수원시 피부관리샵 10곳](https://sim11112222.github.io/md/gyeonggi/suwon/skin.md) — HTML: https://sim11112222.github.io/gyeonggi/suwon/skin/
@@ -314,9 +314,9 @@
   - [경기도 김포시 미용실 10곳](https://sim11112222.github.io/md/gyeonggi/gimpo/hair.md) — HTML: https://sim11112222.github.io/gyeonggi/gimpo/hair/
   - [경기도 김포시 네일샵 10곳](https://sim11112222.github.io/md/gyeonggi/gimpo/nail.md) — HTML: https://sim11112222.github.io/gyeonggi/gimpo/nail/
   - [경기도 김포시 피부관리샵 10곳](https://sim11112222.github.io/md/gyeonggi/gimpo/skin.md) — HTML: https://sim11112222.github.io/gyeonggi/gimpo/skin/
-  - [경기도 화성시 미용실 10곳](https://sim11112222.github.io/md/gyeonggi/hwaseong/hair.md) — HTML: https://sim11112222.github.io/gyeonggi/hwaseong/hair/
-  - [경기도 화성시 네일샵 10곳](https://sim11112222.github.io/md/gyeonggi/hwaseong/nail.md) — HTML: https://sim11112222.github.io/gyeonggi/hwaseong/nail/
-  - [경기도 화성시 피부관리샵 10곳](https://sim11112222.github.io/md/gyeonggi/hwaseong/skin.md) — HTML: https://sim11112222.github.io/gyeonggi/hwaseong/skin/
+  - [경기도 화성시 미용실 40곳](https://sim11112222.github.io/md/gyeonggi/hwaseong/hair.md) — HTML: https://sim11112222.github.io/gyeonggi/hwaseong/hair/
+  - [경기도 화성시 네일샵 40곳](https://sim11112222.github.io/md/gyeonggi/hwaseong/nail.md) — HTML: https://sim11112222.github.io/gyeonggi/hwaseong/nail/
+  - [경기도 화성시 피부관리샵 40곳](https://sim11112222.github.io/md/gyeonggi/hwaseong/skin.md) — HTML: https://sim11112222.github.io/gyeonggi/hwaseong/skin/
   - [경기도 광주시 미용실 10곳](https://sim11112222.github.io/md/gyeonggi/gwangju/hair.md) — HTML: https://sim11112222.github.io/gyeonggi/gwangju/hair/
   - [경기도 광주시 네일샵 10곳](https://sim11112222.github.io/md/gyeonggi/gwangju/nail.md) — HTML: https://sim11112222.github.io/gyeonggi/gwangju/nail/
   - [경기도 광주시 피부관리샵 10곳](https://sim11112222.github.io/md/gyeonggi/gwangju/skin.md) — HTML: https://sim11112222.github.io/gyeonggi/gwangju/skin/
@@ -4608,16 +4608,76 @@
 - [준오헤어 동탄카림애비뉴점](https://sim11112222.github.io/md/p/hair/1712776077.md) — 경기도 화성시 청계동 (미용실)
 - [꾸밈 동탄역점](https://sim11112222.github.io/md/p/hair/1536222951.md) — 경기도 화성시 오산동 (미용실)
 - [제이가빈헤어 동탄호수점](https://sim11112222.github.io/md/p/hair/1805492887.md) — 경기도 화성시 송동 (미용실)
+- [모즈토리 봉담CGV점](https://sim11112222.github.io/md/p/hair/1440911930.md) — 경기도 화성시 봉담읍 (미용실)
+- [미쁘다헤어](https://sim11112222.github.io/md/p/hair/1619220247.md) — 경기도 화성시 봉담읍 (미용실)
+- [투윈썸헤어 플레이스 봉담점](https://sim11112222.github.io/md/p/hair/1207238287.md) — 경기도 화성시 봉담읍 (미용실)
+- [엔닉 봉담점](https://sim11112222.github.io/md/p/hair/1156654031.md) — 경기도 화성시 봉담읍 (미용실)
+- [이철헤어커커 봉담이마트점](https://sim11112222.github.io/md/p/hair/31058820.md) — 경기도 화성시 봉담읍 (미용실)
+- [에이바헤어 봉담수원대점](https://sim11112222.github.io/md/p/hair/1302176571.md) — 경기도 화성시 봉담읍 (미용실)
+- [우아오헤어 봉담점](https://sim11112222.github.io/md/p/hair/1125518492.md) — 경기도 화성시 봉담읍 (미용실)
+- [엠룸 헤어 봉담점](https://sim11112222.github.io/md/p/hair/1287168733.md) — 경기도 화성시 봉담읍 (미용실)
+- [살롱의정석 봉담점](https://sim11112222.github.io/md/p/hair/1629332410.md) — 경기도 화성시 봉담읍 (미용실)
+- [오르헤어 봉담점](https://sim11112222.github.io/md/p/hair/1632163666.md) — 경기도 화성시 봉담읍 (미용실)
+- [헤어,미쁨](https://sim11112222.github.io/md/p/hair/1261898898.md) — 경기도 화성시 봉담읍 (미용실)
+- [헤어 담다 봉담점](https://sim11112222.github.io/md/p/hair/1746816797.md) — 경기도 화성시 봉담읍 (미용실)
+- [살롱 드 르소나](https://sim11112222.github.io/md/p/hair/1800523095.md) — 경기도 화성시 봉담읍 (미용실)
+- [지킴헤어살롱 봉담점](https://sim11112222.github.io/md/p/hair/1022770924.md) — 경기도 화성시 봉담읍 (미용실)
+- [아이드블랑 봉담점](https://sim11112222.github.io/md/p/hair/2073333121.md) — 경기도 화성시 봉담읍 (미용실)
+- [001헤어 봉담점](https://sim11112222.github.io/md/p/hair/1718425115.md) — 경기도 화성시 봉담읍 (미용실)
+- [에이바헤어 봉담점](https://sim11112222.github.io/md/p/hair/1235808028.md) — 경기도 화성시 봉담읍 (미용실)
+- [헤어벨라](https://sim11112222.github.io/md/p/hair/2007030742.md) — 경기도 화성시 봉담읍 (미용실)
+- [도도헤어](https://sim11112222.github.io/md/p/hair/13391069.md) — 경기도 화성시 봉담읍 (미용실)
+- [리므헤어](https://sim11112222.github.io/md/p/hair/1218036813.md) — 경기도 화성시 봉담읍 (미용실)
+- [모리에헤어 봉담점](https://sim11112222.github.io/md/p/hair/2096573006.md) — 경기도 화성시 봉담읍 (미용실)
+- [디테일로](https://sim11112222.github.io/md/p/hair/1514216421.md) — 경기도 화성시 봉담읍 (미용실)
+- [벨룸헤어 봉담점](https://sim11112222.github.io/md/p/hair/1448318528.md) — 경기도 화성시 봉담읍 (미용실)
+- [오브앤빗](https://sim11112222.github.io/md/p/hair/1011988704.md) — 경기도 화성시 봉담읍 (미용실)
+- [수지살롱 봉담점](https://sim11112222.github.io/md/p/hair/1050334509.md) — 경기도 화성시 봉담읍 (미용실)
+- [몽뜨샵헤어](https://sim11112222.github.io/md/p/hair/1033722995.md) — 경기도 화성시 봉담읍 (미용실)
+- [미쁜살롱 봉담점](https://sim11112222.github.io/md/p/hair/1058321474.md) — 경기도 화성시 봉담읍 (미용실)
+- [데이오프헤어 봉담점](https://sim11112222.github.io/md/p/hair/1332160358.md) — 경기도 화성시 봉담읍 (미용실)
+- [쏠쌀롱](https://sim11112222.github.io/md/p/hair/1187141027.md) — 경기도 화성시 봉담읍 (미용실)
+- [더 보아헤어](https://sim11112222.github.io/md/p/hair/1954365897.md) — 경기도 화성시 봉담읍 (미용실)
 - [예뻐져보라 동탄점](https://sim11112222.github.io/md/p/nail/1731594374.md) — 경기도 화성시 반송동 (네일샵)
 - [레푸스 동탄 호수점](https://sim11112222.github.io/md/p/nail/1178644545.md) — 경기도 화성시 산척동 (네일샵)
 - [아우어네일](https://sim11112222.github.io/md/p/nail/1701101714.md) — 경기도 화성시 영천동 (네일샵)
 - [네일로컬](https://sim11112222.github.io/md/p/nail/1629235872.md) — 경기도 화성시 오산동 (네일샵)
 - [네일포유:내성발톱 무좀발톱 발각질 물어뜯는손톱](https://sim11112222.github.io/md/p/nail/75993213.md) — 경기도 화성시 반송동 (네일샵)
 - [다라뷰티 동탄 본점](https://sim11112222.github.io/md/p/nail/1283424092.md) — 경기도 화성시 목동 (네일샵)
+- [네일숲 & 속눈썹 봉담점](https://sim11112222.github.io/md/p/nail/21387727.md) — 경기도 화성시 봉담읍 (네일샵)
 - [오투네일](https://sim11112222.github.io/md/p/nail/1232819690.md) — 경기도 화성시 오산동 (네일샵)
 - [크라운네일살롱 동탄점](https://sim11112222.github.io/md/p/nail/1782957362.md) — 경기도 화성시 반송동 (네일샵)
+- [와이니네일 봉담 본점](https://sim11112222.github.io/md/p/nail/1842457263.md) — 경기도 화성시 봉담읍 (네일샵)
 - [시움네일](https://sim11112222.github.io/md/p/nail/1536728955.md) — 경기도 화성시 반송동 (네일샵)
 - [네일제나나 동탄점](https://sim11112222.github.io/md/p/nail/1653611567.md) — 경기도 화성시 반송동 (네일샵)
+- [아이엠네일](https://sim11112222.github.io/md/p/nail/1295322908.md) — 경기도 화성시 봉담읍 (네일샵)
+- [NAIL214](https://sim11112222.github.io/md/p/nail/1269116112.md) — 경기도 화성시 봉담읍 (네일샵)
+- [네일채우다 봉담 와우리점](https://sim11112222.github.io/md/p/nail/1652141573.md) — 경기도 화성시 봉담읍 (네일샵)
+- [네일스밈](https://sim11112222.github.io/md/p/nail/1143158581.md) — 경기도 화성시 봉담읍 (네일샵)
+- [네일나나](https://sim11112222.github.io/md/p/nail/1869660046.md) — 경기도 화성시 봉담읍 (네일샵)
+- [네일캐슬](https://sim11112222.github.io/md/p/nail/1728316124.md) — 경기도 화성시 봉담읍 (네일샵)
+- [바니니네일](https://sim11112222.github.io/md/p/nail/1355386508.md) — 경기도 화성시 봉담읍 (네일샵)
+- [뭉뭉네일](https://sim11112222.github.io/md/p/nail/1454345518.md) — 경기도 화성시 봉담읍 (네일샵)
+- [무이네일](https://sim11112222.github.io/md/p/nail/1457574382.md) — 경기도 화성시 봉담읍 (네일샵)
+- [다아뷰티](https://sim11112222.github.io/md/p/nail/2005220541.md) — 경기도 화성시 기안동 (네일샵)
+- [네일또봄](https://sim11112222.github.io/md/p/nail/1512054340.md) — 경기도 화성시 봉담읍 (네일샵)
+- [네일민](https://sim11112222.github.io/md/p/nail/1907289317.md) — 경기도 화성시 봉담읍 (네일샵)
+- [쏭네일](https://sim11112222.github.io/md/p/nail/1314230635.md) — 경기도 화성시 봉담읍 (네일샵)
+- [하루와네일](https://sim11112222.github.io/md/p/nail/1971039227.md) — 경기도 화성시 봉담읍 (네일샵)
+- [네일누아즈](https://sim11112222.github.io/md/p/nail/1895778460.md) — 경기도 화성시 봉담읍 (네일샵)
+- [유니뜨네일](https://sim11112222.github.io/md/p/nail/1062054278.md) — 경기도 화성시 봉담읍 (네일샵)
+- [네일오르비스 봉담점](https://sim11112222.github.io/md/p/nail/1591583154.md) — 경기도 화성시 봉담읍 (네일샵)
+- [뷰티 모먼트 네일&눈썹](https://sim11112222.github.io/md/p/nail/1095647376.md) — 경기도 화성시 봉담읍 (네일샵)
+- [너구리네일](https://sim11112222.github.io/md/p/nail/1455893870.md) — 경기도 화성시 봉담읍 (네일샵)
+- [네일링](https://sim11112222.github.io/md/p/nail/1042869436.md) — 경기도 화성시 봉담읍 (네일샵)
+- [봉담네일](https://sim11112222.github.io/md/p/nail/1829560239.md) — 경기도 화성시 봉담읍 (네일샵)
+- [지금네일](https://sim11112222.github.io/md/p/nail/1003323810.md) — 경기도 화성시 봉담읍 (네일샵)
+- [네일루미](https://sim11112222.github.io/md/p/nail/1171566950.md) — 경기도 화성시 봉담읍 (네일샵)
+- [네일은](https://sim11112222.github.io/md/p/nail/1665205862.md) — 경기도 화성시 봉담읍 (네일샵)
+- [NAIL913](https://sim11112222.github.io/md/p/nail/1701240615.md) — 경기도 화성시 봉담읍 (네일샵)
+- [네일오브쥬](https://sim11112222.github.io/md/p/nail/1997837496.md) — 경기도 화성시 봉담읍 (네일샵)
+- [아우라 네일&속눈썹,태닝](https://sim11112222.github.io/md/p/nail/1246961429.md) — 경기도 화성시 봉담읍 (네일샵)
+- [오르소 네일](https://sim11112222.github.io/md/p/nail/2006219725.md) — 경기도 화성시 봉담읍 (네일샵)
 - [스킨앤유 동탄](https://sim11112222.github.io/md/p/skin/1445118955.md) — 경기도 화성시 반송동 (피부·에스테틱)
 - [리센스킨랩 동탄본점](https://sim11112222.github.io/md/p/skin/1612752851.md) — 경기도 화성시 반송동 (피부·에스테틱)
 - [좋은타이 마사지 동탄점](https://sim11112222.github.io/md/p/skin/1762321505.md) — 경기도 화성시 여울동 (피부·에스테틱)
@@ -4626,8 +4686,38 @@
 - [더하노이풋앤바디 동탄역점](https://sim11112222.github.io/md/p/skin/2003800962.md) — 경기도 화성시 여울동 (피부·에스테틱)
 - [약손명가 동탄1동점](https://sim11112222.github.io/md/p/skin/37868044.md) — 경기도 화성시 반송동 (피부·에스테틱)
 - [동탄약손수기마사지 영천2호점](https://sim11112222.github.io/md/p/skin/1947573495.md) — 경기도 화성시 영천동 (피부·에스테틱)
+- [두스킨 앤 바디 봉담점](https://sim11112222.github.io/md/p/skin/1925372862.md) — 경기도 화성시 봉담읍 (피부·에스테틱)
 - [드림테라 동탄점](https://sim11112222.github.io/md/p/skin/1864466444.md) — 경기도 화성시 반송동 (피부·에스테틱)
+- [포이뷰 피부&왁싱](https://sim11112222.github.io/md/p/skin/2068042853.md) — 경기도 화성시 봉담읍 (피부·에스테틱)
+- [뉴데이에스테틱](https://sim11112222.github.io/md/p/skin/1910664714.md) — 경기도 화성시 봉담읍 (피부·에스테틱)
+- [새아에스테틱](https://sim11112222.github.io/md/p/skin/1761670244.md) — 경기도 화성시 봉담읍 (피부·에스테틱)
+- [라인뷰티어겐](https://sim11112222.github.io/md/p/skin/1067717943.md) — 경기도 화성시 봉담읍 (피부·에스테틱)
+- [결뷰티 봉담점](https://sim11112222.github.io/md/p/skin/1864901038.md) — 경기도 화성시 봉담읍 (피부·에스테틱)
+- [에스떼 알인](https://sim11112222.github.io/md/p/skin/1979321244.md) — 경기도 화성시 봉담읍 (피부·에스테틱)
+- [바디앤힐링](https://sim11112222.github.io/md/p/skin/1499626686.md) — 경기도 화성시 봉담읍 (피부·에스테틱)
+- [스킨플러스](https://sim11112222.github.io/md/p/skin/1246561486.md) — 경기도 화성시 봉담읍 (피부·에스테틱)
+- [터치피움바디케어마사지](https://sim11112222.github.io/md/p/skin/1232004352.md) — 경기도 화성시 봉담읍 (피부·에스테틱)
+- [몰디브태닝 봉담점](https://sim11112222.github.io/md/p/skin/1620453229.md) — 경기도 화성시 봉담읍 (피부·에스테틱)
+- [라비에르스킨&바디](https://sim11112222.github.io/md/p/skin/1041200651.md) — 경기도 화성시 봉담읍 (피부·에스테틱)
+- [동화안마원](https://sim11112222.github.io/md/p/skin/395370846.md) — 경기도 화성시 봉담읍 (피부·에스테틱)
+- [터닝에스테틱 향남점](https://sim11112222.github.io/md/p/skin/1895889737.md) — 경기도 화성시 향남읍 (피부·에스테틱)
+- [제이솜에스테틱](https://sim11112222.github.io/md/p/skin/1099207365.md) — 경기도 화성시 봉담읍 (피부·에스테틱)
+- [힐링 다스림 화성점](https://sim11112222.github.io/md/p/skin/2069521526.md) — 경기도 화성시 봉담읍 (피부·에스테틱)
+- [썬에스테틱](https://sim11112222.github.io/md/p/skin/1512460303.md) — 경기도 화성시 봉담읍 (피부·에스테틱)
+- [에스테희 본점](https://sim11112222.github.io/md/p/skin/1285464359.md) — 경기도 화성시 봉담읍 (피부·에스테틱)
+- [페이스디자인](https://sim11112222.github.io/md/p/skin/1360633865.md) — 경기도 화성시 봉담읍 (피부·에스테틱)
+- [황궁전통마사지샵](https://sim11112222.github.io/md/p/skin/1068670030.md) — 경기도 화성시 봉담읍 (피부·에스테틱)
+- [뽀샤C스킨](https://sim11112222.github.io/md/p/skin/1129608312.md) — 경기도 화성시 봉담읍 (피부·에스테틱)
+- [뽀샤C피부관리 와우리점](https://sim11112222.github.io/md/p/skin/1832194498.md) — 경기도 화성시 봉담읍 (피부·에스테틱)
+- [윤석민인더바디 마사지](https://sim11112222.github.io/md/p/skin/2014466350.md) — 경기도 화성시 봉담읍 (피부·에스테틱)
 - [가인미가 동탄호수공원점](https://sim11112222.github.io/md/p/skin/2074650396.md) — 경기도 화성시 송동 (피부·에스테틱)
+- [궁정통마사지](https://sim11112222.github.io/md/p/skin/1438678015.md) — 경기도 화성시 기안동 (피부·에스테틱)
+- [오렌지아로마](https://sim11112222.github.io/md/p/skin/1313327999.md) — 경기도 화성시 봉담읍 (피부·에스테틱)
+- [칸타이](https://sim11112222.github.io/md/p/skin/1440478731.md) — 경기도 화성시 봉담읍 (피부·에스테틱)
+- [다오코리아](https://sim11112222.github.io/md/p/skin/1228047419.md) — 경기도 화성시 배양동 (피부·에스테틱)
+- [청담쉼](https://sim11112222.github.io/md/p/skin/1642837843.md) — 경기도 화성시 향남읍 (피부·에스테틱)
+- [청담마사지](https://sim11112222.github.io/md/p/skin/1676713786.md) — 경기도 화성시 향남읍 (피부·에스테틱)
+- [발리아로마마사지](https://sim11112222.github.io/md/p/skin/1466206428.md) — 경기도 화성시 향남읍 (피부·에스테틱)
 - [에코레비헤어앤스파 강릉점](https://sim11112222.github.io/md/p/hair/1230642657.md) — 강원특별자치도 강릉시 홍제동 (미용실)
 - [더오쇼헤어 강릉점](https://sim11112222.github.io/md/p/hair/1648804545.md) — 강원특별자치도 강릉시 교동 (미용실)
 - [살롱에이 강릉점](https://sim11112222.github.io/md/p/hair/38482354.md) — 강원특별자치도 강릉시 교동 (미용실)

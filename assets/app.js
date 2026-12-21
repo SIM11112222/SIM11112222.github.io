@@ -422,6 +422,11 @@
         var cat = a.getAttribute("data-rank-cat") || "";
         var kw = a.getAttribute("data-rank-kw") || "";
         var label = a.getAttribute("data-rank-label") || kw;
+        if (window.__RANK10 && window.__RANK10.fromRankItem) {
+          ev.preventDefault();
+          window.__RANK10.fromRankItem(cat, kw, label);
+          return;
+        }
         if (cs.dong && activeDong) {
           ev.preventDefault();
           setCat(cat);
@@ -440,6 +445,539 @@
 
     sortItems();
     apply();
+  }
+
+  /* ---------------- 우리 동네 시술 TOP 10 찾기 (홈 전용) ---------------- */
+  var R10_HISTORY_KEY = "bd_rank10_recent_v1";
+  var R10_HISTORY_MAX = 8;
+  // 자주 쓰는 시술 이름 → 매장 정보에서 찾을 동의어·어간
+  var R10_SYNONYMS = {
+    "히피펌": ["히피펌", "히피"],
+    "레이어드컷": ["레이어드컷", "레이어드"],
+    "복구펌": ["복구펌", "복구"],
+    "다운펌": ["다운펌"],
+    "가일컷": ["가일"],
+    "클리닉": ["클리닉", "두피", "트리트먼트"],
+    "두피케어": ["두피"],
+    "열펌": ["열펌", "매직", "셋팅", "디지털"],
+    "매직": ["매직", "볼륨매직"],
+    "염색": ["염색", "컬러"],
+    "톤다운": ["톤다운", "탈색"],
+    "볼륨컷": ["볼륨컷", "볼륨"],
+    "젤네일": ["젤네일", "젤"],
+    "자석젤": ["자석", "마그넷"],
+    "문제성발톱": ["문제성발톱", "내성발톱", "문제성", "발톱", "무좀"],
+    "이달의아트": ["이달의아트", "이달의", "아트"],
+    "속눈썹펌": ["속눈썹펌", "속눈썹", "래쉬"],
+    "윤곽관리": ["윤곽", "리프팅"],
+    "트러블": ["트러블", "여드름", "모공"],
+    "진정케어": ["진정"],
+    "프라이빗": ["프라이빗", "1인", "단독"]
+  };
+
+  function initRank10() {
+    var root = document.querySelector("[data-r10-root]");
+    if (!root) return;
+    var tree = regionTree();
+    var sidoSel = root.querySelector("[data-r10-sido]");
+    var sgSel = root.querySelector("[data-r10-sigungu]");
+    var dongSel = root.querySelector("[data-r10-dong]");
+    var kwInput = root.querySelector("[data-r10-keyword]");
+    var goBtn = root.querySelector("[data-r10-go]");
+    var cascade = root.querySelector("[data-r10-cascade]") || root;
+    var hintEl = root.querySelector("[data-r10-hint]");
+    var resultEl = root.querySelector("[data-r10-result]");
+    var recentWrap = root.querySelector("[data-r10-recent]");
+    var recentChips = root.querySelector("[data-r10-recent-chips]");
+    var recentClear = root.querySelector("[data-r10-recent-clear]");
+    var catChips = Array.prototype.slice.call(root.querySelectorAll("[data-r10-cat]"));
+    var quickChips = Array.prototype.slice.call(root.querySelectorAll("[data-r10-quick]"));
+    var themeBtns = Array.prototype.slice.call(document.querySelectorAll("[data-r10-theme]"));
+    if (!sidoSel || !resultEl) return;
+
+    var CAT_LABEL = { hair: "미용실", nail: "네일", skin: "피부·에스테틱" };
+    var IDLE_HTML = resultEl.innerHTML;
+    var activeCat = "";
+    var sidoCache = {};
+    var reqSeq = 0;
+
+    function esc(s) {
+      return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+        return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+      });
+    }
+    function nrm(s) { return String(s == null ? "" : s).toLowerCase().replace(/\s+/g, ""); }
+    function nsp(s) { return String(s == null ? "" : s).toLowerCase().replace(/\s+/g, " ").trim(); }
+
+    function findSido(slug) {
+      for (var i = 0; i < tree.length; i++) if (tree[i].s === slug) return tree[i];
+      return null;
+    }
+    function findSg(sd, slug) {
+      if (!sd) return null;
+      for (var i = 0; i < sd.g.length; i++) if (sd.g[i].s === slug) return sd.g[i];
+      return null;
+    }
+    function regionText(sd, sg, dong) {
+      return [sd ? sd.n : "", sg ? sg.n : "", dong || ""].filter(Boolean).join(" ");
+    }
+
+    function setHint(msg) {
+      if (!hintEl) return;
+      hintEl.hidden = !msg;
+      hintEl.textContent = msg || "";
+    }
+    function pulseCascade() {
+      if (!cascade) return;
+      cascade.classList.remove("is-pulse");
+      void cascade.offsetWidth;
+      cascade.classList.add("is-pulse");
+    }
+    function scrollToWidget() {
+      var sec = document.getElementById("rank10");
+      if (sec && sec.scrollIntoView) sec.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+
+    /* ----- 최근 검색 이력 (localStorage, 최대 8개) ----- */
+    function loadHistory() {
+      try {
+        var a = JSON.parse(localStorage.getItem(R10_HISTORY_KEY) || "[]");
+        return Array.isArray(a) ? a.slice(0, R10_HISTORY_MAX) : [];
+      } catch (e) { return []; }
+    }
+    function saveHistory(arr) {
+      try { localStorage.setItem(R10_HISTORY_KEY, JSON.stringify((arr || []).slice(0, R10_HISTORY_MAX))); } catch (e) { /* noop */ }
+    }
+    function historyLabel(it) {
+      var area = [it.sidoName || "", it.sgName || "", it.dong || ""].filter(Boolean).join(" ");
+      return area + " · " + (it.kw || (it.cat ? CAT_LABEL[it.cat] : "전체"));
+    }
+    function renderHistory() {
+      if (!recentWrap || !recentChips) return;
+      var arr = loadHistory();
+      if (!arr.length) { recentWrap.hidden = true; recentChips.innerHTML = ""; return; }
+      recentWrap.hidden = false;
+      recentChips.innerHTML = arr.map(function (it, i) {
+        return '<button type="button" class="chip r10-recent-chip" data-r10-recent-idx="' + i + '">' + esc(historyLabel(it)) + '</button>';
+      }).join("");
+    }
+    function pushHistory(rec) {
+      var arr = loadHistory().filter(function (x) {
+        return !(x.sido === rec.sido && x.sg === rec.sg && x.dong === rec.dong && x.cat === rec.cat && x.kw === rec.kw);
+      });
+      arr.unshift(rec);
+      saveHistory(arr.slice(0, R10_HISTORY_MAX));
+      renderHistory();
+    }
+
+    /* ----- 지역 선택 ----- */
+    function buildSigungu(sidoSlug, keepSg) {
+      var sd = findSido(sidoSlug);
+      fillOptions(sgSel, sd ? sd.n + " 시/군/구" : "시/군/구", sd ? sd.g.map(function (g) { return { v: g.s, t: g.n }; }) : []);
+      if (keepSg && sgSel && sd && sd.g.some(function (g) { return g.s === keepSg; })) sgSel.value = keepSg;
+    }
+    function buildDong(sidoSlug, sgSlug, keepDong) {
+      if (!dongSel) return;
+      var sd = findSido(sidoSlug);
+      var sg = findSg(sd, sgSlug);
+      var rows = sg ? (sg.d || []).map(function (d) { return { v: d, t: d }; }) : [];
+      fillOptions(dongSel, sg ? sg.n + " 읍/면/동" : "읍/면/동", rows);
+      if (keepDong && rows.some(function (r) { return r.v === keepDong; })) dongSel.value = keepDong;
+    }
+
+    fillOptions(sidoSel, "시/도 선택", tree.map(function (s) { return { v: s.s, t: s.n }; }));
+
+    /* ----- 시도별 매장 데이터 불러오기 + 검색용 색인 ----- */
+    function parkingBlob(s) {
+      var p = s.parking || {};
+      return [p.summary, p.base, p.extra, p.note, p.available ? "주차가능" : "", p.free ? "무료주차" : ""].join(" ");
+    }
+    function buildSalonIndex(data) {
+      var arr = (data && data.salons) || [];
+      var out = { list: [], byId: {} };
+      for (var i = 0; i < arr.length; i++) {
+        var s = arr[i] || {};
+        var menusN = nrm((s.menus || []).map(function (m) { return m.name; }).join(" "));
+        var stylesN = nrm((s.popular_styles || []).map(function (m) { return (m.name || "") + " " + (m.desc || ""); }).join(" "));
+        var kwN = nrm((s.visitor_keywords || []).map(function (k) { return k.name || k; }).join(" "));
+        var designN = nrm((s.designer_profiles || []).map(function (d) { return [d.name, d.desc, (d.styles || []).join(" ")].join(" "); }).join(" "));
+        var introN = nrm(s.intro || "");
+        var hay = nrm([s.name, s.category_raw || s.category, s.intro, s.price_summary, s.price_range].join(" ") + " " +
+          menusN + " " + stylesN + " " + kwN + " " + designN + " " +
+          (s.amenities || []).join(" ") + " " + (s.facilities || []).join(" ") + " " + (s.tags || []).join(" ") + " " + parkingBlob(s));
+        var rec = {
+          s: s, id: String(s.id || ""), cat: s.cat || "hair", name: s.name || "",
+          dong: s.dong || s.area || "", sigungu: s.sigungu || s.gu || "",
+          review: Number(s.review_count) || 0, rating: Number(s.review_score) || 0,
+          partner: !!s.partner, zp: (s.partner && s.partner.priority) || 99,
+          hay: hay, nameN: nrm(s.name), menusN: menusN, stylesN: stylesN, kwN: kwN, designN: designN, introN: introN
+        };
+        out.list.push(rec);
+        out.byId[rec.id] = rec;
+      }
+      return out;
+    }
+    function loadSido(slug) {
+      var c = sidoCache[slug];
+      if (c && c.promise) return c.promise;
+      var url = "data/salons/" + slug + ".json";
+      var p = fetch(url, { cache: "force-cache" }).then(function (r) {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.json();
+      }).then(function (data) {
+        var idx = buildSalonIndex(data);
+        sidoCache[slug] = { promise: p, data: data, idx: idx };
+        return idx;
+      });
+      sidoCache[slug] = { promise: p };
+      p.catch(function () { delete sidoCache[slug]; });
+      return p;
+    }
+
+    /* ----- 키워드 → 검색 조건 ----- */
+    function querySpec(kw) {
+      var q = nsp(kw);
+      var qn = nrm(kw);
+      if (!q) return { condition: "", tokens: [], label: "" };
+      if (qn.indexOf("주차") !== -1) return { condition: "parking", tokens: [], label: q };
+      if (qn.indexOf("1인") !== -1 || qn.indexOf("원장") !== -1 || qn.indexOf("프라이빗") !== -1) {
+        return { condition: "solo", tokens: [], label: q };
+      }
+      var tokens = [];
+      if (R10_SYNONYMS[qn]) {
+        tokens = R10_SYNONYMS[qn].slice();
+      } else {
+        q.split(/\s+/).forEach(function (tok) {
+          var t = nrm(tok);
+          if (!t) return;
+          if (tokens.indexOf(t) === -1) tokens.push(t);
+          if (t.length >= 3 && /(펌|컷|관리|케어)$/.test(t)) {
+            var base = t.replace(/(펌|컷|관리|케어)$/, "");
+            if (base.length >= 2 && tokens.indexOf(base) === -1) tokens.push(base);
+          }
+        });
+      }
+      return { condition: "", tokens: tokens, label: q };
+    }
+    function scoreRec(rec, spec) {
+      if (spec.condition === "parking") {
+        var p = rec.s.parking || {};
+        if (p.available && !/불가/.test(String(p.label || ""))) return p.free ? 30 : 20;
+        return rec.hay.indexOf("주차") !== -1 ? 10 : 0;
+      }
+      if (spec.condition === "solo") {
+        var sc = 0;
+        var dc = rec.s.designers_count;
+        if (dc != null && Number(dc) <= 1) sc += 20;
+        if (/(1인|개인|단독|1:1)/.test(rec.hay)) sc += 20;
+        if (rec.hay.indexOf("원장") !== -1) sc += 10;
+        return sc;
+      }
+      var total = 0;
+      for (var i = 0; i < spec.tokens.length; i++) {
+        var t = spec.tokens[i];
+        if (!t || rec.hay.indexOf(t) === -1) continue;
+        total += 10;
+        if (rec.stylesN.indexOf(t) !== -1) total += 20;
+        if (rec.menusN.indexOf(t) !== -1) total += 12;
+        if (rec.kwN.indexOf(t) !== -1) total += 8;
+        if (rec.nameN.indexOf(t) !== -1) total += 6;
+        if (rec.designN.indexOf(t) !== -1) total += 6;
+        if (rec.introN.indexOf(t) !== -1) total += 4;
+      }
+      return total;
+    }
+    function matchSources(rec, spec) {
+      var out = [];
+      if (spec.condition === "parking") {
+        var p = rec.s.parking || {};
+        if (p.free) out.push("무료 주차");
+        else if (p.available) out.push("주차 가능");
+        else if (rec.hay.indexOf("주차") !== -1) out.push("주차 안내");
+        return out;
+      }
+      if (spec.condition === "solo") {
+        var dc = rec.s.designers_count;
+        if (dc != null && Number(dc) <= 1) out.push("1인 원장");
+        if (/(1인|개인|단독|1:1)/.test(rec.hay)) out.push("1인샵");
+        if (rec.hay.indexOf("원장") !== -1) out.push("원장");
+        return out;
+      }
+      function add(label) { if (out.indexOf(label) === -1) out.push(label); }
+      var any = false;
+      for (var i = 0; i < spec.tokens.length; i++) {
+        var t = spec.tokens[i];
+        if (!t || rec.hay.indexOf(t) === -1) continue;
+        any = true;
+        if (rec.stylesN.indexOf(t) !== -1) add("인기 시술");
+        if (rec.menusN.indexOf(t) !== -1) add("메뉴");
+        if (rec.kwN.indexOf(t) !== -1) add("방문자 키워드");
+        if (rec.nameN.indexOf(t) !== -1) add("매장명");
+        if (rec.designN.indexOf(t) !== -1) add("디자이너");
+        if (rec.introN.indexOf(t) !== -1) add("소개");
+      }
+      if (any && !out.length) out.push("매장 정보");
+      return out;
+    }
+
+    /* ----- TOP 10 계산 ----- */
+    function computeRanking(idx, q) {
+      var spec = querySpec(q.kw);
+      var hasKw = !!spec.label;
+      var pool = [];
+      for (var i = 0; i < idx.list.length; i++) {
+        var r = idx.list[i];
+        if (q.sigungu && r.sigungu !== q.sigungu) continue;
+        if (q.cat && r.cat !== q.cat) continue;
+        pool.push(r);
+      }
+      var same = [], near = [];
+      for (var j = 0; j < pool.length; j++) {
+        if (q.dong) { if (pool[j].dong === q.dong) same.push(pool[j]); else near.push(pool[j]); }
+        else same.push(pool[j]);
+      }
+      function rowify(rec, zone) {
+        var sc = hasKw ? scoreRec(rec, spec) : 0;
+        return { rec: rec, zone: zone, score: sc, matched: hasKw ? matchSources(rec, spec) : [], rank: 0 };
+      }
+      var rows = [];
+      same.forEach(function (r) { rows.push(rowify(r, "same")); });
+      near.forEach(function (r) { rows.push(rowify(r, "near")); });
+
+      function matchOrder(a, b) {
+        var am = a.score > 0 ? 0 : 1, bm = b.score > 0 ? 0 : 1;
+        return am - bm;
+      }
+      function cmpCore(a, b) {
+        if (hasKw) { var mo = matchOrder(a, b); if (mo) return mo; }
+        if (a.zone !== b.zone) return a.zone === "same" ? -1 : 1;
+        if (b.score !== a.score) return b.score - a.score;
+        if (b.rec.review !== a.rec.review) return b.rec.review - a.rec.review;
+        if (b.rec.rating !== a.rec.rating) return b.rec.rating - a.rec.rating;
+        return a.rec.name.localeCompare(b.rec.name, "ko");
+      }
+      // 파트너 우선: 같은 동네 → 키워드 일치 → 우선순위 → 리뷰 순, 최대 5곳
+      var partners = rows.filter(function (x) { return x.rec.partner; }).sort(function (a, b) {
+        if (a.zone !== b.zone) return a.zone === "same" ? -1 : 1;
+        if (hasKw) { var mo = matchOrder(a, b); if (mo) return mo; }
+        if (b.score !== a.score) return b.score - a.score;
+        if (a.rec.zp !== b.rec.zp) return a.rec.zp - b.rec.zp;
+        if (b.rec.review !== a.rec.review) return b.rec.review - a.rec.review;
+        return a.rec.name.localeCompare(b.rec.name, "ko");
+      }).slice(0, 5);
+      var partnerIds = {};
+      partners.forEach(function (x) { partnerIds[x.rec.id] = true; });
+      var rest = rows.filter(function (x) { return !partnerIds[x.rec.id]; }).sort(cmpCore);
+      var items = partners.concat(rest).slice(0, 10);
+      items.forEach(function (it, k) { it.rank = k + 1; });
+
+      var sameMatched = 0, nearMatched = 0, nearUsed = 0, matchedTotal = 0;
+      rows.forEach(function (x) { if (hasKw && x.score > 0) { matchedTotal++; if (x.zone === "same") sameMatched++; else nearMatched++; } });
+      items.forEach(function (x) { if (x.zone === "near") nearUsed++; });
+      var dongSeen = {}, dongNames = [];
+      near.forEach(function (r) { if (r.dong && !dongSeen[r.dong]) { dongSeen[r.dong] = true; dongNames.push(r.dong); } });
+      return { items: items, spec: spec, hasKw: hasKw, sameTotal: same.length, nearTotal: near.length,
+               sameMatched: sameMatched, nearMatched: nearMatched, matchedTotal: matchedTotal,
+               nearUsed: nearUsed, dongNames: dongNames };
+    }
+
+    /* ----- 결과 렌더링 ----- */
+    function renderResult(res, q) {
+      var where = regionText(q.sd, q.sg, q.dong);
+      var catTxt = q.cat ? CAT_LABEL[q.cat] : "";
+      if (!res.items.length) {
+        resultEl.innerHTML = '<div class="r10-emptybox"><p><strong>' + esc(where) + '</strong>에는 아직 등록된 ' + esc(catTxt || "뷰티") + ' 매장이 없습니다.</p>' +
+          '<p class="quiet small">' + (q.dong ? '다른 동네를 선택하거나, 동을 비우고 <strong>TOP 10 보기</strong>를 누르면 ' + esc(q.sg ? q.sg.n : "시/도") + ' 전체에서 찾아볼 수 있습니다.' : '다른 지역을 선택해 보세요.') + '</p></div>';
+        return;
+      }
+      var subBits = [];
+      subBits.push((q.dong ? q.dong : where) + " 매장 " + res.sameTotal + "곳");
+      if (res.hasKw) subBits.push("‘" + q.kw + "’ 일치 " + res.matchedTotal + "곳");
+      if (res.nearUsed) subBits.push("인근 지역 포함 " + res.nearUsed + "곳(" + res.dongNames.slice(0, 3).join(", ") + (res.dongNames.length > 3 ? " 외" : "") + ")");
+      subBits.push("파트너 우선 · 키워드 일치도 · 리뷰·평점 순");
+      var head = '<div class="r10-head"><p class="r10-summary"><strong>' + esc(where) + (q.kw ? " · " + esc(q.kw) : "") + '</strong> ' + (catTxt ? esc(catTxt) + " " : "") + 'TOP ' + res.items.length + '</p>' +
+        '<p class="r10-sub">' + esc(subBits.join(" · ")) + '</p></div>';
+      var warn = "";
+      if (res.hasKw && res.matchedTotal === 0) {
+        warn = '<p class="r10-warn">‘' + esc(q.kw) + '’ 키워드와 일치하는 매장 정보가 없어 리뷰·평점 순으로 보여드립니다.</p>';
+      } else if (q.dong && res.nearUsed > 0) {
+        warn = res.sameTotal === 0
+          ? '<p class="r10-warn">' + esc(q.dong) + '에는 등록된 매장이 없어 같은 시/군/구의 인근 동네 매장을 보여드립니다.</p>'
+          : '<p class="r10-warn">' + esc(q.dong) + '에서 찾은 매장이 10곳이 안 되어 같은 시/군/구의 인근 동네 매장을 더했습니다.</p>';
+      }
+      var listHtml = res.items.map(function (it) {
+        var r = it.rec, s = r.s;
+        var href = "p/" + r.cat + "/" + encodeURIComponent(s.id) + "/index.html";
+        var zoneBadge = it.zone === "same"
+          ? '<span class="badge badge-good">' + (q.dong ? "같은 동네 우선" : esc(q.sg ? q.sg.n : (q.sd ? q.sd.n : "선택 지역"))) + '</span>'
+          : '<span class="badge">인근 지역 포함 · ' + esc(r.dong || "") + '</span>';
+        var badges = (r.partner ? '<span class="tag-sponsored">SPONSORED</span>' : "") + zoneBadge;
+        var meta = [esc(CAT_LABEL[r.cat] || "뷰티")];
+        if (r.dong) meta.push(esc(r.dong));
+        if (r.rating) meta.push("★ " + r.rating.toFixed(2).replace(/0$/, ""));
+        if (r.review) meta.push("리뷰 " + r.review.toLocaleString("ko-KR") + "개");
+        var price = s.price_summary || s.price_range || "";
+        var metaLine = meta.join(" · ") + (price ? " · " + esc(price) : "");
+        var matchLine = "";
+        if (res.hasKw) {
+          matchLine = it.score > 0
+            ? '<span class="r10-match">' + esc(q.kw) + ' 일치 · ' + esc(it.matched.slice(0, 3).join("·")) + '</span>'
+            : '<span class="r10-match is-off">키워드 일치 없음 · 리뷰·평점 순</span>';
+        }
+        var thumb = s.hero_image
+          ? '<span class="r10-thumb"><img src="' + esc(s.hero_image) + '" alt="' + esc(r.name) + ' 대표 사진" loading="lazy" decoding="async" referrerpolicy="no-referrer"></span>'
+          : '<span class="r10-thumb r10-thumb-empty" aria-hidden="true">' + esc((r.name || "?").slice(0, 1)) + '</span>';
+        return '<li class="r10-item"><a class="r10-card" href="' + href + '">' +
+          '<span class="r10-rank" aria-label="' + it.rank + '위">' + it.rank + '</span>' +
+          thumb +
+          '<span class="r10-body"><span class="r10-name-row"><strong class="r10-name">' + esc(r.name) + '</strong>' + badges + '</span>' +
+          '<span class="r10-meta">' + metaLine + '</span>' + matchLine + '</span>' +
+          '<span class="r10-arrow" aria-hidden="true">→</span></a></li>';
+      }).join("");
+      resultEl.innerHTML = head + warn + '<ol class="r10-list">' + listHtml + '</ol>' +
+        '<p class="r10-foot">파트너(SPONSORED) 매장은 같은 지역에서 우선 노출되며 최대 5곳까지입니다. 순위는 매장의 시술 메뉴·인기 시술·방문자 키워드·소개·태그 일치도와 리뷰 수·평점을 기준으로 실시간 계산합니다.</p>';
+    }
+
+    /* ----- 검색 실행 ----- */
+    function trackSearch(sd, sg, dong, cat, kw, n) {
+      try {
+        if (typeof window.gtag === "function") {
+          window.gtag("event", "beauty_ranking_search", {
+            sido: sd ? sd.n : "", sigungu: sg ? sg.n : "", dong: dong || "",
+            category: cat || "all", keyword: kw || "", result_count: n
+          });
+        }
+      } catch (e) { /* noop */ }
+    }
+
+    function execute(source) {
+      var sido = sidoSel.value;
+      if (!sido) {
+        setHint("시/도를 먼저 선택해 주세요. 시/도 → 시/군/구 → 동 순서로 고르면 됩니다.");
+        pulseCascade();
+        if (sidoSel.focus) sidoSel.focus();
+        return;
+      }
+      var sd = findSido(sido);
+      var sgSlug = sgSel ? sgSel.value : "";
+      var sg = sgSlug ? findSg(sd, sgSlug) : null;
+      var dong = dongSel ? dongSel.value : "";
+      var kw = kwInput ? kwInput.value.trim() : "";
+      var cat = activeCat || "";
+      var seq = ++reqSeq;
+      resultEl.innerHTML = '<p class="r10-loading">‘' + esc(regionText(sd, sg, dong)) + '’ 매장 정보를 불러오는 중…</p>';
+      loadSido(sido).then(function (idx) {
+        if (seq !== reqSeq) return;
+        var res = computeRanking(idx, { sigungu: sg ? sg.n : "", dong: dong, cat: cat, kw: kw });
+        renderResult(res, { sd: sd, sg: sg, dong: dong, cat: cat, kw: kw });
+        setHint("");
+        pushHistory({ sido: sido, sidoName: sd ? sd.n : "", sg: sgSlug, sgName: sg ? sg.n : "", dong: dong, cat: cat, kw: kw, ts: Date.now() });
+        trackSearch(sd, sg, dong, cat, kw, res.items.length);
+      }).catch(function () {
+        if (seq !== reqSeq) return;
+        resultEl.innerHTML = '<p class="r10-empty">지역 매장 정보를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요.</p>';
+      });
+    }
+
+    function setCat(cat) {
+      activeCat = cat || "";
+      catChips.forEach(function (c) {
+        var on = (c.getAttribute("data-r10-cat") || "") === activeCat;
+        c.classList.toggle("is-active", on);
+        c.setAttribute("aria-pressed", on ? "true" : "false");
+      });
+    }
+
+    function fromKeyword(label) {
+      if (sidoSel.value) {
+        execute("keyword");
+      } else {
+        setHint((label ? "‘" + label + "’ " : "") + "선택됨 — 시/도 → 시/군/구 → 동을 고르면 바로 TOP 10을 보여드립니다.");
+        pulseCascade();
+        if (sidoSel.focus) sidoSel.focus();
+      }
+      scrollToWidget();
+    }
+
+    /* ----- 이벤트 ----- */
+    sidoSel.addEventListener("change", function () {
+      var slug = sidoSel.value;
+      buildSigungu(slug, "");
+      if (dongSel) fillOptions(dongSel, "읍/면/동", []);
+      setHint("");
+      if (!slug) { resultEl.innerHTML = IDLE_HTML; return; }
+      loadSido(slug).catch(function () { /* noop */ });
+      var sd = findSido(slug);
+      if (sd && (!sd.g.length || !sgSel)) execute("sido");
+    });
+    if (sgSel) sgSel.addEventListener("change", function () {
+      buildDong(sidoSel.value, sgSel.value, "");
+      setHint("");
+      var sd = findSido(sidoSel.value);
+      var sg = findSg(sd, sgSel.value);
+      if (!sgSel.value) return;
+      if (!sg || !sg.d || !sg.d.length) { execute("sg"); return; }
+      if (kwInput && kwInput.value.trim()) execute("sg");
+    });
+    if (dongSel) dongSel.addEventListener("change", function () {
+      setHint("");
+      if (dongSel.value) execute("dong");
+    });
+    if (goBtn) goBtn.addEventListener("click", function () { execute("button"); });
+    if (kwInput) kwInput.addEventListener("keydown", function (e) {
+      if (e.key === "Enter") { e.preventDefault(); execute("button"); }
+    });
+    catChips.forEach(function (c) {
+      c.addEventListener("click", function () {
+        setCat(c.getAttribute("data-r10-cat") || "");
+        if (sidoSel.value) execute("cat");
+      });
+    });
+    quickChips.forEach(function (b) {
+      b.addEventListener("click", function () {
+        var k = b.getAttribute("data-r10-quick") || "";
+        var c = b.getAttribute("data-qcat") || "";
+        if (kwInput) kwInput.value = k;
+        if (c) setCat(c);
+        fromKeyword(k);
+      });
+    });
+    themeBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var kw = btn.getAttribute("data-kw") || "";
+        var cat = btn.getAttribute("data-cat") || "";
+        var label = btn.getAttribute("data-label") || kw;
+        if (kwInput) kwInput.value = kw;
+        setCat(cat);
+        fromKeyword(label);
+      });
+    });
+    if (recentChips) recentChips.addEventListener("click", function (e) {
+      var b = e.target && e.target.closest ? e.target.closest("[data-r10-recent-idx]") : null;
+      if (!b) return;
+      var it = loadHistory()[parseInt(b.getAttribute("data-r10-recent-idx"), 10)];
+      if (!it || !findSido(it.sido)) return;
+      sidoSel.value = it.sido;
+      buildSigungu(it.sido, it.sg || "");
+      if (sgSel && it.sg) { sgSel.value = it.sg; buildDong(it.sido, it.sg, it.dong || ""); }
+      if (dongSel && it.dong) dongSel.value = it.dong;
+      setCat(it.cat || "");
+      if (kwInput) kwInput.value = it.kw || "";
+      setHint("");
+      execute("recent");
+      scrollToWidget();
+    });
+    if (recentClear) recentClear.addEventListener("click", function () { saveHistory([]); renderHistory(); });
+
+    renderHistory();
+
+    window.__RANK10 = {
+      fromRankItem: function (cat, kw, label) {
+        if (kwInput) kwInput.value = kw || "";
+        setCat(cat || "");
+        fromKeyword(label || kw || "");
+      }
+    };
   }
 
   /* ---------------- 랭킹 성별 탭 ---------------- */
@@ -916,6 +1454,7 @@
   }
 
   function boot() {
+    initRank10();
     Array.prototype.forEach.call(document.querySelectorAll("[data-filter-root]"), initRoot);
     initRankingTabs();
     initKrNavigator();
