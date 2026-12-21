@@ -946,6 +946,9 @@
                 },
                 "booking_url": {
                   "type": "string"
+                },
+                "instagram": {
+                  "type": "string"
                 }
               }
             }

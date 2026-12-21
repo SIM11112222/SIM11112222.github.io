@@ -633,6 +633,8 @@ button { cursor: pointer; }
 .dm-photo-item img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .dm-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
 .dm-actions .btn { flex: 1 1 auto; }
+.dm-actions .dm-insta { background: #fff; border-color: var(--line-strong); }
+.dm-actions .dm-insta:hover { border-color: var(--ink); opacity: 1; }
 .map-opts { display: grid; gap: 8px; margin-top: 16px; }
 .map-opts .btn { width: 100%; }
 

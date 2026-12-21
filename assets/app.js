@@ -1431,6 +1431,7 @@
       });
       var actions = "";
       if (d.booking) actions += '<a class="btn btn-primary" href="' + escHtml(d.booking) + '" target="_blank" rel="noopener nofollow">예약하기</a>';
+      if (d.instagram) actions += '<a class="btn btn-soft dm-insta" href="' + escHtml(d.instagram) + '" target="_blank" rel="noopener nofollow">📸 인스타그램 보기 →</a>';
       if (d.phone_tel) actions += '<a class="btn" href="tel:' + escHtml(d.phone_tel) + '">전화 연결</a>';
       if (d.naver) actions += '<a class="btn btn-soft" href="' + escHtml(d.naver) + '" target="_blank" rel="noopener nofollow">네이버에서 보기</a>';
       var html =
