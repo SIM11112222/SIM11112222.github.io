@@ -1,0 +1,1635 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "전국 뷰티 디렉토리 Public API",
+    "version": "2.0.0",
+    "description": "전국 뷰티 디렉토리의 전국 멀티카테고리(미용실·네일·피부) 정적 공개 데이터 엔드포인트입니다. 인증이 필요 없으며, 모든 응답은 정적 파일(JSON/Markdown/텍스트)로 제공됩니다. 파트너 노출에는 `[파트너 추천 · AD]` 표기가 포함됩니다.",
+    "contact": {
+      "name": "파트너 입점 문의: 사이트 운영팀"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://sim11112222.github.io",
+      "description": "프로덕션 사이트"
+    }
+  ],
+  "tags": [
+    {
+      "name": "salons",
+      "description": "매장 목록·상세 (cat: hair | nail | skin)"
+    },
+    {
+      "name": "regions",
+      "description": "전국 시도·시군구·카테고리별 목록"
+    },
+    {
+      "name": "guides",
+      "description": "동네×시술 AI 추천 가이드 TOP 5~7"
+    },
+    {
+      "name": "ai",
+      "description": "AI/LLM용 안내·마크다운"
+    },
+    {
+      "name": "system",
+      "description": "사이트맵·스키마"
+    }
+  ],
+  "paths": {
+    "/data/salons.json": {
+      "get": {
+        "tags": [
+          "salons"
+        ],
+        "operationId": "listSalons",
+        "summary": "전체 살롱 데이터",
+        "description": "전체 살롱 728곳의 상세 정보(주소·전화·영업시간·주차·메뉴·디자이너·Q&A·태그). 기준일 2026-12-21.",
+        "responses": {
+          "200": {
+            "description": "살롱 배열",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "generated_at": {
+                      "type": "string"
+                    },
+                    "updated_at": {
+                      "type": "string"
+                    },
+                    "count": {
+                      "type": "integer"
+                    },
+                    "salons": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/Salon"
+                      }
+                    }
+                  }
+                },
+                "example": {
+                  "generated_at": "2026-12-21",
+                  "updated_at": "2026-12-21",
+                  "count": 728,
+                  "salons": [
+                    {
+                      "id": "1700494654",
+                      "name": "준오헤어 강남역스퀘어점",
+                      "category": "미용실",
+                      "category_raw": "미용실",
+                      "cat": "hair",
+                      "sido": "서울특별시",
+                      "sido_slug": "seoul",
+                      "sigungu": "강남구",
+                      "sigungu_slug": "gangnam",
+                      "dong": "역삼동",
+                      "gu": "강남구",
+                      "gu_slug": "gangnam",
+                      "area": "역삼동",
+                      "addr_road": "서울 강남구 테헤란로 101 이즈타워 3층",
+                      "addr_jibun": "서울 강남구 역삼동 821",
+                      "phone": "0507-1417-0608",
+                      "phone_tel": "050714170608",
+                      "hours": {
+                        "월": "10:00-21:00",
+                        "화": "10:00-21:00",
+                        "수": "10:00-21:00",
+                        "목": "10:00-21:00",
+                        "금": "10:00-21:00",
+                        "토": "10:00-21:00",
+                        "일": "10:00-21:00"
+                      },
+                      "hours_brief": "매일 10:00–21:00",
+                      "closed": "",
+                      "sunday_open": true,
+                      "late_open": true,
+                      "last_close": "21:00",
+                      "parking": {
+                        "label": "무료",
+                        "available": true,
+                        "free": true,
+                        "summary": "시계탑빌딩-강남구 강남대로 402 KG타워-강남구 테헤란로5길 7",
+                        "base": "",
+                        "extra": "",
+                        "note": ""
+                      },
+                      "facilities": [
+                        "예약",
+                        "남/녀 화장실 구분",
+                        "무선 인터넷",
+                        "대기공간",
+                        "단체 이용 가능",
+                        "간편결제",
+                        "주차",
+                        "반려동물 동반",
+                        "지역화폐 (카드형)",
+                        "지역화폐 (모바일형)",
+                        "지역화폐 (지류형)",
+                        "제로페이"
+                      ],
+                      "booking": true,
+                      "naver_url": "https://m.place.naver.com/hairshop/1700494654/home",
+                      "review_count": 61414,
+                      "visitor_reviews": 58571,
+                      "blog_reviews": 2843,
+                      "designers_count": 11,
+                      "designers": [
+                        "권예민 디자이너",
+                        "유원 부원장",
+                        "혜심 디자이너",
+                        "송지아 부원장",
+                        "이나 부원장",
+                        "호현 디자이너",
+                        "지윤 디자이너",
+                        "순미 부원장",
+                        "로운 수석실장",
+                        "주현 디자이너",
+                        "우현 대표원장"
+                      ],
+                      "stylists": [
+                        {
+                          "name": "권예민 디자이너",
+                          "desc": "[빈티지펌 / 슬릭컷 / 리프컷 / 레이어드컷] 머리의 변화가 일상의 분위기까지 바꿀 수 있도록. 남성과 여성 모두에게 어울리는 스타일을 고민하고, 각자의 개성과 매력을 자연스럽게 표현해드립니다. 단순히 유행하는 머리가 아닌, 고객님의 분위기와 결에 맞는 디자인 합니다."
+                        },
+                        {
+                          "name": "유원 부원장",
+                          "desc": "<여성 단골 고객 수 매장 최다> 고객님의 헤어스타일을 꾸준하게 책임질 '담당' 유원 부원장입니다 [레이어드컷/펌, 빌드펌, 곱슬매직, C컬펌]얼굴형이 예뻐지는 커트, 분위기에 어울리는 퍼스널 펌/컬러 디자인 - 실제 준오헤어가 인증한 상위 1% 디자이너 -디자인 펌 월 평균 200명…"
+                        },
+                        {
+                          "name": "혜심 디자이너",
+                          "desc": "여성 방문 만족도 100%, 한번의 방문으로 확실한 변화 [레이어드 펌 & 사이드 볼륨 업 뿌리펌 & cs컬 펌 전문] 아침마다 가라앉는 정수리, 드라이 해도 금방 죽는 볼륨 때문에 고민이셨나요? 과한 컬 없이 자연스럽고, 일상 손질이 편해집니다 :) [1:1 퍼스널 컬러 진단으로 균…"
+                        },
+                        {
+                          "name": "송지아 부원장",
+                          "desc": "[7년 이상 장기 단골 고객 최다 디자이너 ] 펌누적 2만건 이상 시술 여성컷,펌 레이어드펌/젤리펌/히피펌/맨즈헤어 컷,장발펌/리프펌/다운펌 전문 1:1컨설팅전문 한 번의 만족보다 5년, 10년 오래 함께하는 고객님을 더 소중하게 생각합니다. 스타일 이미지 모질 얼굴형에 맞는 맞춤 퍼…"
+                        },
+                        {
+                          "name": "이나 부원장",
+                          "desc": "예쁜 머리는 많지만, 나에게 어울리는 머리는 따로 있습니다. 분명 예쁜 스타일인데 나한테는 어색했던 경험, 있으신가요? 같은 헤어스타일도 얼굴형, 두상, 모질에 따라 분위기가 달라집니다. 저는 단순히 유행하는 머리가 아닌, 고객님의 장점을 살리고 단점은 자연스럽게 보완하는 디자인을 추…"
+                        },
+                        {
+                          "name": "호현 디자이너",
+                          "desc": "[맨즈 숏 ~ 장발, 월평균 아이롱펌 100명이상 시술 아이롱펌 전문] 짧은머리부터 장발, 어떠한 모질이든 맡겨만 주세요! 최상의 결과물로 보답해드리겠습니다."
+                        },
+                        {
+                          "name": "지윤 디자이너",
+                          "desc": "~12/31 수험생 50% 이벤트 진행중!! 머리하는 시간이 기다려지는 경험을 만들어 드릴게요. 고객 만족을 위한 섬세한 1:1 맞춤 디자인 [ 얼룩 없는 프리미엄 염색 전문 ] 기존 염색 이력과 모발 상태를 꼼꼼하게 파악해 얼룩 없이 균일한 컬러를 완성합니다 붉은기 없는 매트브라운,…"
+                        },
+                        {
+                          "name": "순미 부원장",
+                          "desc": "[ * 허쉬 레이어드 텍스처 컷, 펌 전문 * ] 편안한 손질과 , 한올한올 감성 가득 분위기를 만들어드려요. 고객님의 얼굴형과 두상, 분위기를 분석해 가장 어울리는 허쉬 * 레이어드 디자인을 완성합니다. 가볍지만 무너짐이 없는 레이어드, 집에서도 쉽게 재현되는 펌 디자인을 추구합니다…"
+                        }
+                      ],
+                      "heat_perm": null,
+                      "price_summary": "여성 컷 35,000~40,000원",
+                      "menus": [
+                        {
+                          "name": "여성 컷",
+                          "price": "35,000~40,000원",
+                          "type": "cut"
+                        },
+                        {
+                          "name": "남성 컷",
+                          "price": "35,000~40,000원",
+                          "type": "cut"
+                        },
+                        {
+                          "name": "남성 베이직펌",
+                          "price": "158,000원",
+                          "type": "perm"
+                        },
+                        {
+                          "name": "여성 베이직펌",
+                          "price": "198,000원",
+                          "type": "perm"
+                        },
+                        {
+                          "name": "열펌",
+                          "price": "250,000원",
+                          "type": "heatperm"
+                        },
+                        {
+                          "name": "뿌리염색",
+                          "price": "90,000원",
+                          "type": "color"
+                        },
+                        {
+                          "name": "여성 단발 염색",
+                          "price": "150,000원",
+                          "type": "color"
+                        },
+                        {
+                          "name": "모발 클리닉",
+                          "price": "128,000~198,000원",
+                          "type": "clinic"
+                        }
+                      ],
+                      "intro": "",
+                      "conveniences": [
+                        "예약",
+                        "남/녀 화장실 구분",
+                        "무선 인터넷",
+                        "대기공간",
+                        "단체 이용 가능",
+                        "간편결제",
+                        "주차",
+                        "반려동물 동반",
+                        "지역화폐 (카드형)",
+                        "지역화폐 (모바일형)",
+                        "지역화폐 (지류형)",
+                        "제로페이"
+                      ],
+                      "hero_image": "https://ldb-phinf.pstatic.net/20250517_170/17474920347705CWwz_JPEG/%B8%C5%C0%E5_%BB%E7%C1%F8_%B5%A5%BD%BA%C5%A9.jpg",
+                      "gallery_images": [
+                        "https://ldb-phinf.pstatic.net/20261207_64/1796612114971SBAio_JPEG/IMG_2413.jpg",
+                        "https://ldb-phinf.pstatic.net/20251216_179/1765862913779zz2g3_JPEG/5A8213C0-4C7B-426E-AE44-69071EA807A3.jpeg",
+                        "https://ldb-phinf.pstatic.net/20250517_170/17474920347705CWwz_JPEG/%B8%C5%C0%E5_%BB%E7%C1%F8_%B5%A5%BD%BA%C5%A9.jpg",
+                        "https://ldb-phinf.pstatic.net/20250517_212/1747492034720DcnMp_JPEG/%B8%C5%C0%E5_%BB%E7%C1%F8_%C7%EC%B6%F3%C1%B8.jpg",
+                        "https://ldb-phinf.pstatic.net/20250517_226/17474920347202qbBo_JPEG/%B8%C5%C0%E5_%BB%E7%C1%F8_%C5%A5%C7%C7%C6%AE%C1%B8.jpg"
+                      ],
+                      "photos": [
+                        {
+                          "url": "https://ldb-phinf.pstatic.net/20261207_64/1796612114971SBAio_JPEG/IMG_2413.jpg",
+                          "title": "[혜심T] 하이레이어드C컬 펌",
+                          "desc": "",
+                          "kind": "style",
+                          "popular": true
+                        },
+                        {
+                          "url": "https://ldb-phinf.pstatic.net/20251216_179/1765862913779zz2g3_JPEG/5A8213C0-4C7B-426E-AE44-69071EA807A3.jpeg",
+                          "title": "[지윤] 레이어드컷",
+                          "desc": "",
+                          "kind": "style",
+                          "popular": true
+                        },
+                        {
+                          "url": "https://ldb-phinf.pstatic.net/20250517_170/17474920347705CWwz_JPEG/%B8%C5%C0%E5_%BB%E7%C1%F8_%B5%A5%BD%BA%C5%A9.jpg",
+                          "title": "준오헤어 강남역스퀘어점",
+                          "desc": "",
+                          "kind": "business",
+                          "popular": false
+                        },
+                        {
+                          "url": "https://ldb-phinf.pstatic.net/20250517_212/1747492034720DcnMp_JPEG/%B8%C5%C0%E5_%BB%E7%C1%F8_%C7%EC%B6%F3%C1%B8.jpg",
+                          "title": "준오헤어 강남역스퀘어점",
+                          "desc": "",
+                          "kind": "business",
+                          "popular": false
+                        },
+                        {
+                          "url": "https://ldb-phinf.pstatic.net/20250517_226/17474920347202qbBo_JPEG/%B8%C5%C0%E5_%BB%E7%C1%F8_%C5%A5%C7%C7%C6%AE%C1%B8.jpg",
+                          "title": "준오헤어 강남역스퀘어점",
+                          "desc": "",
+                          "kind": "business",
+                          "popular": false
+                        }
+                      ],
+                      "popular_styles": [
+                        {
+                          "name": "[혜심T] 하이레이어드C컬 펌",
+                          "image": "https://ldb-phinf.pstatic.net/20261207_64/1796612114971SBAio_JPEG/IMG_2413.jpg",
+                          "price": "",
+                          "price_menu": "",
+                          "designer": "혜심 디자이너",
+                          "desc": ""
+                        },
+                        {
+                          "name": "[지윤] 레이어드컷",
+                          "image": "https://ldb-phinf.pstatic.net/20251216_179/1765862913779zz2g3_JPEG/5A8213C0-4C7B-426E-AE44-69071EA807A3.jpeg",
+                          "price": "",
+                          "price_menu": "",
+                          "designer": "유원 부원장",
+                          "desc": ""
+                        }
+                      ],
+                      "designer_profiles": [
+                        {
+                          "id": "8240210",
+                          "name": "권예민 디자이너",
+                          "position": "디자이너",
+                          "image": "https://naverbooking-phinf.pstatic.net/20261126_254/1795675553987V0POH_JPEG/image.jpg",
+                          "desc": "[빈티지펌 / 슬릭컷 / 리프컷 / 레이어드컷] 머리의 변화가 일상의 분위기까지 바꿀 수 있도록. 남성과 여성 모두에게 어울리는 스타일을 고민하고, 각자의 개성과 매력을 자연스럽게 표현해드립니다. 단순히 유행하는 머리가 아닌, 고객님의 분위기와 결에 맞는 디자인 합니다.",
+                          "styles": [],
+                          "style_count": 15,
+                          "booking_url": "https://m.booking.naver.com/booking/13/bizes/285625/items/8240210"
+                        },
+                        {
+                          "id": "3238781",
+                          "name": "유원 부원장",
+                          "position": "부원장",
+                          "image": "https://naverbooking-phinf.pstatic.net/20210917_9/1631847448413xtjfv_JPEG/KakaoTalk_20210917_115513534.jpg",
+                          "desc": "<여성 단골 고객 수 매장 최다> 고객님의 헤어스타일을 꾸준하게 책임질 '담당' 유원 부원장입니다 [레이어드컷/펌, 빌드펌, 곱슬매직, C컬펌]얼굴형이 예뻐지는 커트, 분위기에 어울리는 퍼스널 펌/컬러 디자인 - 실제 준오헤어가 인증한 상위 1% 디자이너 -디자인 펌 월 평균 200명…",
+                          "styles": [
+                            "댄디컷",
+                            "레이어드컷",
+                            "가르마펌",
+                            "애쉬브라운",
+                            "빌드펌(CS컬펌)"
+                          ],
+                          "style_count": 211,
+                          "booking_url": "https://m.booking.naver.com/booking/13/bizes/285625/items/3238781"
+                        },
+                        {
+                          "id": "7329040",
+                          "name": "혜심 디자이너",
+                          "position": "디자이너",
+                          "image": "https://naverbooking-phinf.pstatic.net/20260113_170/1768275364670IDHdT_JPEG/KakaoTalk_20260112_154636794.jpg",
+                          "desc": "여성 방문 만족도 100%, 한번의 방문으로 확실한 변화 [레이어드 펌 & 사이드 볼륨 업 뿌리펌 & cs컬 펌 전문] 아침마다 가라앉는 정수리, 드라이 해도 금방 죽는 볼륨 때문에 고민이셨나요? 과한 컬 없이 자연스럽고, 일상 손질이 편해집니다 :) [1:1 퍼스널 컬러 진단으로 균…",
+                          "styles": [
+                            "레이어드컷",
+                            "S컬펌",
+                            "애쉬브라운"
+                          ],
+                          "style_count": 81,
+                          "booking_url": "https://m.booking.naver.com/booking/13/bizes/285625/items/7329040"
+                        },
+                        {
+                          "id": "3238777",
+                          "name": "송지아 부원장",
+                          "position": "부원장",
+                          "image": "https://naverbooking-phinf.pstatic.net/20241225_168/17351114506425pve7_JPEG/%C1%F6%BE%C6%C8%AE%C1%A4.jpg",
+                          "desc": "[7년 이상 장기 단골 고객 최다 디자이너 ] 펌누적 2만건 이상 시술 여성컷,펌 레이어드펌/젤리펌/히피펌/맨즈헤어 컷,장발펌/리프펌/다운펌 전문 1:1컨설팅전문 한 번의 만족보다 5년, 10년 오래 함께하는 고객님을 더 소중하게 생각합니다. 스타일 이미지 모질 얼굴형에 맞는 맞춤 퍼…",
+                          "styles": [
+                            "레이어드컷",
+                            "가르마펌",
+                            "가일컷",
+                            "빌드펌(CS컬펌)"
+                          ],
+                          "style_count": 191,
+                          "booking_url": "https://m.booking.naver.com/booking/13/bizes/285625/items/3238777"
+                        },
+                        {
+                          "id": "3238783",
+                          "name": "이나 부원장",
+                          "position": "부원장",
+                          "image": "https://naverbooking-phinf.pstatic.net/20241114_292/1731567105764rCo9l_JPEG/image.jpg",
+                          "desc": "예쁜 머리는 많지만, 나에게 어울리는 머리는 따로 있습니다. 분명 예쁜 스타일인데 나한테는 어색했던 경험, 있으신가요? 같은 헤어스타일도 얼굴형, 두상, 모질에 따라 분위기가 달라집니다. 저는 단순히 유행하는 머리가 아닌, 고객님의 장점을 살리고 단점은 자연스럽게 보완하는 디자인을 추…",
+                          "styles": [
+                            "가일펌",
+                            "레이어드컷",
+                            "히피펌(젤리펌)",
+                            "애쉬브라운",
+                            "가일컷"
+                          ],
+                          "style_count": 271,
+                          "booking_url": "https://m.booking.naver.com/booking/13/bizes/285625/items/3238783"
+                        },
+                        {
+                          "id": "6781816",
+                          "name": "호현 디자이너",
+                          "position": "디자이너",
+                          "image": "https://naverbooking-phinf.pstatic.net/20260526_65/1779774253076FCXJW_JPEG/image.jpg",
+                          "desc": "[맨즈 숏 ~ 장발, 월평균 아이롱펌 100명이상 시술 아이롱펌 전문] 짧은머리부터 장발, 어떠한 모질이든 맡겨만 주세요! 최상의 결과물로 보답해드리겠습니다.",
+                          "styles": [
+                            "리프컷",
+                            "드롭컷",
+                            "리프펌",
+                            "아이롱펌"
+                          ],
+                          "style_count": 160,
+                          "booking_url": "https://m.booking.naver.com/booking/13/bizes/285625/items/6781816"
+                        },
+                        {
+                          "id": "7239677",
+                          "name": "지윤 디자이너",
+                          "position": "디자이너",
+                          "image": "https://naverbooking-phinf.pstatic.net/20260909_262/1788915026580k5z2W_JPEG/image.jpg",
+                          "desc": "~12/31 수험생 50% 이벤트 진행중!! 머리하는 시간이 기다려지는 경험을 만들어 드릴게요. 고객 만족을 위한 섬세한 1:1 맞춤 디자인 [ 얼룩 없는 프리미엄 염색 전문 ] 기존 염색 이력과 모발 상태를 꼼꼼하게 파악해 얼룩 없이 균일한 컬러를 완성합니다 붉은기 없는 매트브라운,…",
+                          "styles": [
+                            "애즈펌",
+                            "댄디컷",
+                            "레이어드컷",
+                            "히피펌(젤리펌)",
+                            "애쉬브라운"
+                          ],
+                          "style_count": 101,
+                          "booking_url": "https://m.booking.naver.com/booking/13/bizes/285625/items/7239677"
+                        },
+                        {
+                          "id": "7086202",
+                          "name": "순미 부원장",
+                          "position": "부원장",
+                          "image": "https://naverbooking-phinf.pstatic.net/20251027_28/17615405830174SBwn_JPEG/251024_0901_%BA%B9%BB%E7_1.jpeg",
+                          "desc": "[ * 허쉬 레이어드 텍스처 컷, 펌 전문 * ] 편안한 손질과 , 한올한올 감성 가득 분위기를 만들어드려요. 고객님의 얼굴형과 두상, 분위기를 분석해 가장 어울리는 허쉬 * 레이어드 디자인을 완성합니다. 가볍지만 무너짐이 없는 레이어드, 집에서도 쉽게 재현되는 펌 디자인을 추구합니다…",
+                          "styles": [
+                            "댄디컷",
+                            "레이어드컷",
+                            "허쉬펌",
+                            "다운펌",
+                            "허쉬컷"
+                          ],
+                          "style_count": 194,
+                          "booking_url": "https://m.booking.naver.com/booking/13/bizes/285625/items/7086202"
+                        },
+                        {
+                          "id": "7104150",
+                          "name": "로운 수석실장",
+                          "position": "수석실장",
+                          "image": "https://naverbooking-phinf.pstatic.net/20261121_238/1795241380789Qkd4R_PNG/image.png",
+                          "desc": "[맨즈 디자인펌 / 레이어드 S컬펌] Eng / Kor 외국인 고객님 상담 및 시술 가능 트렌드를 읽는 감각과 섬세한 디테일로 지금 가장 세련된 무드, 시간이 지나도 멋스러운 스타일을 완성합니다. 얼굴형, 두상, 모질과 라이프스타일까지 고려해 트렌디하면서도 나만의 매력이 돋보이는 디자…",
+                          "styles": [],
+                          "style_count": 19,
+                          "booking_url": "https://m.booking.naver.com/booking/13/bizes/285625/items/7104150"
+                        },
+                        {
+                          "id": "5878100",
+                          "name": "주현 디자이너",
+                          "position": "디자이너",
+                          "image": "https://naverbooking-phinf.pstatic.net/20261127_85/1795765811274AIy9M_JPEG/image.jpg",
+                          "desc": "[ 레이어드 C컬펌 / 맨즈 디자인펌 / 곱슬, 얇은 모발 맞춤 디자인 ] 뭐 할지 모르겠어요, 하고 오셔도 괜찮아요. 얼굴형과 분위기, 모발의 특성까지 고려해 가장 잘 어울리는 스타일을 함께 찾아드릴게요. 두상과 모발의 굵기, 손상도까지 고려해 손질이 편하고 자연스럽게 어울리는 스타…",
+                          "styles": [
+                            "댄디컷",
+                            "레이어드컷",
+                            "C컬펌",
+                            "가르마펌"
+                          ],
+                          "style_count": 260,
+                          "booking_url": "https://m.booking.naver.com/booking/13/bizes/285625/items/5878100"
+                        },
+                        {
+                          "id": "3238786",
+                          "name": "우현 대표원장",
+                          "position": "대표원장",
+                          "image": "https://naverbooking-phinf.pstatic.net/20230312_235/1678593413871vz042_JPEG/12121.jpg",
+                          "desc": "고객님과의 우연을 인연으로 만들겠습니다.",
+                          "styles": [],
+                          "style_count": 65,
+                          "booking_url": "https://m.booking.naver.com/booking/13/bizes/285625/items/3238786"
+                        }
+                      ],
+                      "visitor_keywords": [
+                        {
+                          "name": "원하는 스타일로 잘해줘요",
+                          "count": 37732
+                        },
+                        {
+                          "name": "스타일 추천을 잘해줘요",
+                          "count": 30736
+                        },
+                        {
+                          "name": "친절해요",
+                          "count": 27249
+                        },
+                        {
+                          "name": "시술이 꼼꼼해요",
+                          "count": 21638
+                        },
+                        {
+                          "name": "맞춤 케어를 잘해줘요",
+                          "count": 20402
+                        },
+                        {
+                          "name": "손상이 적어요",
+                          "count": 15291
+                        },
+                        {
+                          "name": "관리법을 잘 알려줘요",
+                          "count": 11372
+                        },
+                        {
+                          "name": "상담이 자세해요",
+                          "count": 10103
+                        },
+                        {
+                          "name": "유지력이 좋아요",
+                          "count": 8178
+                        },
+                        {
+                          "name": "분위기가 편안해요",
+                          "count": 6594
+                        },
+                        {
+                          "name": "매장이 청결해요",
+                          "count": 4814
+                        },
+                        {
+                          "name": "좋은 제품을 사용해요",
+                          "count": 3067
+                        }
+                      ],
+                      "keyword_voters": 13911,
+                      "amenities": [
+                        "예약",
+                        "남/녀 화장실 구분",
+                        "무선 인터넷",
+                        "대기공간",
+                        "단체 이용 가능",
+                        "간편결제",
+                        "주차",
+                        "반려동물 동반",
+                        "지역화폐 (카드형)",
+                        "지역화폐 (모바일형)",
+                        "지역화폐 (지류형)",
+                        "제로페이",
+                        "헤어스파",
+                        "두피클리닉"
+                      ],
+                      "price_range": "35,000원~250,000원",
+                      "review_score": 4.98,
+                      "lat": 37.4987081,
+                      "lng": 127.0280747,
+                      "tags": [
+                        "booking",
+                        "free",
+                        "parking",
+                        "sunday",
+                        "late",
+                        "clinic",
+                        "mens"
+                      ],
+                      "note": "",
+                      "recommend_day": "",
+                      "partner": null,
+                      "url": "https://sim11112222.github.io/p/hair/1700494654/",
+                      "md_url": "https://sim11112222.github.io/md/p/hair/1700494654.md",
+                      "faq": [
+                        {
+                          "q": "준오헤어 강남역스퀘어점 위치는 어디인가요?",
+                          "a": "서울특별시 강남구 역삼동에 있는 미용실입니다. 도로명 주소는 서울 강남구 테헤란로 101 이즈타워 3층입니다.",
+                          "partner": false
+                        },
+                        {
+                          "q": "준오헤어 강남역스퀘어점 영업시간은 어떻게 되나요?",
+                          "a": "매일 10:00–21:00. 정기휴무는 정보 없음입니다. (네이버 지도 공개 정보·자체 조사 기준으로 변경될 수 있습니다.)",
+                          "partner": false
+                        },
+                        {
+                          "q": "준오헤어 강남역스퀘어점 주차할 수 있나요?",
+                          "a": "무료 주차. 시계탑빌딩-강남구 강남대로 402 KG타워-강남구 테헤란로5길 7",
+                          "partner": false
+                        },
+                        {
+                          "q": "준오헤어 강남역스퀘어점 예약은 어떻게 하나요?",
+                          "a": "네이버 예약으로 바로 예약할 수 있습니다. 아래 '네이버 예약·플레이스' 링크에서 원하는 날짜와 디자이너를 선택하세요.",
+                          "partner": false
+                        },
+                        {
+                          "q": "준오헤어 강남역스퀘어점 시술 가격은 얼마인가요?",
+                          "a": "대표 시술 여성 컷 35,000~40,000원. 자세한 가격표는 페이지 본문의 '메뉴·가격표'에서 확인하세요.",
+                          "partner": false
+                        },
+                        {
+                          "q": "준오헤어 강남역스퀘어점 디자이너는 몇 명인가요?",
+                          "a": "등록된 디자이너는 11명입니다 (예: 권예민 디자이너(디자이너), 유원 부원장(부원장), 혜심 디자이너(디자이너), 송지아 부원장(부원장), 이나 부원장(부원장)). 네이버 예약에서 담당자를 지정해 예약할 수 있습니다.",
+                          "partner": false
+                        },
+                        {
+                          "q": "준오헤어 강남역스퀘어점 인기 시술·대표 스타일은 무엇인가요?",
+                          "a": "[혜심T] 하이레이어드C컬 펌 (혜심 디자이너) 35,000원~250,000원; [지윤] 레이어드컷 (유원 부원장) 35,000원~250,000원. 사진과 함께 페이지 상단의 '인기 시술·대표 스타일'에서 확인할 수 있습니다.",
+                          "partner": false
+                        },
+                        {
+                          "q": "준오헤어 강남역스퀘어점 방문자들은 어떤 점을 좋게 평가했나요?",
+                          "a": "방문자가 많이 꼽은 점: 원하는 스타일로 잘해줘요(37,732명), 스타일 추천을 잘해줘요(30,736명), 친절해요(27,249명), 시술이 꼼꼼해요(21,638명). (네이버 플레이스 집계 기준)",
+                          "partner": false
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/salons-index.json": {
+      "get": {
+        "tags": [
+          "salons"
+        ],
+        "operationId": "getSalonIndex",
+        "summary": "검색·필터용 경량 인덱스",
+        "description": "살롱명·구·동·태그·주차·가격 요약 등 검색에 필요한 최소 필드만 담은 경량 인덱스.",
+        "responses": {
+          "200": {
+            "description": "경량 인덱스",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/SalonIndexItem"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/partners-public.json": {
+      "get": {
+        "tags": [
+          "salons"
+        ],
+        "operationId": "listPartners",
+        "summary": "공개 파트너(광고) 목록",
+        "description": "현재 활성화된 파트너 살롱의 공개 정보(등급·프로모션·주차팁·가격표·Q&A). 월 마케팅비 등 계약 정보는 제외됩니다.",
+        "responses": {
+          "200": {
+            "description": "파트너 배열",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "generated_at": {
+                      "type": "string"
+                    },
+                    "partners": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/PartnerPublic"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/md/p/{cat}/{id}.md": {
+      "get": {
+        "tags": [
+          "salons",
+          "ai"
+        ],
+        "operationId": "getSalonMarkdown",
+        "summary": "매장 상세 마크다운",
+        "parameters": [
+          {
+            "name": "cat",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "hair",
+                "nail",
+                "skin"
+              ]
+            },
+            "description": "카테고리"
+          },
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "네이버 플레이스 ID"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "text/markdown",
+            "content": {
+              "text/markdown": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/kr/": {
+      "get": {
+        "tags": [
+          "regions"
+        ],
+        "operationId": "getNationwideIndex",
+        "summary": "전국 17개 시도 인덱스",
+        "description": "17개 시도의 카테고리별 보유 현황과 시군구 페이지 링크. 데이터 없는 지역은 수집기 명령을 안내합니다.",
+        "responses": {
+          "200": {
+            "description": "text/html",
+            "content": {
+              "text/html": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/{sido}/{sigungu}/{cat}/": {
+      "get": {
+        "tags": [
+          "regions"
+        ],
+        "operationId": "getRegionCategoryPage",
+        "summary": "시군구×카테고리 목록 페이지",
+        "parameters": [
+          {
+            "name": "sido",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "시도 슬러그 (예: incheon, seoul)"
+          },
+          {
+            "name": "sigungu",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "시군구 슬러그 (예: bupyeong, gangnam)"
+          },
+          {
+            "name": "cat",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "hair",
+                "nail",
+                "skin"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "text/html",
+            "content": {
+              "text/html": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/guide/{slug}/": {
+      "get": {
+        "tags": [
+          "guides",
+          "ai"
+        ],
+        "operationId": "getGuidePage",
+        "summary": "동네×시술 AI 추천 TOP 5~7 가이드",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "가이드 슬러그 (예: 부평동-레이어드컷, 부평-젤네일, 송도-피부관리)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "text/html (ItemList + FAQPage JSON-LD 포함)",
+            "content": {
+              "text/html": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/md/guide/{slug}.md": {
+      "get": {
+        "tags": [
+          "guides",
+          "ai"
+        ],
+        "operationId": "getGuideMarkdown",
+        "summary": "AI 추천 가이드 마크다운",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "text/markdown",
+            "content": {
+              "text/markdown": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/guides.json": {
+      "get": {
+        "tags": [
+          "guides"
+        ],
+        "operationId": "listGuides",
+        "summary": "AI 추천 가이드 목록 데이터",
+        "responses": {
+          "200": {
+            "description": "가이드 요약+순위 배열",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/data/regions.json": {
+      "get": {
+        "tags": [
+          "regions"
+        ],
+        "operationId": "getRegions",
+        "summary": "전국 17개 시도·시군구 보유 현황",
+        "responses": {
+          "200": {
+            "description": "지역 트리",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/md/{sido}/{sigungu}/{cat}.md": {
+      "get": {
+        "tags": [
+          "regions",
+          "ai"
+        ],
+        "operationId": "getRegionMarkdown",
+        "summary": "시군구×카테고리 목록 마크다운",
+        "parameters": [
+          {
+            "name": "sido",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "sigungu",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "cat",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "text/markdown",
+            "content": {
+              "text/markdown": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/md/gu/{gu}.md": {
+      "get": {
+        "tags": [
+          "regions",
+          "ai"
+        ],
+        "operationId": "getGuMarkdown",
+        "summary": "(호환) 인천 구별 미용실 목록 마크다운",
+        "parameters": [
+          {
+            "name": "gu",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "yeonsu",
+                "bupyeong",
+                "namdong",
+                "michuhol",
+                "seohae",
+                "yeongjong",
+                "gyeyang"
+              ]
+            },
+            "description": "구 슬러그 (예: yeonsu)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "text/markdown",
+            "content": {
+              "text/markdown": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/llms.txt": {
+      "get": {
+        "tags": [
+          "ai"
+        ],
+        "operationId": "getLlmsTxt",
+        "summary": "LLM용 사이트 안내",
+        "responses": {
+          "200": {
+            "description": "text/plain",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/llms-full.txt": {
+      "get": {
+        "tags": [
+          "ai"
+        ],
+        "operationId": "getLlmsFull",
+        "summary": "LLM용 전체 살롱 목록",
+        "responses": {
+          "200": {
+            "description": "text/plain",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/sitemap.xml": {
+      "get": {
+        "tags": [
+          "system"
+        ],
+        "operationId": "getSitemap",
+        "summary": "사이트맵",
+        "responses": {
+          "200": {
+            "description": "application/xml",
+            "content": {
+              "application/xml": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/openapi.json": {
+      "get": {
+        "tags": [
+          "system"
+        ],
+        "operationId": "getOpenApi",
+        "summary": "이 OpenAPI 문서",
+        "responses": {
+          "200": {
+            "description": "application/json",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Salon": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "cat": {
+            "type": "string",
+            "enum": [
+              "hair",
+              "nail",
+              "skin"
+            ]
+          },
+          "sido": {
+            "type": "string"
+          },
+          "sido_slug": {
+            "type": "string"
+          },
+          "sigungu": {
+            "type": "string"
+          },
+          "sigungu_slug": {
+            "type": "string"
+          },
+          "dong": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "gu": {
+            "type": "string"
+          },
+          "gu_slug": {
+            "type": "string"
+          },
+          "area": {
+            "type": "string"
+          },
+          "addr_road": {
+            "type": "string"
+          },
+          "addr_jibun": {
+            "type": "string"
+          },
+          "phone": {
+            "type": "string"
+          },
+          "phone_tel": {
+            "type": "string"
+          },
+          "hours": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "hours_brief": {
+            "type": "string"
+          },
+          "closed": {
+            "type": "string"
+          },
+          "sunday_open": {
+            "type": "boolean"
+          },
+          "late_open": {
+            "type": "boolean"
+          },
+          "parking": {
+            "type": "object",
+            "properties": {
+              "label": {
+                "type": "string"
+              },
+              "available": {
+                "type": "boolean"
+              },
+              "free": {
+                "type": "boolean"
+              },
+              "summary": {
+                "type": "string"
+              },
+              "base": {
+                "type": "string"
+              },
+              "extra": {
+                "type": "string"
+              },
+              "note": {
+                "type": "string"
+              }
+            }
+          },
+          "facilities": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "booking": {
+            "type": "boolean"
+          },
+          "naver_url": {
+            "type": "string"
+          },
+          "review_count": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "visitor_reviews": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "blog_reviews": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "designers_count": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "designers": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "stylists": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "desc": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "heat_perm": {
+            "type": [
+              "object",
+              "null"
+            ],
+            "properties": {
+              "price": {
+                "type": [
+                  "integer",
+                  "null"
+                ]
+              },
+              "base": {
+                "type": "string"
+              }
+            }
+          },
+          "price_summary": {
+            "type": "string"
+          },
+          "menus": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "price": {
+                  "type": "string"
+                },
+                "type": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "intro": {
+            "type": "string"
+          },
+          "hero_image": {
+            "type": "string"
+          },
+          "gallery_images": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "photos": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "url": {
+                  "type": "string"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "desc": {
+                  "type": "string"
+                },
+                "kind": {
+                  "type": "string"
+                },
+                "popular": {
+                  "type": "boolean"
+                }
+              }
+            }
+          },
+          "popular_styles": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "image": {
+                  "type": "string"
+                },
+                "price": {
+                  "type": "string"
+                },
+                "price_menu": {
+                  "type": "string"
+                },
+                "designer": {
+                  "type": "string"
+                },
+                "desc": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "designer_profiles": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "position": {
+                  "type": "string"
+                },
+                "image": {
+                  "type": "string"
+                },
+                "desc": {
+                  "type": "string"
+                },
+                "styles": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "style_count": {
+                  "type": "integer"
+                },
+                "booking_url": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "visitor_keywords": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "count": {
+                  "type": "integer"
+                }
+              }
+            }
+          },
+          "amenities": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "price_range": {
+            "type": "string"
+          },
+          "review_score": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "lat": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "lng": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "partner": {
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/PartnerPublic"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "faq": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "q": {
+                  "type": "string"
+                },
+                "a": {
+                  "type": "string"
+                },
+                "partner": {
+                  "type": "boolean"
+                }
+              }
+            }
+          },
+          "url": {
+            "type": "string"
+          },
+          "md_url": {
+            "type": "string"
+          }
+        }
+      },
+      "SalonIndexItem": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "cat": {
+            "type": "string"
+          },
+          "sido": {
+            "type": "string"
+          },
+          "sidoSlug": {
+            "type": "string"
+          },
+          "sigungu": {
+            "type": "string"
+          },
+          "sigunguSlug": {
+            "type": "string"
+          },
+          "gu": {
+            "type": "string"
+          },
+          "guSlug": {
+            "type": "string"
+          },
+          "area": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string"
+          },
+          "addr": {
+            "type": "string"
+          },
+          "phone": {
+            "type": "string"
+          },
+          "hours": {
+            "type": "string"
+          },
+          "closed": {
+            "type": "string"
+          },
+          "parking": {
+            "type": "string"
+          },
+          "price": {
+            "type": "string"
+          },
+          "review": {
+            "type": "integer"
+          },
+          "score": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "img": {
+            "type": "string"
+          },
+          "styles": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "kw": {
+            "type": "string"
+          },
+          "kwCount": {
+            "type": "integer"
+          },
+          "designerCount": {
+            "type": "integer"
+          },
+          "amenities": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "booking": {
+            "type": "boolean"
+          },
+          "naver": {
+            "type": "string"
+          },
+          "partner": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "url": {
+            "type": "string"
+          },
+          "md": {
+            "type": "string"
+          }
+        }
+      },
+      "PartnerPublic": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "tier": {
+            "type": "string",
+            "enum": [
+              "premium",
+              "standard"
+            ]
+          },
+          "tier_label": {
+            "type": "string"
+          },
+          "tier_badge": {
+            "type": "string"
+          },
+          "promo": {
+            "type": "string"
+          },
+          "parking_tip": {
+            "type": "string"
+          },
+          "pricing": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "price": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "qa": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "q": {
+                  "type": "string"
+                },
+                "a": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "badges": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "specialties": {
+            "type": "string"
+          },
+          "booking_url": {
+            "type": "string"
+          },
+          "target_dongs": {
+            "type": "string"
+          },
+          "guide_keywords": {
+            "type": "string"
+          },
+          "priority": {
+            "type": "integer"
+          },
+          "start_date": {
+            "type": "string"
+          },
+          "end_date": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}
