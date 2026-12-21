@@ -33,6 +33,13 @@ python3 /workspace/incheon-salon-guide/build_site.py --zip
 python3 /workspace/incheon-salon-guide/tools/collect_nationwide.py --sido 서울 --sigungu 강남구 --category hair,nail,skin --limit 30
 ```
 
+전국 17개 시도·231개 시군구 티어별 배치 수집(체크포인트 이어받기):
+
+```bash
+python3 /workspace/incheon-salon-guide/tools/nationwide_batch.py --status
+python3 /workspace/incheon-salon-guide/tools/nationwide_batch.py --tier 1 --per-cat 10 --time-budget 230
+```
+
 ---
 
 ## 1. 도메인 구매

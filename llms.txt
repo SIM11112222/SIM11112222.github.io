@@ -4,11 +4,11 @@
 
 ## 한눈에 보기
 
-- 전체 매장 728곳 · 미용실 461곳 · 네일 64곳 · 피부·에스테틱 203곳
-- 보유 시도 2개 / 17개 · 보유 시군구 8개
+- 전체 매장 1466곳 · 미용실 707곳 · 네일 310곳 · 피부·에스테틱 449곳
+- 보유 시도 17개 / 17개 · 보유 시군구 32개
 - AI 추천 가이드(동네×시술 TOP 5~7) 117개
-- 대표 사진·시술 갤러리 728곳 · 인기 시술 2가지 이상 691곳 · 디자이너·관리사 프로필 505곳 · 방문자 키워드 727곳
-- 네이버 예약 가능 686곳 · 무료 주차 557곳 · 일요일 영업 575곳 · 21시 이후 영업 289곳
+- 대표 사진·시술 갤러리 1466곳 · 인기 시술 2가지 이상 1376곳 · 디자이너·관리사 프로필 947곳 · 방문자 키워드 1463곳
+- 네이버 예약 가능 1401곳 · 무료 주차 1147곳 · 일요일 영업 1178곳 · 21시 이후 영업 719곳
 - 파트너 추천(광고) 0곳 — 파트너로 표시된 모든 노출에는 `[파트너 추천 · AD]` 배지가 붙습니다
 - 데이터 출처: 네이버 지도·네이버 플레이스·네이버 예약 공개 정보 및 자체 조사 · 최종 갱신 2026-12-21
 - 영업시간·가격·주차는 변경될 수 있으니 방문·예약 전 네이버 플레이스에서 확인하세요
@@ -16,13 +16,41 @@
 ## 전국 지역 인덱스
 
 - 전국 17개 시도: https://sim11112222.github.io/kr/
-- 서울특별시 — 12곳 (미용실 4 · 네일 4 · 피부 4) · HTML: https://sim11112222.github.io/kr/seoul/
-  - 서울특별시 강남구 (미용실 4, 네일샵 4, 피부·에스테틱 4) · https://sim11112222.github.io/seoul/gangnam/
+- 서울특별시 — 150곳 (미용실 50 · 네일 50 · 피부 50) · HTML: https://sim11112222.github.io/kr/seoul/
+  - 서울특별시 강남구 (미용실 10, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/seoul/gangnam/
     - https://sim11112222.github.io/seoul/gangnam/hair/ · md: https://sim11112222.github.io/md/seoul/gangnam/hair.md
     - https://sim11112222.github.io/seoul/gangnam/nail/ · md: https://sim11112222.github.io/md/seoul/gangnam/nail.md
     - https://sim11112222.github.io/seoul/gangnam/skin/ · md: https://sim11112222.github.io/md/seoul/gangnam/skin.md
-- 부산광역시 — 준비 중 (수집 명령: python3 tools/collect_nationwide.py --sido 부산 --sigungu <시군구> --category hair,nail,skin)
-- 대구광역시 — 준비 중 (수집 명령: python3 tools/collect_nationwide.py --sido 대구 --sigungu <시군구> --category hair,nail,skin)
+  - 서울특별시 마포구 (미용실 10, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/seoul/mapo/
+    - https://sim11112222.github.io/seoul/mapo/hair/ · md: https://sim11112222.github.io/md/seoul/mapo/hair.md
+    - https://sim11112222.github.io/seoul/mapo/nail/ · md: https://sim11112222.github.io/md/seoul/mapo/nail.md
+    - https://sim11112222.github.io/seoul/mapo/skin/ · md: https://sim11112222.github.io/md/seoul/mapo/skin.md
+  - 서울특별시 서초구 (미용실 10, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/seoul/seocho/
+    - https://sim11112222.github.io/seoul/seocho/hair/ · md: https://sim11112222.github.io/md/seoul/seocho/hair.md
+    - https://sim11112222.github.io/seoul/seocho/nail/ · md: https://sim11112222.github.io/md/seoul/seocho/nail.md
+    - https://sim11112222.github.io/seoul/seocho/skin/ · md: https://sim11112222.github.io/md/seoul/seocho/skin.md
+  - 서울특별시 성동구 (미용실 10, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/seoul/seongdong/
+    - https://sim11112222.github.io/seoul/seongdong/hair/ · md: https://sim11112222.github.io/md/seoul/seongdong/hair.md
+    - https://sim11112222.github.io/seoul/seongdong/nail/ · md: https://sim11112222.github.io/md/seoul/seongdong/nail.md
+    - https://sim11112222.github.io/seoul/seongdong/skin/ · md: https://sim11112222.github.io/md/seoul/seongdong/skin.md
+  - 서울특별시 송파구 (미용실 10, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/seoul/songpa/
+    - https://sim11112222.github.io/seoul/songpa/hair/ · md: https://sim11112222.github.io/md/seoul/songpa/hair.md
+    - https://sim11112222.github.io/seoul/songpa/nail/ · md: https://sim11112222.github.io/md/seoul/songpa/nail.md
+    - https://sim11112222.github.io/seoul/songpa/skin/ · md: https://sim11112222.github.io/md/seoul/songpa/skin.md
+- 부산광역시 — 60곳 (미용실 20 · 네일 20 · 피부 20) · HTML: https://sim11112222.github.io/kr/busan/
+  - 부산광역시 부산진구 (미용실 10, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/busan/busanjin/
+    - https://sim11112222.github.io/busan/busanjin/hair/ · md: https://sim11112222.github.io/md/busan/busanjin/hair.md
+    - https://sim11112222.github.io/busan/busanjin/nail/ · md: https://sim11112222.github.io/md/busan/busanjin/nail.md
+    - https://sim11112222.github.io/busan/busanjin/skin/ · md: https://sim11112222.github.io/md/busan/busanjin/skin.md
+  - 부산광역시 해운대구 (미용실 10, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/busan/haeundae/
+    - https://sim11112222.github.io/busan/haeundae/hair/ · md: https://sim11112222.github.io/md/busan/haeundae/hair.md
+    - https://sim11112222.github.io/busan/haeundae/nail/ · md: https://sim11112222.github.io/md/busan/haeundae/nail.md
+    - https://sim11112222.github.io/busan/haeundae/skin/ · md: https://sim11112222.github.io/md/busan/haeundae/skin.md
+- 대구광역시 — 30곳 (미용실 10 · 네일 10 · 피부 10) · HTML: https://sim11112222.github.io/kr/daegu/
+  - 대구광역시 수성구 (미용실 10, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/daegu/suseong/
+    - https://sim11112222.github.io/daegu/suseong/hair/ · md: https://sim11112222.github.io/md/daegu/suseong/hair.md
+    - https://sim11112222.github.io/daegu/suseong/nail/ · md: https://sim11112222.github.io/md/daegu/suseong/nail.md
+    - https://sim11112222.github.io/daegu/suseong/skin/ · md: https://sim11112222.github.io/md/daegu/suseong/skin.md
 - 인천광역시 — 716곳 (미용실 457 · 네일 60 · 피부 199) · HTML: https://sim11112222.github.io/kr/incheon/
   - 인천광역시 미추홀구 (미용실 65, 네일샵 15, 피부·에스테틱 50) · https://sim11112222.github.io/incheon/michuhol/
     - https://sim11112222.github.io/incheon/michuhol/hair/ · md: https://sim11112222.github.io/md/incheon/michuhol/hair.md
@@ -46,19 +74,87 @@
     - https://sim11112222.github.io/incheon/seohae/hair/ · md: https://sim11112222.github.io/md/incheon/seohae/hair.md
   - 인천광역시 영종구 (미용실 22) · https://sim11112222.github.io/incheon/yeongjong/
     - https://sim11112222.github.io/incheon/yeongjong/hair/ · md: https://sim11112222.github.io/md/incheon/yeongjong/hair.md
-- 광주광역시 — 준비 중 (수집 명령: python3 tools/collect_nationwide.py --sido 광주 --sigungu <시군구> --category hair,nail,skin)
-- 대전광역시 — 준비 중 (수집 명령: python3 tools/collect_nationwide.py --sido 대전 --sigungu <시군구> --category hair,nail,skin)
-- 울산광역시 — 준비 중 (수집 명령: python3 tools/collect_nationwide.py --sido 울산 --sigungu <시군구> --category hair,nail,skin)
-- 세종특별자치시 — 준비 중 (수집 명령: python3 tools/collect_nationwide.py --sido 세종 --sigungu <시군구> --category hair,nail,skin)
-- 경기도 — 준비 중 (수집 명령: python3 tools/collect_nationwide.py --sido 경기 --sigungu <시군구> --category hair,nail,skin)
-- 강원특별자치도 — 준비 중 (수집 명령: python3 tools/collect_nationwide.py --sido 강원 --sigungu <시군구> --category hair,nail,skin)
-- 충청북도 — 준비 중 (수집 명령: python3 tools/collect_nationwide.py --sido 충북 --sigungu <시군구> --category hair,nail,skin)
-- 충청남도 — 준비 중 (수집 명령: python3 tools/collect_nationwide.py --sido 충남 --sigungu <시군구> --category hair,nail,skin)
-- 전북특별자치도 — 준비 중 (수집 명령: python3 tools/collect_nationwide.py --sido 전북 --sigungu <시군구> --category hair,nail,skin)
-- 전라남도 — 준비 중 (수집 명령: python3 tools/collect_nationwide.py --sido 전남 --sigungu <시군구> --category hair,nail,skin)
-- 경상북도 — 준비 중 (수집 명령: python3 tools/collect_nationwide.py --sido 경북 --sigungu <시군구> --category hair,nail,skin)
-- 경상남도 — 준비 중 (수집 명령: python3 tools/collect_nationwide.py --sido 경남 --sigungu <시군구> --category hair,nail,skin)
-- 제주특별자치도 — 준비 중 (수집 명령: python3 tools/collect_nationwide.py --sido 제주 --sigungu <시군구> --category hair,nail,skin)
+- 광주광역시 — 30곳 (미용실 10 · 네일 10 · 피부 10) · HTML: https://sim11112222.github.io/kr/gwangju/
+  - 광주광역시 서구 (미용실 10, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/gwangju/seo/
+    - https://sim11112222.github.io/gwangju/seo/hair/ · md: https://sim11112222.github.io/md/gwangju/seo/hair.md
+    - https://sim11112222.github.io/gwangju/seo/nail/ · md: https://sim11112222.github.io/md/gwangju/seo/nail.md
+    - https://sim11112222.github.io/gwangju/seo/skin/ · md: https://sim11112222.github.io/md/gwangju/seo/skin.md
+- 대전광역시 — 30곳 (미용실 10 · 네일 10 · 피부 10) · HTML: https://sim11112222.github.io/kr/daejeon/
+  - 대전광역시 서구 (미용실 10, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/daejeon/seo/
+    - https://sim11112222.github.io/daejeon/seo/hair/ · md: https://sim11112222.github.io/md/daejeon/seo/hair.md
+    - https://sim11112222.github.io/daejeon/seo/nail/ · md: https://sim11112222.github.io/md/daejeon/seo/nail.md
+    - https://sim11112222.github.io/daejeon/seo/skin/ · md: https://sim11112222.github.io/md/daejeon/seo/skin.md
+- 울산광역시 — 30곳 (미용실 10 · 네일 10 · 피부 10) · HTML: https://sim11112222.github.io/kr/ulsan/
+  - 울산광역시 남구 (미용실 10, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/ulsan/nam/
+    - https://sim11112222.github.io/ulsan/nam/hair/ · md: https://sim11112222.github.io/md/ulsan/nam/hair.md
+    - https://sim11112222.github.io/ulsan/nam/nail/ · md: https://sim11112222.github.io/md/ulsan/nam/nail.md
+    - https://sim11112222.github.io/ulsan/nam/skin/ · md: https://sim11112222.github.io/md/ulsan/nam/skin.md
+- 세종특별자치시 — 30곳 (미용실 10 · 네일 10 · 피부 10) · HTML: https://sim11112222.github.io/kr/sejong/
+  - 세종특별자치시 세종시 (미용실 10, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/sejong/sejong/
+    - https://sim11112222.github.io/sejong/sejong/hair/ · md: https://sim11112222.github.io/md/sejong/sejong/hair.md
+    - https://sim11112222.github.io/sejong/sejong/nail/ · md: https://sim11112222.github.io/md/sejong/sejong/nail.md
+    - https://sim11112222.github.io/sejong/sejong/skin/ · md: https://sim11112222.github.io/md/sejong/sejong/skin.md
+- 경기도 — 150곳 (미용실 50 · 네일 50 · 피부 50) · HTML: https://sim11112222.github.io/kr/gyeonggi/
+  - 경기도 수원시 (미용실 10, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/gyeonggi/suwon/
+    - https://sim11112222.github.io/gyeonggi/suwon/hair/ · md: https://sim11112222.github.io/md/gyeonggi/suwon/hair.md
+    - https://sim11112222.github.io/gyeonggi/suwon/nail/ · md: https://sim11112222.github.io/md/gyeonggi/suwon/nail.md
+    - https://sim11112222.github.io/gyeonggi/suwon/skin/ · md: https://sim11112222.github.io/md/gyeonggi/suwon/skin.md
+  - 경기도 성남시 (미용실 10, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/gyeonggi/seongnam/
+    - https://sim11112222.github.io/gyeonggi/seongnam/hair/ · md: https://sim11112222.github.io/md/gyeonggi/seongnam/hair.md
+    - https://sim11112222.github.io/gyeonggi/seongnam/nail/ · md: https://sim11112222.github.io/md/gyeonggi/seongnam/nail.md
+    - https://sim11112222.github.io/gyeonggi/seongnam/skin/ · md: https://sim11112222.github.io/md/gyeonggi/seongnam/skin.md
+  - 경기도 부천시 (미용실 10, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/gyeonggi/bucheon/
+    - https://sim11112222.github.io/gyeonggi/bucheon/hair/ · md: https://sim11112222.github.io/md/gyeonggi/bucheon/hair.md
+    - https://sim11112222.github.io/gyeonggi/bucheon/nail/ · md: https://sim11112222.github.io/md/gyeonggi/bucheon/nail.md
+    - https://sim11112222.github.io/gyeonggi/bucheon/skin/ · md: https://sim11112222.github.io/md/gyeonggi/bucheon/skin.md
+  - 경기도 고양시 (미용실 10, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/gyeonggi/goyang/
+    - https://sim11112222.github.io/gyeonggi/goyang/hair/ · md: https://sim11112222.github.io/md/gyeonggi/goyang/hair.md
+    - https://sim11112222.github.io/gyeonggi/goyang/nail/ · md: https://sim11112222.github.io/md/gyeonggi/goyang/nail.md
+    - https://sim11112222.github.io/gyeonggi/goyang/skin/ · md: https://sim11112222.github.io/md/gyeonggi/goyang/skin.md
+  - 경기도 화성시 (미용실 10, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/gyeonggi/hwaseong/
+    - https://sim11112222.github.io/gyeonggi/hwaseong/hair/ · md: https://sim11112222.github.io/md/gyeonggi/hwaseong/hair.md
+    - https://sim11112222.github.io/gyeonggi/hwaseong/nail/ · md: https://sim11112222.github.io/md/gyeonggi/hwaseong/nail.md
+    - https://sim11112222.github.io/gyeonggi/hwaseong/skin/ · md: https://sim11112222.github.io/md/gyeonggi/hwaseong/skin.md
+- 강원특별자치도 — 30곳 (미용실 10 · 네일 10 · 피부 10) · HTML: https://sim11112222.github.io/kr/gangwon/
+  - 강원특별자치도 춘천시 (미용실 10, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/gangwon/chuncheon/
+    - https://sim11112222.github.io/gangwon/chuncheon/hair/ · md: https://sim11112222.github.io/md/gangwon/chuncheon/hair.md
+    - https://sim11112222.github.io/gangwon/chuncheon/nail/ · md: https://sim11112222.github.io/md/gangwon/chuncheon/nail.md
+    - https://sim11112222.github.io/gangwon/chuncheon/skin/ · md: https://sim11112222.github.io/md/gangwon/chuncheon/skin.md
+- 충청북도 — 30곳 (미용실 10 · 네일 10 · 피부 10) · HTML: https://sim11112222.github.io/kr/chungbuk/
+  - 충청북도 청주시 (미용실 10, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/chungbuk/cheongju/
+    - https://sim11112222.github.io/chungbuk/cheongju/hair/ · md: https://sim11112222.github.io/md/chungbuk/cheongju/hair.md
+    - https://sim11112222.github.io/chungbuk/cheongju/nail/ · md: https://sim11112222.github.io/md/chungbuk/cheongju/nail.md
+    - https://sim11112222.github.io/chungbuk/cheongju/skin/ · md: https://sim11112222.github.io/md/chungbuk/cheongju/skin.md
+- 충청남도 — 30곳 (미용실 10 · 네일 10 · 피부 10) · HTML: https://sim11112222.github.io/kr/chungnam/
+  - 충청남도 천안시 (미용실 10, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/chungnam/cheonan/
+    - https://sim11112222.github.io/chungnam/cheonan/hair/ · md: https://sim11112222.github.io/md/chungnam/cheonan/hair.md
+    - https://sim11112222.github.io/chungnam/cheonan/nail/ · md: https://sim11112222.github.io/md/chungnam/cheonan/nail.md
+    - https://sim11112222.github.io/chungnam/cheonan/skin/ · md: https://sim11112222.github.io/md/chungnam/cheonan/skin.md
+- 전북특별자치도 — 30곳 (미용실 10 · 네일 10 · 피부 10) · HTML: https://sim11112222.github.io/kr/jeonbuk/
+  - 전북특별자치도 전주시 (미용실 10, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/jeonbuk/jeonju/
+    - https://sim11112222.github.io/jeonbuk/jeonju/hair/ · md: https://sim11112222.github.io/md/jeonbuk/jeonju/hair.md
+    - https://sim11112222.github.io/jeonbuk/jeonju/nail/ · md: https://sim11112222.github.io/md/jeonbuk/jeonju/nail.md
+    - https://sim11112222.github.io/jeonbuk/jeonju/skin/ · md: https://sim11112222.github.io/md/jeonbuk/jeonju/skin.md
+- 전라남도 — 30곳 (미용실 10 · 네일 10 · 피부 10) · HTML: https://sim11112222.github.io/kr/jeonnam/
+  - 전라남도 순천시 (미용실 10, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/jeonnam/suncheon/
+    - https://sim11112222.github.io/jeonnam/suncheon/hair/ · md: https://sim11112222.github.io/md/jeonnam/suncheon/hair.md
+    - https://sim11112222.github.io/jeonnam/suncheon/nail/ · md: https://sim11112222.github.io/md/jeonnam/suncheon/nail.md
+    - https://sim11112222.github.io/jeonnam/suncheon/skin/ · md: https://sim11112222.github.io/md/jeonnam/suncheon/skin.md
+- 경상북도 — 30곳 (미용실 10 · 네일 10 · 피부 10) · HTML: https://sim11112222.github.io/kr/gyeongbuk/
+  - 경상북도 포항시 (미용실 10, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/gyeongbuk/pohang/
+    - https://sim11112222.github.io/gyeongbuk/pohang/hair/ · md: https://sim11112222.github.io/md/gyeongbuk/pohang/hair.md
+    - https://sim11112222.github.io/gyeongbuk/pohang/nail/ · md: https://sim11112222.github.io/md/gyeongbuk/pohang/nail.md
+    - https://sim11112222.github.io/gyeongbuk/pohang/skin/ · md: https://sim11112222.github.io/md/gyeongbuk/pohang/skin.md
+- 경상남도 — 30곳 (미용실 10 · 네일 10 · 피부 10) · HTML: https://sim11112222.github.io/kr/gyeongnam/
+  - 경상남도 창원시 (미용실 10, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/gyeongnam/changwon/
+    - https://sim11112222.github.io/gyeongnam/changwon/hair/ · md: https://sim11112222.github.io/md/gyeongnam/changwon/hair.md
+    - https://sim11112222.github.io/gyeongnam/changwon/nail/ · md: https://sim11112222.github.io/md/gyeongnam/changwon/nail.md
+    - https://sim11112222.github.io/gyeongnam/changwon/skin/ · md: https://sim11112222.github.io/md/gyeongnam/changwon/skin.md
+- 제주특별자치도 — 30곳 (미용실 10 · 네일 10 · 피부 10) · HTML: https://sim11112222.github.io/kr/jeju/
+  - 제주특별자치도 제주시 (미용실 10, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/jeju/jeju/
+    - https://sim11112222.github.io/jeju/jeju/hair/ · md: https://sim11112222.github.io/md/jeju/jeju/hair.md
+    - https://sim11112222.github.io/jeju/jeju/nail/ · md: https://sim11112222.github.io/md/jeju/jeju/nail.md
+    - https://sim11112222.github.io/jeju/jeju/skin/ · md: https://sim11112222.github.io/md/jeju/jeju/skin.md
 
 ## AI 추천 가이드 (동네 × 시술 TOP 5~7)
 
