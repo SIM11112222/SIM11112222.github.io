@@ -162736,6 +162736,56 @@
     "md": "md/p/hair/1244073335.md"
   },
   {
+    "id": "1627626564",
+    "name": "케이브라운 안산본점",
+    "cat": "hair",
+    "sido": "경기도",
+    "sidoSlug": "gyeonggi",
+    "sigungu": "안산시",
+    "sigunguSlug": "ansan",
+    "gu": "안산시",
+    "guSlug": "ansan",
+    "area": "고잔동",
+    "category": "미용실",
+    "addr": "경기 안산시 단원구 광덕3로 167 신영프라자 202호 케이브라운 안산본점",
+    "phone": "0507-1332-3040",
+    "hours": "매일 10:00–19:00",
+    "closed": "",
+    "parking": "[케이브라운 안산본점 오시는 길 안내] 고객님의 편안한 방문을 위해 오시는 방법을 안내드립니다. 방문 전 아래 내용을 참고해 주세요! [자…",
+    "price": "디자인 컷 (직급별 상이) 25,000원",
+    "priceRange": "20,000원~120,000원",
+    "review": 5652,
+    "score": null,
+    "img": "https://ldb-phinf.pstatic.net/20260106_61/17676680115779FvSz_JPEG/KakaoTalk_20250814_101035886.jpg",
+    "styles": [
+      "'레이어드펌'",
+      "'레이어드펌'"
+    ],
+    "kw": "원하는 스타일로 잘해줘요",
+    "kwCount": 2497,
+    "designerCount": 5,
+    "amenities": [
+      "예약",
+      "남/녀 화장실 구분",
+      "무선 인터넷",
+      "단체 이용 가능",
+      "대기공간",
+      "유아의자"
+    ],
+    "tags": [
+      "booking",
+      "free",
+      "parking",
+      "sunday",
+      "clinic"
+    ],
+    "booking": true,
+    "naver": "https://m.place.naver.com/hairshop/1627626564/home",
+    "partner": null,
+    "url": "p/hair/1627626564/",
+    "md": "md/p/hair/1627626564.md"
+  },
+  {
     "id": "12021149",
     "name": "손톱하는날네일 안산중앙점",
     "cat": "nail",

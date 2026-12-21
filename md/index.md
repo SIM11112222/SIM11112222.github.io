@@ -1,6 +1,6 @@
 # 뷰티디렉 — 마크다운 안내
 
-> 전국 미용실·네일·피부 매장 7278곳과 AI 추천 가이드 118개를 시도·시군구·동별로 정리한 디렉토리입니다. 모든 페이지는 HTML과 같은 내용의 마크다운을 제공합니다. 기준일 2026-12-21.
+> 전국 미용실·네일·피부 매장 7279곳과 AI 추천 가이드 118개를 시도·시군구·동별로 정리한 디렉토리입니다. 모든 페이지는 HTML과 같은 내용의 마크다운을 제공합니다. 기준일 2026-12-21.
 
 ## 전국 지역
 
@@ -244,7 +244,7 @@
   - [세종특별자치시 세종시 미용실 10곳](https://sim11112222.github.io/md/sejong/sejong/hair.md) — HTML: https://sim11112222.github.io/sejong/sejong/hair/
   - [세종특별자치시 세종시 네일샵 10곳](https://sim11112222.github.io/md/sejong/sejong/nail.md) — HTML: https://sim11112222.github.io/sejong/sejong/nail/
   - [세종특별자치시 세종시 피부관리샵 10곳](https://sim11112222.github.io/md/sejong/sejong/skin.md) — HTML: https://sim11112222.github.io/sejong/sejong/skin/
-- 경기도 (1020곳): https://sim11112222.github.io/kr/gyeonggi/
+- 경기도 (1021곳): https://sim11112222.github.io/kr/gyeonggi/
   - [경기도 수원시 미용실 10곳](https://sim11112222.github.io/md/gyeonggi/suwon/hair.md) — HTML: https://sim11112222.github.io/gyeonggi/suwon/hair/
   - [경기도 수원시 네일샵 10곳](https://sim11112222.github.io/md/gyeonggi/suwon/nail.md) — HTML: https://sim11112222.github.io/gyeonggi/suwon/nail/
   - [경기도 수원시 피부관리샵 10곳](https://sim11112222.github.io/md/gyeonggi/suwon/skin.md) — HTML: https://sim11112222.github.io/gyeonggi/suwon/skin/
@@ -269,7 +269,7 @@
   - [경기도 동두천시 미용실 10곳](https://sim11112222.github.io/md/gyeonggi/dongducheon/hair.md) — HTML: https://sim11112222.github.io/gyeonggi/dongducheon/hair/
   - [경기도 동두천시 네일샵 10곳](https://sim11112222.github.io/md/gyeonggi/dongducheon/nail.md) — HTML: https://sim11112222.github.io/gyeonggi/dongducheon/nail/
   - [경기도 동두천시 피부관리샵 10곳](https://sim11112222.github.io/md/gyeonggi/dongducheon/skin.md) — HTML: https://sim11112222.github.io/gyeonggi/dongducheon/skin/
-  - [경기도 안산시 미용실 10곳](https://sim11112222.github.io/md/gyeonggi/ansan/hair.md) — HTML: https://sim11112222.github.io/gyeonggi/ansan/hair/
+  - [경기도 안산시 미용실 11곳](https://sim11112222.github.io/md/gyeonggi/ansan/hair.md) — HTML: https://sim11112222.github.io/gyeonggi/ansan/hair/
   - [경기도 안산시 네일샵 10곳](https://sim11112222.github.io/md/gyeonggi/ansan/nail.md) — HTML: https://sim11112222.github.io/gyeonggi/ansan/nail/
   - [경기도 안산시 피부관리샵 10곳](https://sim11112222.github.io/md/gyeonggi/ansan/skin.md) — HTML: https://sim11112222.github.io/gyeonggi/ansan/skin/
   - [경기도 고양시 미용실 10곳](https://sim11112222.github.io/md/gyeonggi/goyang/hair.md) — HTML: https://sim11112222.github.io/gyeonggi/goyang/hair/
@@ -4128,6 +4128,7 @@
 - [박승철헤어스투디오 안산고잔점](https://sim11112222.github.io/md/p/hair/11724469.md) — 경기도 안산시 고잔동 (미용실)
 - [26도헤어 안산선부점](https://sim11112222.github.io/md/p/hair/1121031235.md) — 경기도 안산시 선부동 (미용실)
 - [준오헤어 안산중앙3호점](https://sim11112222.github.io/md/p/hair/1244073335.md) — 경기도 안산시 고잔동 (미용실)
+- [케이브라운 안산본점](https://sim11112222.github.io/md/p/hair/1627626564.md) — 경기도 안산시 고잔동 (미용실)
 - [손톱하는날네일 안산중앙점](https://sim11112222.github.io/md/p/nail/12021149.md) — 경기도 안산시 고잔동 (네일샵)
 - [오벨리네일푸스 족보있는그녀들 안산점](https://sim11112222.github.io/md/p/nail/36772911.md) — 경기도 안산시 고잔동 (네일샵)
 - [르아즈네일 안산](https://sim11112222.github.io/md/p/nail/1823879842.md) — 경기도 안산시 고잔동 (네일샵)

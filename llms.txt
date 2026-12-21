@@ -4,11 +4,11 @@
 
 ## 한눈에 보기
 
-- 전체 매장 7278곳 · 미용실 2718곳 · 네일 2159곳 · 피부·에스테틱 2401곳
+- 전체 매장 7279곳 · 미용실 2719곳 · 네일 2159곳 · 피부·에스테틱 2401곳
 - 보유 시도 17개 / 17개 · 보유 시군구 230개
 - AI 추천 가이드(동네×시술 TOP 5~7) 118개
-- 대표 사진·시술 갤러리 6916곳 · 인기 시술 2가지 이상 6008곳 · 디자이너·관리사 프로필 3581곳 · 방문자 키워드 6889곳
-- 네이버 예약 가능 6244곳 · 무료 주차 4961곳 · 일요일 영업 4617곳 · 21시 이후 영업 2728곳
+- 대표 사진·시술 갤러리 6917곳 · 인기 시술 2가지 이상 6009곳 · 디자이너·관리사 프로필 3582곳 · 방문자 키워드 6890곳
+- 네이버 예약 가능 6245곳 · 무료 주차 4962곳 · 일요일 영업 4618곳 · 21시 이후 영업 2728곳
 - 파트너 추천(광고) 1곳 — 파트너로 표시된 모든 노출에는 `[파트너 추천 · AD]` 배지가 붙습니다
 - 데이터 출처: 네이버 지도·네이버 플레이스·네이버 예약 공개 정보 및 자체 조사 · 최종 갱신 2026-12-21
 - 영업시간·가격·주차는 변경될 수 있으니 방문·예약 전 네이버 플레이스에서 확인하세요
@@ -332,7 +332,7 @@
     - https://sim11112222.github.io/sejong/sejong/hair/ · md: https://sim11112222.github.io/md/sejong/sejong/hair.md
     - https://sim11112222.github.io/sejong/sejong/nail/ · md: https://sim11112222.github.io/md/sejong/sejong/nail.md
     - https://sim11112222.github.io/sejong/sejong/skin/ · md: https://sim11112222.github.io/md/sejong/sejong/skin.md
-- 경기도 — 1020곳 (미용실 340 · 네일 340 · 피부 340) · HTML: https://sim11112222.github.io/kr/gyeonggi/
+- 경기도 — 1021곳 (미용실 341 · 네일 340 · 피부 340) · HTML: https://sim11112222.github.io/kr/gyeonggi/
   - 경기도 수원시 (미용실 10, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/gyeonggi/suwon/
     - https://sim11112222.github.io/gyeonggi/suwon/hair/ · md: https://sim11112222.github.io/md/gyeonggi/suwon/hair.md
     - https://sim11112222.github.io/gyeonggi/suwon/nail/ · md: https://sim11112222.github.io/md/gyeonggi/suwon/nail.md
@@ -365,7 +365,7 @@
     - https://sim11112222.github.io/gyeonggi/dongducheon/hair/ · md: https://sim11112222.github.io/md/gyeonggi/dongducheon/hair.md
     - https://sim11112222.github.io/gyeonggi/dongducheon/nail/ · md: https://sim11112222.github.io/md/gyeonggi/dongducheon/nail.md
     - https://sim11112222.github.io/gyeonggi/dongducheon/skin/ · md: https://sim11112222.github.io/md/gyeonggi/dongducheon/skin.md
-  - 경기도 안산시 (미용실 10, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/gyeonggi/ansan/
+  - 경기도 안산시 (미용실 11, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/gyeonggi/ansan/
     - https://sim11112222.github.io/gyeonggi/ansan/hair/ · md: https://sim11112222.github.io/md/gyeonggi/ansan/hair.md
     - https://sim11112222.github.io/gyeonggi/ansan/nail/ · md: https://sim11112222.github.io/md/gyeonggi/ansan/nail.md
     - https://sim11112222.github.io/gyeonggi/ansan/skin/ · md: https://sim11112222.github.io/md/gyeonggi/ansan/skin.md
