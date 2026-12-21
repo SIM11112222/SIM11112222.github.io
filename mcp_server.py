@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-전국 뷰티 디렉토리 — Read-only MCP 서버 (stdio, 의존성 없음)
+뷰티디렉 — Read-only MCP 서버 (stdio, 의존성 없음)
 ===========================================================
 ChatGPT/Claude 등 MCP 클라이언트에 전국 미용실·네일·피부 디렉토리와
 AI 추천 가이드를 도구(tool)로 붙입니다.
