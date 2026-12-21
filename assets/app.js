@@ -491,10 +491,13 @@
       var sd = findSido(tree, cs.sido.value);
       var sg = findSg(sd, cs.sg.value);
       var dong = cs.dong ? cs.dong.value : "";
+      var hint = picker.querySelector(".kr-go-hint");
       if (!sg) {
         links.forEach(function (a) { a.hidden = true; a.removeAttribute("href"); });
+        if (hint) hint.hidden = false;
         return;
       }
+      if (hint) hint.hidden = true;
       links.forEach(function (a) {
         var c = a.getAttribute("data-kr-go");
         var idx = cats.indexOf(c);

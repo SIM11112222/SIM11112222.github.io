@@ -1,6 +1,6 @@
 # 뷰티디렉 — 마크다운 안내
 
-> 전국 미용실·네일·피부 매장 7187곳과 AI 추천 가이드 117개를 시도·시군구·동별로 정리한 디렉토리입니다. 모든 페이지는 HTML과 같은 내용의 마크다운을 제공합니다. 기준일 2026-12-21.
+> 전국 미용실·네일·피부 매장 7188곳과 AI 추천 가이드 117개를 시도·시군구·동별로 정리한 디렉토리입니다. 모든 페이지는 HTML과 같은 내용의 마크다운을 제공합니다. 기준일 2026-12-21.
 
 ## 전국 지역
 
@@ -158,7 +158,7 @@
   - [대구광역시 군위군 미용실 10곳](https://sim11112222.github.io/md/daegu/gunwi/hair.md) — HTML: https://sim11112222.github.io/daegu/gunwi/hair/
   - [대구광역시 군위군 네일샵 4곳](https://sim11112222.github.io/md/daegu/gunwi/nail.md) — HTML: https://sim11112222.github.io/daegu/gunwi/nail/
   - [대구광역시 군위군 피부관리샵 3곳](https://sim11112222.github.io/md/daegu/gunwi/skin.md) — HTML: https://sim11112222.github.io/daegu/gunwi/skin/
-- 인천광역시 (885곳): https://sim11112222.github.io/kr/incheon/
+- 인천광역시 (886곳): https://sim11112222.github.io/kr/incheon/
   - [인천광역시 제물포구 미용실 10곳](https://sim11112222.github.io/md/incheon/jemulpo/hair.md) — HTML: https://sim11112222.github.io/incheon/jemulpo/hair/
   - [인천광역시 제물포구 네일샵 10곳](https://sim11112222.github.io/md/incheon/jemulpo/nail.md) — HTML: https://sim11112222.github.io/incheon/jemulpo/nail/
   - [인천광역시 제물포구 피부관리샵 10곳](https://sim11112222.github.io/md/incheon/jemulpo/skin.md) — HTML: https://sim11112222.github.io/incheon/jemulpo/skin/
@@ -171,7 +171,7 @@
   - [인천광역시 남동구 미용실 79곳](https://sim11112222.github.io/md/incheon/namdong/hair.md) — HTML: https://sim11112222.github.io/incheon/namdong/hair/
   - [인천광역시 남동구 네일샵 15곳](https://sim11112222.github.io/md/incheon/namdong/nail.md) — HTML: https://sim11112222.github.io/incheon/namdong/nail/
   - [인천광역시 남동구 피부관리샵 49곳](https://sim11112222.github.io/md/incheon/namdong/skin.md) — HTML: https://sim11112222.github.io/incheon/namdong/skin/
-  - [인천광역시 부평구 미용실 82곳](https://sim11112222.github.io/md/incheon/bupyeong/hair.md) — HTML: https://sim11112222.github.io/incheon/bupyeong/hair/
+  - [인천광역시 부평구 미용실 83곳](https://sim11112222.github.io/md/incheon/bupyeong/hair.md) — HTML: https://sim11112222.github.io/incheon/bupyeong/hair/
   - [인천광역시 부평구 네일샵 15곳](https://sim11112222.github.io/md/incheon/bupyeong/nail.md) — HTML: https://sim11112222.github.io/incheon/bupyeong/nail/
   - [인천광역시 부평구 피부관리샵 50곳](https://sim11112222.github.io/md/incheon/bupyeong/skin.md) — HTML: https://sim11112222.github.io/incheon/bupyeong/skin/
   - [인천광역시 계양구 미용실 13곳](https://sim11112222.github.io/md/incheon/gyeyang/hair.md) — HTML: https://sim11112222.github.io/incheon/gyeyang/hair/
@@ -2625,6 +2625,7 @@
 - [데이미헤어](https://sim11112222.github.io/md/p/hair/2065078534.md) — 인천광역시 부평구 산곡 (미용실)
 - [유얼데이](https://sim11112222.github.io/md/p/hair/1156753074.md) — 인천광역시 부평구 부평역·부평동 (미용실)
 - [하미유 뷰티 아카데미](https://sim11112222.github.io/md/p/hair/1251663100.md) — 인천광역시 부평구 부평역·부평동 (미용실)
+- [이나헤어두](https://sim11112222.github.io/md/p/hair/11835479.md) — 인천광역시 부평구 산곡 (미용실)
 - [원스프롬 부평본점](https://sim11112222.github.io/md/p/nail/1071202622.md) — 인천광역시 부평구 부평동 (네일샵)
 - [비나뜨네일](https://sim11112222.github.io/md/p/nail/1088906585.md) — 인천광역시 부평구 부평동 (네일샵)
 - [문네일살롱 부평점](https://sim11112222.github.io/md/p/nail/1246324656.md) — 인천광역시 부평구 부평동 (네일샵)

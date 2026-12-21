@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T00:03:14+09:00",
+  "generated_at": "2026-12-22T00:17:06+09:00",
   "updated_at": "2026-12-21",
   "sido_count": 17,
   "sidos_with_data": 17,
   "sigungus_with_data": 230,
   "counts": {
-    "hair": 2687,
+    "hair": 2688,
     "nail": 2129,
     "skin": 2371
   },
@@ -1630,11 +1630,11 @@
       "short": "인천",
       "slug": "incheon",
       "counts": {
-        "hair": 497,
+        "hair": 498,
         "nail": 123,
         "skin": 265
       },
-      "total": 885,
+      "total": 886,
       "sigungus": [
         {
           "name": "제물포구",
@@ -1786,11 +1786,11 @@
           "name": "부평구",
           "slug": "bupyeong",
           "counts": {
-            "hair": 82,
+            "hair": 83,
             "nail": 15,
             "skin": 50
           },
-          "total": 147,
+          "total": 148,
           "dongs": {
             "hair": [
               "갈산동",
