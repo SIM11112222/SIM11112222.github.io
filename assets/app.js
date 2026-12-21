@@ -792,7 +792,10 @@
       }
       var subBits = [];
       subBits.push((q.dong ? q.dong : where) + " 매장 " + res.sameTotal + "곳");
-      if (res.hasKw) subBits.push("‘" + q.kw + "’ 일치 " + res.matchedTotal + "곳");
+      if (res.hasKw) {
+        var shownMatched = res.nearUsed > 0 ? res.matchedTotal : res.sameMatched;
+        subBits.push("‘" + q.kw + "’ 일치 " + shownMatched + "곳");
+      }
       if (res.nearUsed) subBits.push("인근 지역 포함 " + res.nearUsed + "곳(" + res.dongNames.slice(0, 3).join(", ") + (res.dongNames.length > 3 ? " 외" : "") + ")");
       subBits.push("파트너 우선 · 키워드 일치도 · 리뷰·평점 순");
       var head = '<div class="r10-head"><p class="r10-summary"><strong>' + esc(where) + (q.kw ? " · " + esc(q.kw) : "") + '</strong> ' + (catTxt ? esc(catTxt) + " " : "") + 'TOP ' + res.items.length + '</p>' +
