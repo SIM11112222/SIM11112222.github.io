@@ -1212,8 +1212,14 @@
   /* ---------------- 매장 상세: 라이트박스 ---------------- */
   var lbState = { overlay: null, img: null, cap: null, count: null, prev: null, next: null, items: [], idx: 0 };
 
-  function lbItems() {
-    return Array.prototype.slice.call(document.querySelectorAll("[data-lb-item]"));
+  function lbItems(el) {
+    var all = Array.prototype.slice.call(document.querySelectorAll("[data-lb-item]"));
+    var group = el && el.getAttribute ? (el.getAttribute("data-lb-group") || "") : "";
+    if (!group) {
+      // 그룹이 없는 사진(예: 디자이너 모달 사진)은 서로끼리만 넘긴다.
+      return all.filter(function (x) { return !(x.getAttribute("data-lb-group") || ""); });
+    }
+    return all.filter(function (x) { return x.getAttribute("data-lb-group") === group; });
   }
   function ensureLightbox() {
     if (lbState.overlay) return;
@@ -1285,7 +1291,7 @@
   function lbStep(d) { lbShow(lbState.idx + d); }
   function openLightbox(el) {
     ensureLightbox();
-    lbState.items = lbItems();
+    lbState.items = lbItems(el);
     var idx = lbState.items.indexOf(el);
     lbShow(idx < 0 ? 0 : idx);
     lbState.overlay.classList.add("is-open");
@@ -1454,6 +1460,17 @@
         makeModal(html);
       });
     });
+    // 8) 소식·이벤트 더보기 토글 (기본 2건 노출, 3건 이상이면 펼치고 접기)
+    var feedList = main.querySelector("[data-feed-list]");
+    var feedMore = main.querySelector("[data-feed-more]");
+    if (feedList && feedMore) {
+      feedMore.addEventListener("click", function () {
+        var open = feedList.classList.toggle("is-expanded");
+        feedMore.setAttribute("aria-expanded", open ? "true" : "false");
+        var total = feedMore.getAttribute("data-total") || "";
+        feedMore.textContent = open ? "소식 접기" : "소식 더보기 (총 " + total + "건)";
+      });
+    }
   }
 
   function boot() {

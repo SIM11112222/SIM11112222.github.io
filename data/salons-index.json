@@ -84442,8 +84442,8 @@
     "booking": true,
     "naver": "https://m.place.naver.com/hairshop/1888756949/home",
     "partner": {
-      "tier": "premium",
-      "tierLabel": "프리미엄 상단고정",
+      "tier": "standard",
+      "tierLabel": "스탠다드",
       "promo": "",
       "parkingTip": "",
       "specialties": "레이어드컷",

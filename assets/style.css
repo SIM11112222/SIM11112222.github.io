@@ -757,3 +757,8 @@ button.guide-card { width: 100%; text-align: left; font: inherit; cursor: pointe
   .r10-searchrow { grid-template-columns: minmax(0, 1fr); }
   .r10-go { width: 100%; }
 }
+
+/* 소식·이벤트 더보기 토글 (기본 2건, 3건 이상은 버튼으로 펼침) */
+.feed-item.is-feed-extra { display: none; }
+.feed-list.is-expanded .feed-item.is-feed-extra { display: block; }
+.feed-more-btn { width: 100%; margin-top: 12px; }
