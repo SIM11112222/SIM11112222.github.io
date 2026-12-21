@@ -8,6 +8,7 @@
 
   function initRoot(root) {
     var listWrap = root.parentElement;
+    var salonWrap = listWrap.querySelector("[data-salon-list]") || listWrap;
     var search = root.querySelector("[data-search]");
     var guSelect = root.querySelector("[data-gu-select]");
     var regionSelect = root.querySelector("[data-region-select]");
@@ -17,13 +18,13 @@
     var areaChips = Array.prototype.slice.call(root.querySelectorAll("[data-area-chip]"));
     var countEl = root.querySelector("[data-count]");
     var moreBtn = listWrap ? listWrap.querySelector("[data-more]") : null;
-    var initialLimit = listWrap ? parseInt(listWrap.getAttribute("data-initial-limit") || "0", 10) : 0;
+    var initialLimit = parseInt((salonWrap && salonWrap.getAttribute("data-initial-limit")) || (listWrap && listWrap.getAttribute("data-initial-limit")) || "0", 10);
     var showAll = false;
     var activeArea = "";
     var activeCat = "";
     var activeChips = {};
 
-    var items = Array.prototype.slice.call(root.parentElement.querySelectorAll(".salon-item"));
+    var items = Array.prototype.slice.call(salonWrap.querySelectorAll(".salon-item"));
     if (!items.length) return;
 
     // palce order for default sort
@@ -107,7 +108,7 @@
 
       if (countEl) {
         var total = items.length;
-        var shownEl = listWrap ? listWrap.querySelectorAll(".salon-item:not(.is-hidden)").length : matched;
+        var shownEl = salonWrap ? salonWrap.querySelectorAll(".salon-item:not(.is-hidden)").length : matched;
         if (filtering) {
           countEl.textContent = matched + "곳 찾음";
         } else {
@@ -115,7 +116,7 @@
         }
       }
       if (moreBtn) {
-        var hiddenMore = listWrap ? listWrap.querySelectorAll(".salon-item.more-hidden").length : 0;
+        var hiddenMore = salonWrap ? salonWrap.querySelectorAll(".salon-item.more-hidden").length : 0;
         if (filtering || showAll || hiddenMore === 0) {
           moreBtn.parentElement.classList.add("is-hidden");
         } else {
@@ -132,7 +133,7 @@
       // pick item parent (gu page: multiple lists) — sort each list separately for simplicity
       var containers = listWrap.querySelectorAll("[data-area-list]").length
         ? Array.prototype.slice.call(listWrap.querySelectorAll("[data-area-list]"))
-        : [listWrap];
+        : (salonWrap !== listWrap ? [salonWrap] : [listWrap]);
       containers.forEach(function (container) {
         var its = Array.prototype.slice.call(container.querySelectorAll(".salon-item"));
         its.sort(function (a, b) {
