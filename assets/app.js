@@ -70,6 +70,15 @@
   function regionTree() {
     return Array.isArray(window.__REGION_TREE) ? window.__REGION_TREE : [];
   }
+  // 페이지 루트 기준 상대경로(홈="", /guide/=".."). body[data-root] 에서 읽는다.
+  function pageRoot() {
+    var r = (document.body && document.body.getAttribute("data-root")) || "";
+    return String(r).replace(/\/+$/, "");
+  }
+  function withRoot(path) {
+    var r = pageRoot();
+    return r ? r + "/" + path : path;
+  }
   function findSido(tree, slug) {
     for (var i = 0; i < tree.length; i++) if (tree[i].s === slug) return tree[i];
     return null;
@@ -620,7 +629,7 @@
     function loadSido(slug) {
       var c = sidoCache[slug];
       if (c && c.promise) return c.promise;
-      var url = "data/salons/" + slug + ".json";
+      var url = withRoot("data/salons/" + slug + ".json");
       var p = fetch(url, { cache: "force-cache" }).then(function (r) {
         if (!r.ok) throw new Error("HTTP " + r.status);
         return r.json();
@@ -810,7 +819,7 @@
       }
       var listHtml = res.items.map(function (it) {
         var r = it.rec, s = r.s;
-        var href = "p/" + r.cat + "/" + encodeURIComponent(s.id) + "/index.html";
+        var href = withRoot("p/" + r.cat + "/" + encodeURIComponent(s.id) + "/index.html");
         var zoneBadge = it.zone === "same"
           ? '<span class="badge badge-good">' + (q.dong ? "같은 동네 우선" : esc(q.sg ? q.sg.n : (q.sd ? q.sd.n : "선택 지역"))) + '</span>'
           : '<span class="badge">인근 지역 포함 · ' + esc(r.dong || "") + '</span>';
@@ -1473,7 +1482,7 @@
     }
   }
 
-  function boot() {
+  function initAll() {
     initRank10();
     Array.prototype.forEach.call(document.querySelectorAll("[data-filter-root]"), initRoot);
     initRankingTabs();
@@ -1481,6 +1490,20 @@
     initSlotCheck();
     initGuideFilter();
     initDetail();
+  }
+
+  function boot() {
+    // TOP 10 검색기가 있는데 지역 트리가 인라인돼 있지 않으면(예: /guide/)
+    // data/region-tree.json 을 불러와 초기화한다. (홈·/kr/는 __REGION_TREE 인라인)
+    if (document.querySelector("[data-r10-root]") && !Array.isArray(window.__REGION_TREE)) {
+      fetch(withRoot("data/region-tree.json"), { cache: "force-cache" })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (t) { if (Array.isArray(t)) window.__REGION_TREE = t; })
+        .catch(function () { /* noop */ })
+        .then(initAll);
+      return;
+    }
+    initAll();
   }
 
   if (document.readyState === "loading") {
