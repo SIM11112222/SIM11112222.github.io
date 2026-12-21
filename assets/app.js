@@ -208,6 +208,18 @@
       if (q0 && search) {
         search.value = q0;
       }
+      var cat0 = params.get("cat");
+      if (cat0 && catChips.length) {
+        var known = catChips.some(function (c) { return (c.getAttribute("data-cat-chip") || "") === cat0; });
+        if (known) {
+          activeCat = cat0;
+          catChips.forEach(function (c) {
+            var on = (c.getAttribute("data-cat-chip") || "") === activeCat;
+            c.classList.toggle("is-active", on);
+            c.setAttribute("aria-pressed", on ? "true" : "false");
+          });
+        }
+      }
     } catch (e) { /* noop */ }
     sortItems();
     apply();
