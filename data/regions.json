@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T16:35:03+09:00",
+  "generated_at": "2026-12-21T19:42:00+09:00",
   "updated_at": "2026-12-21",
   "sido_count": 17,
   "sidos_with_data": 17,
-  "sigungus_with_data": 32,
+  "sigungus_with_data": 116,
   "counts": {
-    "hair": 707,
-    "nail": 310,
-    "skin": 449
+    "hair": 1547,
+    "nail": 1167,
+    "skin": 1308
   },
   "sidos": [
     {
@@ -15,11 +15,11 @@
       "short": "서울",
       "slug": "seoul",
       "counts": {
-        "hair": 50,
-        "nail": 50,
-        "skin": 50
+        "hair": 250,
+        "nail": 250,
+        "skin": 250
       },
-      "total": 150,
+      "total": 750,
       "sigungus": [
         {
           "name": "강남구",
@@ -58,133 +58,335 @@
           "name": "강동구",
           "slug": "gangdong",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "고덕동",
+              "길동",
+              "둔촌동",
+              "명일동",
+              "천호동"
+            ],
+            "nail": [
+              "고덕동",
+              "길동",
+              "명일동",
+              "성내동",
+              "천호동"
+            ],
+            "skin": [
+              "길동",
+              "성내동",
+              "암사동",
+              "천호동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "강북구",
           "slug": "gangbuk",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "미아동",
+              "번동",
+              "수유동"
+            ],
+            "nail": [
+              "미아동",
+              "번동",
+              "수유동"
+            ],
+            "skin": [
+              "미아동",
+              "번동",
+              "수유동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "강서구",
           "slug": "gangseo",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "등촌동",
+              "마곡동",
+              "염창동",
+              "화곡동"
+            ],
+            "nail": [
+              "등촌동",
+              "마곡동",
+              "화곡동"
+            ],
+            "skin": [
+              "마곡동",
+              "화곡동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "관악구",
           "slug": "gwanak",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "봉천동",
+              "신림동"
+            ],
+            "nail": [
+              "남현동",
+              "봉천동",
+              "신림동"
+            ],
+            "skin": [
+              "봉천동",
+              "신림동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "광진구",
           "slug": "gwangjin",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "구의동",
+              "자양동",
+              "화양동"
+            ],
+            "nail": [
+              "구의동",
+              "군자동",
+              "자양동",
+              "화양동"
+            ],
+            "skin": [
+              "구의동",
+              "군자동",
+              "능동",
+              "자양동",
+              "화양동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "구로구",
           "slug": "guro",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "개봉동",
+              "고척동",
+              "구로동",
+              "신도림동",
+              "오류동"
+            ],
+            "nail": [
+              "개봉동",
+              "구로동",
+              "신도림동"
+            ],
+            "skin": [
+              "고척동",
+              "구로동",
+              "신도림동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "금천구",
           "slug": "geumcheon",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "가산동",
+              "독산동"
+            ],
+            "nail": [
+              "가산동",
+              "독산동",
+              "시흥동"
+            ],
+            "skin": [
+              "가산동",
+              "독산동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "노원구",
           "slug": "nowon",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "공릉동",
+              "상계동",
+              "중계동"
+            ],
+            "nail": [
+              "공릉동",
+              "상계동",
+              "월계동",
+              "중계동",
+              "하계동"
+            ],
+            "skin": [
+              "공릉동",
+              "상계동",
+              "월계동",
+              "중계동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "도봉구",
           "slug": "dobong",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "방학동",
+              "쌍문동",
+              "창동"
+            ],
+            "nail": [
+              "방학동",
+              "쌍문동",
+              "창동"
+            ],
+            "skin": [
+              "도봉동",
+              "방학동",
+              "쌍문동",
+              "창동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "동대문구",
           "slug": "dongdaemun",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "답십리동",
+              "용두동",
+              "이문동",
+              "장안동",
+              "회기동",
+              "휘경동"
+            ],
+            "nail": [
+              "답십리동",
+              "신설동",
+              "이문동",
+              "장안동",
+              "제기동",
+              "청량리동",
+              "회기동"
+            ],
+            "skin": [
+              "용두동",
+              "이문동",
+              "장안동",
+              "전농동",
+              "청량리동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "동작구",
           "slug": "dongjak",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "노량진동",
+              "대방동",
+              "사당동",
+              "상도동",
+              "흑석동"
+            ],
+            "nail": [
+              "사당동",
+              "상도1동",
+              "상도동",
+              "신대방동"
+            ],
+            "skin": [
+              "노량진동",
+              "대방동",
+              "사당동",
+              "상도1동",
+              "상도동",
+              "신대방동",
+              "흑석동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "마포구",
@@ -223,13 +425,31 @@
           "name": "서대문구",
           "slug": "seodaemun",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "대현동",
+              "창천동"
+            ],
+            "nail": [
+              "대현동",
+              "창천동",
+              "홍은동"
+            ],
+            "skin": [
+              "남가좌동",
+              "대현동",
+              "북가좌동",
+              "북아현동",
+              "연희동",
+              "창천동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "서초구",
@@ -302,13 +522,36 @@
           "name": "성북구",
           "slug": "seongbuk",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "길음동",
+              "동선동1가",
+              "동선동2가",
+              "동선동4가",
+              "안암동5가"
+            ],
+            "nail": [
+              "동선동1가",
+              "동선동2가",
+              "동선동4가",
+              "동소문동3가",
+              "동소문동5가"
+            ],
+            "skin": [
+              "길음동",
+              "동선동1가",
+              "동소문동5가",
+              "동소문동6가",
+              "동소문동7가",
+              "종암동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "송파구",
@@ -346,85 +589,250 @@
           "name": "양천구",
           "slug": "yangcheon",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "205동",
+              "목동",
+              "신정동"
+            ],
+            "nail": [
+              "목동",
+              "신정동"
+            ],
+            "skin": [
+              "목동",
+              "신정동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "영등포구",
           "slug": "yeongdeungpo",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "당산동6가",
+              "문래동3가",
+              "여의도동",
+              "영등포동3가",
+              "영등포동4가"
+            ],
+            "nail": [
+              "당산동3가",
+              "당산동5가",
+              "당산동6가",
+              "양평동1가",
+              "여의도동",
+              "영등포동3가",
+              "영등포동4가",
+              "영등포동8가"
+            ],
+            "skin": [
+              "당산동3가",
+              "당산동5가",
+              "대림동",
+              "문래동6가",
+              "여의도동",
+              "영등포동3가"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "용산구",
           "slug": "yongsan",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "청파동3가",
+              "한강로2가",
+              "한강로3가",
+              "한남동"
+            ],
+            "nail": [
+              "남영동",
+              "이촌동",
+              "이태원동",
+              "한강로1가",
+              "한강로2가",
+              "한강로3가"
+            ],
+            "skin": [
+              "이촌동",
+              "이태원동",
+              "한강로2가",
+              "한강로3가",
+              "한남동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "은평구",
           "slug": "eunpyeong",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "녹번동",
+              "대조동",
+              "역촌동",
+              "응암동",
+              "진관동"
+            ],
+            "nail": [
+              "갈현동",
+              "녹번동",
+              "불광동",
+              "증산동",
+              "진관동"
+            ],
+            "skin": [
+              "갈현동",
+              "녹번동",
+              "대조동",
+              "불광동",
+              "응암동",
+              "진관동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "종로구",
           "slug": "jongno",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "관철동",
+              "당주동",
+              "동숭동",
+              "명륜2가",
+              "인의동",
+              "청진동",
+              "혜화동",
+              "홍파동"
+            ],
+            "nail": [
+              "내수동",
+              "명륜1가",
+              "명륜2가",
+              "명륜4가",
+              "수송동",
+              "종로1가",
+              "종로2가",
+              "혜화동"
+            ],
+            "skin": [
+              "관철동",
+              "내수동",
+              "내자동",
+              "당주동",
+              "신문로1가",
+              "신문로2가",
+              "인의동",
+              "종로5가",
+              "종로구",
+              "청진동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "중구",
           "slug": "jung",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "명동2가",
+              "신당동",
+              "충무로1가",
+              "황학동"
+            ],
+            "nail": [
+              "남대문로2가",
+              "남대문로5가",
+              "명동1가",
+              "신당동",
+              "초동",
+              "충무로2가",
+              "황학동"
+            ],
+            "skin": [
+              "광희동2가",
+              "남산동1가",
+              "명동2가",
+              "무교동",
+              "신당동",
+              "을지로1가",
+              "을지로2가",
+              "을지로6가",
+              "충무로1가"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "중랑구",
           "slug": "jungnang",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "망우동",
+              "면목동",
+              "상봉동",
+              "신내동",
+              "중화동"
+            ],
+            "nail": [
+              "면목동",
+              "묵동",
+              "상봉동",
+              "중화동"
+            ],
+            "skin": [
+              "망우동",
+              "면목동",
+              "상봉동",
+              "중화동"
+            ]
+          },
+          "has_data": true
         }
       ]
     },
@@ -433,59 +841,154 @@
       "short": "부산",
       "slug": "busan",
       "counts": {
-        "hair": 20,
-        "nail": 20,
-        "skin": 20
+        "hair": 160,
+        "nail": 160,
+        "skin": 160
       },
-      "total": 60,
+      "total": 480,
       "sigungus": [
         {
           "name": "중구",
           "slug": "jung",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "광복동1가",
+              "남포동3가",
+              "남포동5가",
+              "대청동2가",
+              "동광동1가",
+              "중앙동6가",
+              "중앙동7가",
+              "창선동1가"
+            ],
+            "nail": [
+              "남포동1가",
+              "남포동2가",
+              "남포동5가",
+              "대청동1가",
+              "동광동4가",
+              "보수동2가",
+              "영주동",
+              "창선동1가"
+            ],
+            "skin": [
+              "광복동1가",
+              "광복동3가",
+              "남포동3가",
+              "남포동4가",
+              "남포동6가",
+              "동광동1가",
+              "부평동2가",
+              "창선동1가"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "서구",
           "slug": "seo",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "동대신동3가",
+              "부용동2가",
+              "서대신동1가",
+              "서대신동2가",
+              "서대신동3가",
+              "아미동1가"
+            ],
+            "nail": [
+              "동대신동3가",
+              "부민동1가",
+              "서대신동1가",
+              "서대신동2가",
+              "서대신동3가",
+              "암남동"
+            ],
+            "skin": [
+              "동대신동1가",
+              "동대신동2가",
+              "동대신동3가",
+              "부민동1가",
+              "서대신동2가",
+              "토성동1가"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "동구",
           "slug": "dong",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "범일동",
+              "수정동",
+              "초량동"
+            ],
+            "nail": [
+              "범일동",
+              "수정동",
+              "초량동"
+            ],
+            "skin": [
+              "범일동",
+              "초량동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "영도구",
           "slug": "yeongdo",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "동삼동",
+              "신선동2가",
+              "영선동1가",
+              "영선동3가",
+              "청학동"
+            ],
+            "nail": [
+              "남항동2가",
+              "동삼동",
+              "봉래동1가",
+              "청학동"
+            ],
+            "skin": [
+              "남항동3가",
+              "대교동1가",
+              "대교동2가",
+              "동삼동",
+              "봉래동3가",
+              "봉래동4가",
+              "영선동2가",
+              "청학동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "부산진구",
@@ -518,37 +1021,84 @@
           "name": "동래구",
           "slug": "dongrae",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "사직동",
+              "온천동"
+            ],
+            "nail": [
+              "317동",
+              "명륜동",
+              "복천동",
+              "사직동",
+              "온천동"
+            ],
+            "skin": [
+              "사직동",
+              "수안동",
+              "안락동",
+              "온천동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "남구",
           "slug": "nam",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "대연동",
+              "문현동",
+              "용호동"
+            ],
+            "nail": [
+              "대연동",
+              "용호동"
+            ],
+            "skin": [
+              "대연동",
+              "문현동",
+              "용호동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "북구",
           "slug": "buk",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "덕천동",
+              "화명동"
+            ],
+            "nail": [
+              "덕천동",
+              "화명동"
+            ],
+            "skin": [
+              "구포동",
+              "덕천동",
+              "화명동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "해운대구",
@@ -584,85 +1134,193 @@
           "name": "사하구",
           "slug": "saha",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "괴정동",
+              "다대동",
+              "당리동",
+              "신평동",
+              "하단동"
+            ],
+            "nail": [
+              "괴정동",
+              "당리동",
+              "하단동"
+            ],
+            "skin": [
+              "괴정동",
+              "다대동",
+              "당리동",
+              "하단동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "금정구",
           "slug": "geumjeong",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "구서동",
+              "장전동"
+            ],
+            "nail": [
+              "구서동",
+              "남산동",
+              "부곡동",
+              "장전동"
+            ],
+            "skin": [
+              "구서동",
+              "남산동",
+              "부곡동",
+              "장전동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "강서구",
           "slug": "gangseo",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "명지동"
+            ],
+            "nail": [
+              "명지동"
+            ],
+            "skin": [
+              "명지동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "연제구",
           "slug": "yeonje",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "거제동",
+              "연산동"
+            ],
+            "nail": [
+              "거제동",
+              "연산동"
+            ],
+            "skin": [
+              "거제동",
+              "연산동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "수영구",
           "slug": "suyeong",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "광안동",
+              "남천동",
+              "민락동",
+              "수영동"
+            ],
+            "nail": [
+              "광안동",
+              "남천동",
+              "망미동",
+              "민락동",
+              "수영동"
+            ],
+            "skin": [
+              "광안동",
+              "남천동",
+              "민락동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "사상구",
           "slug": "sasang",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "괘법동",
+              "엄궁동"
+            ],
+            "nail": [
+              "괘법동",
+              "덕포동",
+              "모라동",
+              "주례동"
+            ],
+            "skin": [
+              "괘법동",
+              "모라동",
+              "학장동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "기장군",
           "slug": "gijang",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "일광읍",
+              "정관읍"
+            ],
+            "nail": [
+              "기장읍",
+              "일광읍",
+              "정관읍"
+            ],
+            "skin": [
+              "일광읍",
+              "정관읍"
+            ]
+          },
+          "has_data": true
         }
       ]
     },
@@ -671,71 +1329,174 @@
       "short": "대구",
       "slug": "daegu",
       "counts": {
-        "hair": 10,
-        "nail": 10,
-        "skin": 10
+        "hair": 90,
+        "nail": 84,
+        "skin": 83
       },
-      "total": 30,
+      "total": 257,
       "sigungus": [
         {
           "name": "중구",
           "slug": "jung",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "공평동",
+              "동성로2가",
+              "동성로3가",
+              "문화동",
+              "삼덕동1가",
+              "삼덕동3가"
+            ],
+            "nail": [
+              "공평동",
+              "남산동",
+              "덕산동",
+              "동문동",
+              "동성로2가",
+              "봉산동",
+              "삼덕동2가"
+            ],
+            "skin": [
+              "공평동",
+              "남산동",
+              "남일동",
+              "대봉동",
+              "문화동",
+              "사일동",
+              "삼덕동2가"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "동구",
           "slug": "dong",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "대림동",
+              "신암동",
+              "신천동",
+              "율하동"
+            ],
+            "nail": [
+              "서호동",
+              "신서동",
+              "신암동",
+              "신천동",
+              "율하동"
+            ],
+            "skin": [
+              "동호동",
+              "신서동",
+              "신암동",
+              "신천동",
+              "율하동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "서구",
           "slug": "seo",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "내당동",
+              "평리동"
+            ],
+            "nail": [
+              "내당동",
+              "평리동"
+            ],
+            "skin": [
+              "내당동",
+              "비산동",
+              "원대동3가",
+              "평리동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "남구",
           "slug": "nam",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "대명동",
+              "봉덕동"
+            ],
+            "nail": [
+              "대명동",
+              "봉덕동",
+              "이천동"
+            ],
+            "skin": [
+              "대명동",
+              "이천동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "북구",
           "slug": "buk",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "구암동",
+              "동천동",
+              "복현동",
+              "산격동",
+              "칠성동2가",
+              "침산동"
+            ],
+            "nail": [
+              "동천동",
+              "복현동",
+              "읍내동",
+              "칠성동2가",
+              "침산동",
+              "태전동",
+              "학정동"
+            ],
+            "skin": [
+              "동천동",
+              "매천동",
+              "연경동",
+              "칠성동2가",
+              "침산동",
+              "태전동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "수성구",
@@ -778,37 +1539,89 @@
           "name": "달서구",
           "slug": "dalseo",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "감삼동",
+              "월성동",
+              "이곡동",
+              "죽전동"
+            ],
+            "nail": [
+              "감삼동",
+              "두류동",
+              "상인동",
+              "유천동",
+              "죽전동"
+            ],
+            "skin": [
+              "감삼동",
+              "두류동",
+              "월성동",
+              "유천동",
+              "이곡동",
+              "죽전동",
+              "진천동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "달성군",
           "slug": "dalseong",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "다사읍",
+              "유가읍",
+              "현풍읍"
+            ],
+            "nail": [
+              "다사읍",
+              "유가읍",
+              "현풍읍",
+              "화원읍"
+            ],
+            "skin": [
+              "다사읍",
+              "유가읍",
+              "현풍읍",
+              "화원읍"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "군위군",
           "slug": "gunwi",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 4,
+            "skin": 3
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 17,
+          "dongs": {
+            "hair": [
+              "군위읍",
+              "의흥면"
+            ],
+            "nail": [
+              "군위읍"
+            ],
+            "skin": [
+              "군위읍"
+            ]
+          },
+          "has_data": true
         }
       ]
     },
@@ -817,35 +1630,50 @@
       "short": "인천",
       "slug": "incheon",
       "counts": {
-        "hair": 457,
-        "nail": 60,
-        "skin": 199
+        "hair": 497,
+        "nail": 123,
+        "skin": 265
       },
-      "total": 716,
+      "total": 885,
       "sigungus": [
         {
-          "name": "중구",
-          "slug": "jung",
+          "name": "제물포구",
+          "slug": "jemulpo",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
-        },
-        {
-          "name": "동구",
-          "slug": "dong",
-          "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "내동",
+              "선화동",
+              "송림동",
+              "송현동",
+              "신포동",
+              "인현동"
+            ],
+            "nail": [
+              "관동3가",
+              "내동",
+              "송림동",
+              "송현동",
+              "신생동",
+              "신포동"
+            ],
+            "skin": [
+              "내동",
+              "사동",
+              "송림동",
+              "송학동3가",
+              "송현동",
+              "신생동",
+              "신포동",
+              "인현동"
+            ]
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "has_data": true
         },
         {
           "name": "미추홀구",
@@ -1001,10 +1829,10 @@
           "slug": "gyeyang",
           "counts": {
             "hair": 13,
-            "nail": 0,
-            "skin": 0
+            "nail": 10,
+            "skin": 10
           },
-          "total": 13,
+          "total": 33,
           "dongs": {
             "hair": [
               "계산동",
@@ -1012,6 +1840,20 @@
               "서운동",
               "용종동",
               "작전동"
+            ],
+            "nail": [
+              "계산동",
+              "병방동",
+              "용종동",
+              "작전동",
+              "효성동"
+            ],
+            "skin": [
+              "계산동",
+              "용종동",
+              "임학동",
+              "작전동",
+              "효성동"
             ]
           },
           "has_data": true
@@ -1021,10 +1863,10 @@
           "slug": "seohae",
           "counts": {
             "hair": 49,
-            "nail": 0,
-            "skin": 0
+            "nail": 10,
+            "skin": 10
           },
-          "total": 49,
+          "total": 69,
           "dongs": {
             "hair": [
               "가정동",
@@ -1033,6 +1875,16 @@
               "석남동",
               "심곡동",
               "청라",
+              "청라동"
+            ],
+            "nail": [
+              "가정동",
+              "신현동",
+              "청라동"
+            ],
+            "skin": [
+              "가정동",
+              "신현동",
               "청라동"
             ]
           },
@@ -1043,13 +1895,23 @@
           "slug": "yeongjong",
           "counts": {
             "hair": 22,
-            "nail": 0,
-            "skin": 0
+            "nail": 10,
+            "skin": 10
           },
-          "total": 22,
+          "total": 42,
           "dongs": {
             "hair": [
               "영종",
+              "운서동",
+              "중산동"
+            ],
+            "nail": [
+              "운남동",
+              "운서동",
+              "중산동"
+            ],
+            "skin": [
+              "운남동",
               "운서동",
               "중산동"
             ]
@@ -1060,37 +1922,80 @@
           "name": "검단구",
           "slug": "geomdan",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "당하동",
+              "마전동",
+              "원당동"
+            ],
+            "nail": [
+              "당하동",
+              "마전동",
+              "왕길동",
+              "원당동"
+            ],
+            "skin": [
+              "마전동",
+              "원당동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "강화군",
           "slug": "ganghwa",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "강화읍"
+            ],
+            "nail": [
+              "강화읍",
+              "선원면"
+            ],
+            "skin": [
+              "강화읍",
+              "길상면",
+              "선원면"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "옹진군",
           "slug": "ongjin",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 3,
+            "skin": 6
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 19,
+          "dongs": {
+            "hair": [
+              "백령면",
+              "북도면",
+              "영흥면"
+            ],
+            "nail": [
+              "백령면",
+              "북도면"
+            ],
+            "skin": [
+              "백령면",
+              "영흥면"
+            ]
+          },
+          "has_data": true
         }
       ]
     },
@@ -1099,23 +2004,55 @@
       "short": "광주",
       "slug": "gwangju",
       "counts": {
-        "hair": 10,
-        "nail": 10,
-        "skin": 10
+        "hair": 50,
+        "nail": 50,
+        "skin": 50
       },
-      "total": 30,
+      "total": 150,
       "sigungus": [
         {
           "name": "동구",
           "slug": "dong",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "계림동",
+              "금남로1가",
+              "불로동",
+              "수기동",
+              "장동",
+              "지산동",
+              "충장로1가",
+              "충장로3가"
+            ],
+            "nail": [
+              "계림동",
+              "금남로1가",
+              "동명동",
+              "산수동",
+              "서석동",
+              "용산동",
+              "학동",
+              "황금동"
+            ],
+            "skin": [
+              "금남로3가",
+              "금남로4가",
+              "동명동",
+              "불로동",
+              "수기동",
+              "용산동",
+              "충장로1가",
+              "충장로2가",
+              "학동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "서구",
@@ -1151,37 +2088,107 @@
           "name": "남구",
           "slug": "nam",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "방림동",
+              "봉선동",
+              "임암동",
+              "주월동",
+              "진월동"
+            ],
+            "nail": [
+              "백운동",
+              "봉선동",
+              "임암동",
+              "진월동"
+            ],
+            "skin": [
+              "봉선동",
+              "임암동",
+              "주월동",
+              "진월동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "북구",
           "slug": "buk",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "문흥동",
+              "용봉동",
+              "우산동",
+              "운암동",
+              "일곡동",
+              "중흥동"
+            ],
+            "nail": [
+              "매곡동",
+              "신안동",
+              "신용동",
+              "양산동",
+              "용두동",
+              "용봉동",
+              "운암동",
+              "일곡동",
+              "중흥동"
+            ],
+            "skin": [
+              "문흥동",
+              "신안동",
+              "용봉동",
+              "운암동",
+              "유동",
+              "임동",
+              "중흥동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "광산구",
           "slug": "gwangsan",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "수완동",
+              "신가동",
+              "쌍암동"
+            ],
+            "nail": [
+              "수완동",
+              "신가동",
+              "쌍암동",
+              "우산동",
+              "월계동"
+            ],
+            "skin": [
+              "수완동",
+              "신창동",
+              "쌍암동",
+              "월계동",
+              "장덕동",
+              "흑석동"
+            ]
+          },
+          "has_data": true
         }
       ]
     },
@@ -1190,35 +2197,81 @@
       "short": "대전",
       "slug": "daejeon",
       "counts": {
-        "hair": 10,
-        "nail": 10,
-        "skin": 10
+        "hair": 50,
+        "nail": 50,
+        "skin": 50
       },
-      "total": 30,
+      "total": 150,
       "sigungus": [
         {
           "name": "동구",
           "slug": "dong",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "가오동",
+              "대동",
+              "용전동",
+              "자양동"
+            ],
+            "nail": [
+              "가오동",
+              "용전동",
+              "자양동",
+              "천동",
+              "판암동"
+            ],
+            "skin": [
+              "가양동",
+              "가오동",
+              "대동",
+              "용운동",
+              "용전동",
+              "천동",
+              "판암동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "중구",
           "slug": "jung",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "문화동",
+              "선화동",
+              "오류동",
+              "은행동"
+            ],
+            "nail": [
+              "대흥동",
+              "문화동",
+              "선화동",
+              "오류동",
+              "유천동",
+              "은행동"
+            ],
+            "skin": [
+              "대흥동",
+              "선화동",
+              "오류동",
+              "유천동",
+              "은행동",
+              "태평동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "서구",
@@ -1253,25 +2306,71 @@
           "name": "유성구",
           "slug": "yuseong",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "관평동",
+              "궁동",
+              "봉명동",
+              "상대동",
+              "지족동"
+            ],
+            "nail": [
+              "관평동",
+              "노은동",
+              "봉명동",
+              "용계동",
+              "용산동",
+              "원신흥동"
+            ],
+            "skin": [
+              "궁동",
+              "봉명동",
+              "상대동",
+              "어은동",
+              "원신흥동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "대덕구",
           "slug": "daedeok",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "석봉동",
+              "송촌동",
+              "신탄진동",
+              "오정동"
+            ],
+            "nail": [
+              "법동",
+              "비래동",
+              "석봉동",
+              "송촌동",
+              "신탄진동",
+              "중리동",
+              "평촌동"
+            ],
+            "skin": [
+              "법동",
+              "석봉동",
+              "송촌동",
+              "오정동",
+              "중리동"
+            ]
+          },
+          "has_data": true
         }
       ]
     },
@@ -1280,23 +2379,50 @@
       "short": "울산",
       "slug": "ulsan",
       "counts": {
-        "hair": 10,
-        "nail": 10,
-        "skin": 10
+        "hair": 50,
+        "nail": 50,
+        "skin": 50
       },
-      "total": 30,
+      "total": 150,
       "sigungus": [
         {
           "name": "중구",
           "slug": "jung",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "남외동",
+              "반구동",
+              "복산동",
+              "성남동",
+              "옥교동",
+              "태화동",
+              "학성동"
+            ],
+            "nail": [
+              "남외동",
+              "성남동",
+              "약사동",
+              "옥교동",
+              "우정동",
+              "학성동"
+            ],
+            "skin": [
+              "남외동",
+              "반구동",
+              "복산동",
+              "서동",
+              "성남동",
+              "성안동",
+              "태화동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "남구",
@@ -1329,37 +2455,98 @@
           "name": "동구",
           "slug": "dong",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "동부동",
+              "방어동",
+              "서부동",
+              "일산동",
+              "전하동",
+              "화정동"
+            ],
+            "nail": [
+              "방어동",
+              "일산동",
+              "전하동"
+            ],
+            "skin": [
+              "방어동",
+              "서부동",
+              "일산동",
+              "전하동",
+              "화정동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "북구",
           "slug": "buk",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "매곡동",
+              "상안동",
+              "화봉동"
+            ],
+            "nail": [
+              "매곡동",
+              "명촌동",
+              "송정동",
+              "연암동",
+              "호계동",
+              "화봉동"
+            ],
+            "skin": [
+              "매곡동",
+              "송정동",
+              "양정동",
+              "천곡동",
+              "호계동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "울주군",
           "slug": "ulju",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "범서읍",
+              "언양읍",
+              "온양읍"
+            ],
+            "nail": [
+              "1층상가",
+              "범서읍",
+              "삼남읍",
+              "언양읍",
+              "온양읍",
+              "청량읍"
+            ],
+            "skin": [
+              "범서읍",
+              "삼남읍",
+              "언양읍"
+            ]
+          },
+          "has_data": true
         }
       ]
     },
@@ -1416,11 +2603,11 @@
       "short": "경기",
       "slug": "gyeonggi",
       "counts": {
-        "hair": 50,
-        "nail": 50,
-        "skin": 50
+        "hair": 310,
+        "nail": 310,
+        "skin": 310
       },
-      "total": 150,
+      "total": 930,
       "sigungus": [
         {
           "name": "수원시",
@@ -1488,25 +2675,64 @@
           "name": "의정부시",
           "slug": "uijeongbu",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "민락동",
+              "의정부동",
+              "호원동"
+            ],
+            "nail": [
+              "민락동",
+              "신곡동",
+              "의정부동",
+              "호원동"
+            ],
+            "skin": [
+              "가능동",
+              "금오동",
+              "민락동",
+              "신곡동",
+              "용현동",
+              "의정부동",
+              "장암동",
+              "호원동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "안양시",
           "slug": "anyang",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "관양동",
+              "안양동",
+              "호계동"
+            ],
+            "nail": [
+              "관양동",
+              "비산동",
+              "안양동",
+              "호계동"
+            ],
+            "skin": [
+              "관양동",
+              "비산동",
+              "호계동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "부천시",
@@ -1545,49 +2771,122 @@
           "name": "광명시",
           "slug": "gwangmyeong",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "광명동",
+              "소하동",
+              "일직동",
+              "철산동"
+            ],
+            "nail": [
+              "광명동",
+              "일직동",
+              "철산동",
+              "하안동"
+            ],
+            "skin": [
+              "광명동",
+              "일직동",
+              "철산동",
+              "하안동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "평택시",
           "slug": "pyeongtaek",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "고덕동",
+              "비전동",
+              "신장동",
+              "용이동",
+              "평택동"
+            ],
+            "nail": [
+              "고덕동",
+              "비전동",
+              "용이동",
+              "이충동",
+              "평택동",
+              "합정동"
+            ],
+            "skin": [
+              "고덕동",
+              "비전동",
+              "세교동",
+              "용이동",
+              "통복동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "동두천시",
           "slug": "dongducheon",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "상패동",
+              "지행동"
+            ],
+            "nail": [
+              "생연동",
+              "송내동",
+              "지행동"
+            ],
+            "skin": [
+              "생연동",
+              "송내동",
+              "지행동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "안산시",
           "slug": "ansan",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "고잔동",
+              "본오동",
+              "선부동"
+            ],
+            "nail": [
+              "고잔동",
+              "본오동"
+            ],
+            "skin": [
+              "고잔동",
+              "본오동",
+              "선부동",
+              "원곡동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "고양시",
@@ -1622,157 +2921,417 @@
           "name": "과천시",
           "slug": "gwacheon",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "별양동",
+              "부림동",
+              "중앙동"
+            ],
+            "nail": [
+              "갈현동",
+              "별양동",
+              "부림동",
+              "원문동",
+              "중앙동"
+            ],
+            "skin": [
+              "갈현동",
+              "별양동",
+              "원문동",
+              "중앙동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "구리시",
           "slug": "guri",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "갈매동",
+              "수택동",
+              "인창동"
+            ],
+            "nail": [
+              "갈매동",
+              "수택동",
+              "인창동"
+            ],
+            "skin": [
+              "갈매동",
+              "수택동",
+              "인창동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "남양주시",
           "slug": "namyangju",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "다산동",
+              "별내동",
+              "와부읍",
+              "호평동"
+            ],
+            "nail": [
+              "다산동",
+              "별내동",
+              "오남읍",
+              "진접읍",
+              "평내동",
+              "호평동",
+              "화도읍"
+            ],
+            "skin": [
+              "다산동",
+              "별내동",
+              "호평동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "오산시",
           "slug": "osan",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "궐동",
+              "금암동",
+              "세교동",
+              "수청동",
+              "오산동",
+              "원동",
+              "청학동"
+            ],
+            "nail": [
+              "궐동",
+              "금암동",
+              "누읍동",
+              "세교동",
+              "수청동",
+              "오산동"
+            ],
+            "skin": [
+              "궐동",
+              "수청동",
+              "오산동",
+              "원동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "시흥시",
           "slug": "siheung",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "능곡동",
+              "배곧동",
+              "은행동",
+              "정왕동"
+            ],
+            "nail": [
+              "군자동",
+              "능곡동",
+              "대야동",
+              "배곧동",
+              "은행동",
+              "장현동",
+              "조남동"
+            ],
+            "skin": [
+              "능곡동",
+              "대야동",
+              "배곧동",
+              "은행동",
+              "장곡동",
+              "장현동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "군포시",
           "slug": "gunpo",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "산본동"
+            ],
+            "nail": [
+              "산본동"
+            ],
+            "skin": [
+              "당동",
+              "산본동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "의왕시",
           "slug": "uiwang",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "내손동",
+              "삼동",
+              "오전동",
+              "포일동",
+              "학의동"
+            ],
+            "nail": [
+              "내손동",
+              "삼동",
+              "오전동",
+              "포일동"
+            ],
+            "skin": [
+              "내손동",
+              "삼동",
+              "오전동",
+              "포일동",
+              "학의동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "하남시",
           "slug": "hanam",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "망월동",
+              "신장동",
+              "학암동"
+            ],
+            "nail": [
+              "감이동",
+              "덕풍동",
+              "망월동",
+              "신장동"
+            ],
+            "skin": [
+              "덕풍동",
+              "망월동",
+              "신장동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "용인시",
           "slug": "yongin",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "구갈동",
+              "보정동",
+              "상갈동",
+              "성복동",
+              "역북동",
+              "죽전동",
+              "풍덕천동"
+            ],
+            "nail": [
+              "구갈동",
+              "보정동",
+              "상현동",
+              "성복동",
+              "청덕동",
+              "풍덕천동"
+            ],
+            "skin": [
+              "구갈동",
+              "마북동",
+              "보정동",
+              "성복동",
+              "신갈동",
+              "역북동",
+              "죽전동",
+              "풍덕천동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "파주시",
           "slug": "paju",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "금촌동",
+              "동패동",
+              "목동동",
+              "야당동",
+              "와동동"
+            ],
+            "nail": [
+              "다율동",
+              "동패동",
+              "야당동",
+              "와동동"
+            ],
+            "skin": [
+              "동패동",
+              "목동동",
+              "야당동",
+              "와동동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "이천시",
           "slug": "icheon",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "중리동",
+              "창전동"
+            ],
+            "nail": [
+              "갈산동",
+              "부발읍",
+              "중리동",
+              "증포동",
+              "창전동"
+            ],
+            "skin": [
+              "관고동",
+              "마장면",
+              "부발읍",
+              "안흥동",
+              "중리동",
+              "증포동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "안성시",
           "slug": "anseong",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "공도읍",
+              "석정동",
+              "연지동"
+            ],
+            "nail": [
+              "공도읍",
+              "석정동",
+              "아양동",
+              "옥산동"
+            ],
+            "skin": [
+              "공도읍",
+              "낙원동",
+              "대천동",
+              "석정동",
+              "옥산동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "김포시",
           "slug": "gimpo",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "걸포동",
+              "구래동",
+              "사우동",
+              "운양동",
+              "장기동"
+            ],
+            "nail": [
+              "구래동",
+              "마산동",
+              "사우동",
+              "운양동",
+              "풍무동"
+            ],
+            "skin": [
+              "걸포동",
+              "구래동",
+              "운양동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "화성시",
@@ -1811,85 +3370,213 @@
           "name": "광주시",
           "slug": "gwangju",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "경안동",
+              "신현동",
+              "쌍령동",
+              "역동",
+              "장지동",
+              "태전동"
+            ],
+            "nail": [
+              "경안동",
+              "역동",
+              "장지동",
+              "태전동"
+            ],
+            "skin": [
+              "경안동",
+              "고산동",
+              "신현동",
+              "양벌동",
+              "장지동",
+              "초월읍",
+              "태전동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "양주시",
           "slug": "yangju",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "광사동",
+              "덕계동",
+              "옥정동"
+            ],
+            "nail": [
+              "광사동",
+              "덕계동",
+              "옥정동"
+            ],
+            "skin": [
+              "고암동",
+              "옥정동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "포천시",
           "slug": "pocheon",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "선단동",
+              "소흘읍",
+              "신읍동"
+            ],
+            "nail": [
+              "소흘읍",
+              "신읍동",
+              "영북면",
+              "일동면"
+            ],
+            "skin": [
+              "선단동",
+              "소흘읍",
+              "신읍동",
+              "영북면"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "여주시",
           "slug": "yeoju",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "상동",
+              "점봉동",
+              "창동",
+              "천송동",
+              "하동",
+              "현암동",
+              "홍문동"
+            ],
+            "nail": [
+              "교동",
+              "오학동",
+              "하동",
+              "현암동",
+              "홍문동"
+            ],
+            "skin": [
+              "가남읍",
+              "오학동",
+              "점봉동",
+              "창동",
+              "하동",
+              "현암동",
+              "홍문동"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "연천군",
           "slug": "yeoncheon",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "전곡읍"
+            ],
+            "nail": [
+              "연천읍",
+              "전곡읍"
+            ],
+            "skin": [
+              "연천읍",
+              "전곡읍"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "가평군",
           "slug": "gapyeong",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "가평읍",
+              "조종면",
+              "청평면"
+            ],
+            "nail": [
+              "가평읍",
+              "조종면",
+              "청평면"
+            ],
+            "skin": [
+              "가평읍",
+              "설악면",
+              "조종면",
+              "청평면"
+            ]
+          },
+          "has_data": true
         },
         {
           "name": "양평군",
           "slug": "yangpyeong",
           "counts": {
-            "hair": 0,
-            "nail": 0,
-            "skin": 0
+            "hair": 10,
+            "nail": 10,
+            "skin": 10
           },
-          "total": 0,
-          "dongs": {},
-          "has_data": false
+          "total": 30,
+          "dongs": {
+            "hair": [
+              "강상면",
+              "양평읍",
+              "용문면"
+            ],
+            "nail": [
+              "강상면",
+              "양평읍",
+              "용문면"
+            ],
+            "skin": [
+              "양서면",
+              "양평읍",
+              "용문면"
+            ]
+          },
+          "has_data": true
         }
       ]
     },

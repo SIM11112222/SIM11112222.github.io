@@ -131,6 +131,7 @@ def tool_search(args):
     gu_aliases = {
         "yeonsu": "연수구", "bupyeong": "부평구", "namdong": "남동구", "michuhol": "미추홀구",
         "seohae": "서해구", "yeongjong": "영종구", "gyeyang": "계양구", "geomdan": "검단구",
+        "jemulpo": "제물포구",
         "gangnam": "강남구", "bucheon": "부천시", "suwon": "수원시",
     }
     if gu.lower() in gu_aliases:
@@ -219,6 +220,7 @@ def tool_get_gu(args):
     gu = str(args.get("gu") or args.get("sigungu") or "").strip()
     aliases = {"yeonsu": "연수구", "bupyeong": "부평구", "namdong": "남동구", "michuhol": "미추홀구",
                "seohae": "서해구", "yeongjong": "영종구", "gyeyang": "계양구", "geomdan": "검단구",
+               "jemulpo": "제물포구",
                "gangnam": "강남구", "bucheon": "부천시"}
     if gu.lower() in aliases:
         gu = aliases[gu.lower()]

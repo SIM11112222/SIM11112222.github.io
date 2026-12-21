@@ -44,7 +44,7 @@
         ],
         "operationId": "listSalons",
         "summary": "전체 살롱 데이터",
-        "description": "전체 살롱 1466곳의 상세 정보(주소·전화·영업시간·주차·메뉴·디자이너·Q&A·태그). 기준일 2026-12-21.",
+        "description": "전체 살롱 4022곳의 상세 정보(주소·전화·영업시간·주차·메뉴·디자이너·Q&A·태그). 기준일 2026-12-21.",
         "responses": {
           "200": {
             "description": "살롱 배열",
@@ -73,7 +73,7 @@
                 "example": {
                   "generated_at": "2026-12-21",
                   "updated_at": "2026-12-21",
-                  "count": 1466,
+                  "count": 4022,
                   "salons": [
                     {
                       "id": "1700494654",
@@ -954,7 +954,11 @@
                 "michuhol",
                 "seohae",
                 "yeongjong",
-                "gyeyang"
+                "gyeyang",
+                "geomdan",
+                "jemulpo",
+                "ganghwa",
+                "ongjin"
               ]
             },
             "description": "구 슬러그 (예: yeonsu)"
