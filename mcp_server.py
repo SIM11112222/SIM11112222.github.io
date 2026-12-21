@@ -5,7 +5,7 @@
 ===========================================================
 ChatGPT/Claude 등 MCP 클라이언트에 전국 미용실·네일·피부 디렉토리와
 AI 추천 가이드를 도구(tool)로 붙입니다.
-이 파일이 있는 폴더의 `data/salons.json`·`data/guides.json` 을 읽어 검색·상세 조회만 제공하며 쓰기는 하지 않습니다.
+이 파일이 있는 폴더의 `data/salons/*.json`(시도별 분할) 또는 `data/salons.json`·`data/guides.json` 을 읽어 검색·상세 조회만 제공하며 쓰기는 하지 않습니다.
 
 Claude Desktop 설정 예시 (claude_desktop_config.json):
 {
@@ -27,6 +27,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 DATA_FILE = HERE / "data" / "salons.json"
+DATA_SPLIT_DIR = HERE / "data" / "salons"
 GUIDES_FILE = HERE / "data" / "guides.json"
 PROTOCOL_VERSION = "2024-11-05"
 SERVER_NAME = "korea-beauty-directory"
@@ -36,17 +37,47 @@ _CACHE = {"mtime": None, "salons": [], "updated_at": ""}
 _GUIDE_CACHE = {"mtime": None, "guides": []}
 
 
-def load_salons(force=False):
+def _data_signature():
+    """시도별 분할 파일(data/salons/*.json)이 있으면 그 목록의 (mtime,size) 합, 없으면 salons.json 기준."""
     try:
-        mtime = DATA_FILE.stat().st_mtime
+        if DATA_SPLIT_DIR.is_dir():
+            files = sorted(DATA_SPLIT_DIR.glob("*.json"))
+            if files:
+                return tuple((p.name, p.stat().st_mtime, p.stat().st_size) for p in files)
+        st = DATA_FILE.stat()
+        return ((DATA_FILE.name, st.st_mtime, st.st_size),)
     except OSError:
+        return None
+
+
+def load_salons(force=False):
+    sig = _data_signature()
+    if sig is None:
         return [], ""
-    if force or _CACHE["mtime"] != mtime:
-        with open(DATA_FILE, "r", encoding="utf-8") as f:
-            obj = json.load(f)
-        _CACHE["salons"] = obj.get("salons") or []
-        _CACHE["updated_at"] = obj.get("updated_at") or ""
-        _CACHE["mtime"] = mtime
+    if force or _CACHE["mtime"] != sig:
+        salons = []
+        updated = ""
+        try:
+            files = sorted(DATA_SPLIT_DIR.glob("*.json")) if DATA_SPLIT_DIR.is_dir() else []
+            if files:
+                for p in files:
+                    with open(p, "r", encoding="utf-8") as f:
+                        obj = json.load(f)
+                    if isinstance(obj, dict):
+                        salons.extend(obj.get("salons") or [])
+                        updated = updated or (obj.get("updated_at") or "")
+                    elif isinstance(obj, list):
+                        salons.extend(obj)
+            else:
+                with open(DATA_FILE, "r", encoding="utf-8") as f:
+                    obj = json.load(f)
+                salons = obj.get("salons") or []
+                updated = obj.get("updated_at") or ""
+        except Exception:
+            return _CACHE["salons"], _CACHE["updated_at"]
+        _CACHE["salons"] = salons
+        _CACHE["updated_at"] = updated
+        _CACHE["mtime"] = sig
     return _CACHE["salons"], _CACHE["updated_at"]
 
 

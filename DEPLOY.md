@@ -14,7 +14,7 @@
 | `md/p/{cat}/{id}.md`, `md/guide/{slug}.md`, `md/{sido}/{sigungu}/{cat}.md`, `md/index.md` | 같은 내용의 마크다운 버전 |
 | `llms.txt`, `llms-full.txt` | AI/LLM용 사이트 안내와 전체 매장·가이드 데이터 |
 | `robots.txt`, `sitemap.xml`, `openapi.json` | 검색엔진·AI 크롤러·개발자용 |
-| `data/salons.json`, `data/salons-index.json`, `data/guides.json`, `data/regions.json`, `data/partners-public.json` | 공개 JSON 데이터 (월 마케팅비 등 계약 정보 없음) |
+| `data/salons.json`, `data/salons/{sido_slug}.json`, `data/salons-index.json`, `data/guides.json`, `data/regions.json`, `data/partners-public.json` | 공개 JSON 데이터 (월 마케팅비 등 계약 정보 없음). `data/salons.json`은 경량 요약+시도별 파일 매니페스트, 전체 상세 레코드는 `data/salons/{sido_slug}.json`(시도별 분할, 50MB 제한 대응) |
 | `assets/` | CSS·JS·OG 이미지·파비콘 |
 | `mcp_server.py` | Read-only MCP 서버 (ChatGPT/Claude에 도구로 연결, 선택) — `search_salons`·`get_salon`·`search_guides`·`list_regions`·`get_gu_salons` |
 | `ping_indexnow.py` | Bing·IndexNow 즉시 색인 요청 스크립트 |
@@ -133,7 +133,7 @@ server {
 
 ## 6. AI(MCP) 연결 — 선택
 
-`mcp_server.py`는 이 폴더의 `data/salons.json`을 읽는 읽기 전용 MCP 서버입니다. Python 표준 라이브러리만으로 동작합니다.
+`mcp_server.py`는 이 폴더의 `data/salons/*.json`(시도별 분할 전체 데이터, 없으면 `data/salons.json`)을 읽는 읽기 전용 MCP 서버입니다. Python 표준 라이브러리만으로 동작합니다.
 
 - **Claude Desktop**: `claude_desktop_config.json`에 아래 추가 후 재시작
   ```json
