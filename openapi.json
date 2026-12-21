@@ -535,7 +535,7 @@
           "ai"
         ],
         "operationId": "getGuMarkdown",
-        "summary": "(호환) 인천 구별 미용실 목록 마크다운",
+        "summary": "(호환) 인천 시군구 미용실 목록 마크다운",
         "parameters": [
           {
             "name": "gu",

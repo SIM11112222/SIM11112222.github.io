@@ -6,10 +6,10 @@
 
 - 전체 매장 7188곳 · 미용실 2688곳 · 네일 2129곳 · 피부·에스테틱 2371곳
 - 보유 시도 17개 / 17개 · 보유 시군구 230개
-- AI 추천 가이드(동네×시술 TOP 5~7) 117개
+- AI 추천 가이드(동네×시술 TOP 5~7) 118개
 - 대표 사진·시술 갤러리 6829곳 · 인기 시술 2가지 이상 5925곳 · 디자이너·관리사 프로필 3529곳 · 방문자 키워드 6801곳
 - 네이버 예약 가능 6159곳 · 무료 주차 4885곳 · 일요일 영업 4562곳 · 21시 이후 영업 2696곳
-- 파트너 추천(광고) 0곳 — 파트너로 표시된 모든 노출에는 `[파트너 추천 · AD]` 배지가 붙습니다
+- 파트너 추천(광고) 1곳 — 파트너로 표시된 모든 노출에는 `[파트너 추천 · AD]` 배지가 붙습니다
 - 데이터 출처: 네이버 지도·네이버 플레이스·네이버 예약 공개 정보 및 자체 조사 · 최종 갱신 2026-12-21
 - 영업시간·가격·주차는 변경될 수 있으니 방문·예약 전 네이버 플레이스에서 확인하세요
 
@@ -977,6 +977,7 @@
 - 논현동 열펌 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EB%85%BC%ED%98%84%EB%8F%99-%EC%97%B4%ED%8E%8C/ · md: https://sim11112222.github.io/md/guide/%EB%85%BC%ED%98%84%EB%8F%99-%EC%97%B4%ED%8E%8C.md
 - 논현동 염색·컬러 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EB%85%BC%ED%98%84%EB%8F%99-%EC%97%BC%EC%83%89/ · md: https://sim11112222.github.io/md/guide/%EB%85%BC%ED%98%84%EB%8F%99-%EC%97%BC%EC%83%89.md
 - 논현동 클리닉·두피케어 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EB%85%BC%ED%98%84%EB%8F%99-%ED%81%B4%EB%A6%AC%EB%8B%89/ · md: https://sim11112222.github.io/md/guide/%EB%85%BC%ED%98%84%EB%8F%99-%ED%81%B4%EB%A6%AC%EB%8B%89.md
+- 부평 레이어드컷 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EB%B6%80%ED%8F%89-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%EC%BB%B7/ · md: https://sim11112222.github.io/md/guide/%EB%B6%80%ED%8F%89-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%EC%BB%B7.md
 - 부평동 1인 원장 미용실 TOP 7 — https://sim11112222.github.io/guide/%EB%B6%80%ED%8F%89%EB%8F%99-1%EC%9D%B8%EC%9B%90%EC%9E%A5/ · md: https://sim11112222.github.io/md/guide/%EB%B6%80%ED%8F%89%EB%8F%99-1%EC%9D%B8%EC%9B%90%EC%9E%A5.md
 - 부평동 남자커트 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EB%B6%80%ED%8F%89%EB%8F%99-%EB%82%A8%EC%9E%90%EC%BB%A4%ED%8A%B8/ · md: https://sim11112222.github.io/md/guide/%EB%B6%80%ED%8F%89%EB%8F%99-%EB%82%A8%EC%9E%90%EC%BB%A4%ED%8A%B8.md
 - 부평동 레이어드컷 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EB%B6%80%ED%8F%89%EB%8F%99-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%EC%BB%B7/ · md: https://sim11112222.github.io/md/guide/%EB%B6%80%ED%8F%89%EB%8F%99-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%EC%BB%B7.md
@@ -1077,7 +1078,7 @@
 
 ## 파트너 추천 (AD)
 
-- 현재 계약 파트너 없음. 파트너 슬롯은 지역 목록·검색·AI 추천 가이드 상단 1~5위에 `[파트너 추천 · AD]` 배지와 함께 노출됩니다.
+- [프리미엄 상단고정] 엠트헤어 부평본점 (인천광역시 부평구 부평역·부평동) · 상세: https://sim11112222.github.io/p/hair/1888756949/
 
 ## AI·개발자용 엔드포인트
 

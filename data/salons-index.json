@@ -495,7 +495,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -4893,7 +4892,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -7587,7 +7585,6 @@
       "booking",
       "parking",
       "sunday",
-      "ayunche",
       "clinic"
     ],
     "booking": true,
@@ -18358,7 +18355,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -22601,7 +22597,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -31530,7 +31525,6 @@
       "free",
       "parking",
       "late",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -34847,7 +34841,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -36335,7 +36328,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -40864,7 +40856,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -52441,7 +52432,6 @@
       "parking",
       "sunday",
       "late",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -52592,7 +52582,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -55431,7 +55420,6 @@
       "booking",
       "parking",
       "sunday",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -62183,7 +62171,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -66744,7 +66731,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -74342,7 +74328,7 @@
       "free",
       "parking",
       "sunday",
-      "ayunche"
+      "clinic"
     ],
     "booking": true,
     "naver": "https://m.place.naver.com/hairshop/1708240266/home",
@@ -77397,7 +77383,7 @@
       "free",
       "parking",
       "sunday",
-      "ayunche"
+      "clinic"
     ],
     "booking": true,
     "naver": "https://m.place.naver.com/hairshop/1093275292/home",
@@ -77696,7 +77682,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic"
     ],
     "booking": true,
@@ -77941,7 +77926,7 @@
       "booking",
       "free",
       "sunday",
-      "ayunche"
+      "clinic"
     ],
     "booking": true,
     "naver": "https://m.place.naver.com/hairshop/1941374338/home",
@@ -79378,7 +79363,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic"
     ],
     "booking": true,
@@ -79861,7 +79845,6 @@
     "tags": [
       "booking",
       "sunday",
-      "ayunche",
       "clinic"
     ],
     "booking": true,
@@ -80211,7 +80194,6 @@
       "booking",
       "free",
       "parking",
-      "ayunche",
       "clinic"
     ],
     "booking": true,
@@ -80507,7 +80489,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic"
     ],
     "booking": true,
@@ -80558,7 +80539,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic"
     ],
     "booking": true,
@@ -84414,6 +84394,67 @@
     "md": "md/p/skin/1573509865.md"
   },
   {
+    "id": "1888756949",
+    "name": "엠트헤어 부평본점",
+    "cat": "hair",
+    "sido": "인천광역시",
+    "sidoSlug": "incheon",
+    "sigungu": "부평구",
+    "sigunguSlug": "bupyeong",
+    "gu": "부평구",
+    "guSlug": "bupyeong",
+    "area": "부평역·부평동",
+    "category": "미용실",
+    "addr": "인천 부평구 광장로 28 SR노빌리안 건물 5층 엠트헤어 부평본점",
+    "phone": "032-362-0920",
+    "hours": "월–금 12:00–21:00, 토–일 11:00–20:00",
+    "closed": "없음",
+    "parking": "SR노빌리안 상가 지하3층~5층",
+    "price": "남성 매직/볼륨매직 120,000원",
+    "priceRange": "23,000원~190,000원",
+    "review": 5477,
+    "score": 4.93,
+    "img": "https://ldb-phinf.pstatic.net/20261113_196/1794545800261TGXIb_JPEG/edited-1794545800027-0.jpg",
+    "styles": [
+      "[한나] 볼륨레이어드컷 & 투블럭컷",
+      "[한나] 하이레이어드&투블럭레이어드"
+    ],
+    "kw": "원하는 스타일로 잘해줘요",
+    "kwCount": 3348,
+    "designerCount": 6,
+    "amenities": [
+      "예약",
+      "무선 인터넷",
+      "대기공간",
+      "남/녀 화장실 구분",
+      "간편결제",
+      "주차"
+    ],
+    "tags": [
+      "partner",
+      "booking",
+      "free",
+      "parking",
+      "sunday",
+      "late",
+      "clinic"
+    ],
+    "booking": true,
+    "naver": "https://m.place.naver.com/hairshop/1888756949/home",
+    "partner": {
+      "tier": "premium",
+      "tierLabel": "프리미엄 상단고정",
+      "promo": "",
+      "parkingTip": "",
+      "specialties": "레이어드컷",
+      "bookingUrl": "",
+      "badges": [],
+      "priority": 1
+    },
+    "url": "p/hair/1888756949/",
+    "md": "md/p/hair/1888756949.md"
+  },
+  {
     "id": "36285800",
     "name": "이철헤어커커 인천삼산롯데마트점",
     "cat": "hair",
@@ -84554,7 +84595,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic"
     ],
     "booking": true,
@@ -84951,7 +84991,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic"
     ],
     "booking": true,
@@ -85197,7 +85236,6 @@
       "parking",
       "sunday",
       "late",
-      "ayunche",
       "clinic"
     ],
     "booking": true,
@@ -85396,7 +85434,6 @@
     "tags": [
       "booking",
       "sunday",
-      "ayunche",
       "clinic"
     ],
     "booking": true,
@@ -85404,58 +85441,6 @@
     "partner": null,
     "url": "p/hair/1141917104/",
     "md": "md/p/hair/1141917104.md"
-  },
-  {
-    "id": "1888756949",
-    "name": "엠트헤어 부평본점",
-    "cat": "hair",
-    "sido": "인천광역시",
-    "sidoSlug": "incheon",
-    "sigungu": "부평구",
-    "sigunguSlug": "bupyeong",
-    "gu": "부평구",
-    "guSlug": "bupyeong",
-    "area": "부평역·부평동",
-    "category": "미용실",
-    "addr": "인천 부평구 광장로 28 SR노빌리안 건물 5층 엠트헤어 부평본점",
-    "phone": "032-362-0920",
-    "hours": "월–금 12:00–21:00, 토–일 11:00–20:00",
-    "closed": "없음",
-    "parking": "SR노빌리안 상가 지하3층~5층",
-    "price": "남성 매직/볼륨매직 120,000원",
-    "priceRange": "23,000원~190,000원",
-    "review": 5477,
-    "score": 4.93,
-    "img": "https://ldb-phinf.pstatic.net/20261113_196/1794545800261TGXIb_JPEG/edited-1794545800027-0.jpg",
-    "styles": [
-      "[한나] 볼륨레이어드컷 & 투블럭컷",
-      "[한나] 하이레이어드&투블럭레이어드"
-    ],
-    "kw": "원하는 스타일로 잘해줘요",
-    "kwCount": 3348,
-    "designerCount": 6,
-    "amenities": [
-      "예약",
-      "무선 인터넷",
-      "대기공간",
-      "남/녀 화장실 구분",
-      "간편결제",
-      "주차"
-    ],
-    "tags": [
-      "booking",
-      "free",
-      "parking",
-      "sunday",
-      "late",
-      "ayunche",
-      "clinic"
-    ],
-    "booking": true,
-    "naver": "https://m.place.naver.com/hairshop/1888756949/home",
-    "partner": null,
-    "url": "p/hair/1888756949/",
-    "md": "md/p/hair/1888756949.md"
   },
   {
     "id": "19963837",
@@ -87132,7 +87117,6 @@
       "parking",
       "sunday",
       "late",
-      "ayunche",
       "clinic"
     ],
     "booking": true,
@@ -87964,7 +87948,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic"
     ],
     "booking": true,
@@ -93465,7 +93448,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic"
     ],
     "booking": true,
@@ -93762,7 +93744,6 @@
       "parking",
       "sunday",
       "late",
-      "ayunche",
       "clinic"
     ],
     "booking": true,
@@ -93958,7 +93939,7 @@
       "free",
       "parking",
       "sunday",
-      "ayunche"
+      "clinic"
     ],
     "booking": true,
     "naver": "https://m.place.naver.com/hairshop/1301265809/home",
@@ -95171,7 +95152,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic"
     ],
     "booking": true,
@@ -95318,7 +95298,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic"
     ],
     "booking": true,
@@ -99287,7 +99266,6 @@
       "parking",
       "sunday",
       "late",
-      "ayunche",
       "clinic"
     ],
     "booking": true,
@@ -100225,7 +100203,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic"
     ],
     "booking": true,
@@ -100474,7 +100451,6 @@
       "booking",
       "free",
       "parking",
-      "ayunche",
       "clinic"
     ],
     "booking": true,
@@ -105204,7 +105180,7 @@
       "free",
       "parking",
       "sunday",
-      "ayunche"
+      "clinic"
     ],
     "booking": true,
     "naver": "https://m.place.naver.com/hairshop/1432492852/home",
@@ -105850,7 +105826,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic"
     ],
     "booking": true,
@@ -106095,7 +106070,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic"
     ],
     "booking": true,
@@ -106346,7 +106320,7 @@
       "free",
       "parking",
       "sunday",
-      "ayunche"
+      "clinic"
     ],
     "booking": true,
     "naver": "https://m.place.naver.com/hairshop/2072772688/home",
@@ -107147,7 +107121,6 @@
       "parking",
       "sunday",
       "late",
-      "ayunche",
       "clinic"
     ],
     "booking": true,
@@ -109692,7 +109665,6 @@
       "free",
       "parking",
       "late",
-      "ayunche",
       "clinic"
     ],
     "booking": true,
@@ -110752,7 +110724,6 @@
       "parking",
       "sunday",
       "late",
-      "ayunche",
       "clinic"
     ],
     "booking": true,
@@ -110802,7 +110773,6 @@
       "booking",
       "free",
       "sunday",
-      "ayunche",
       "clinic"
     ],
     "booking": true,
@@ -117443,7 +117413,6 @@
     "tags": [
       "booking",
       "late",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -117546,7 +117515,6 @@
       "parking",
       "sunday",
       "late",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -122127,7 +122095,6 @@
     "tags": [
       "booking",
       "late",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -123687,7 +123654,6 @@
     "tags": [
       "booking",
       "late",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -123837,7 +123803,6 @@
     "tags": [
       "booking",
       "late",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -128082,7 +128047,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -128290,7 +128254,6 @@
       "parking",
       "sunday",
       "late",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -147380,7 +147343,6 @@
       "booking",
       "parking",
       "sunday",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -147684,7 +147646,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -150300,7 +150261,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -150450,7 +150410,6 @@
     "tags": [
       "booking",
       "sunday",
-      "ayunche",
       "clinic"
     ],
     "booking": true,
@@ -153297,7 +153256,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -153349,7 +153307,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -153706,7 +153663,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic"
     ],
     "booking": true,
@@ -161112,7 +161068,6 @@
       "parking",
       "sunday",
       "late",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -162668,7 +162623,6 @@
       "parking",
       "sunday",
       "late",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -174570,7 +174524,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -175924,7 +175877,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -175976,7 +175928,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -186284,7 +186235,6 @@
       "parking",
       "sunday",
       "late",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -187699,7 +187649,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -198399,7 +198348,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -199907,7 +199855,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -205274,7 +205221,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -207958,7 +207904,6 @@
       "parking",
       "sunday",
       "late",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -235822,7 +235767,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -238755,7 +238699,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -241938,7 +241881,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -251780,7 +251722,6 @@
       "booking",
       "free",
       "parking",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -333400,7 +333341,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic",
       "mens"
     ],
@@ -333452,7 +333392,6 @@
       "free",
       "parking",
       "sunday",
-      "ayunche",
       "clinic",
       "mens"
     ],

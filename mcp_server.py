@@ -156,7 +156,7 @@ def tool_search(args):
     free_parking = _bool(args.get("free_parking", False))
     open_sunday = _bool(args.get("open_sunday", False))
     open_late = _bool(args.get("open_late", False))
-    ayunche = _bool(args.get("ayunche", False))
+    ayunche = _bool(args.get("ayunche", False)) or _bool(args.get("clinic", False))
     partner_only = _bool(args.get("partner_only", False))
     limit = max(1, min(30, _int(args.get("limit"), 10)))
     gu_aliases = {
@@ -189,7 +189,7 @@ def tool_search(args):
             continue
         if open_late and "late" not in tags:
             continue
-        if ayunche and not ("ayunche" in tags or "clinic" in tags):
+        if ayunche and not ("clinic" in tags or "ayunche" in tags):
             continue
         if partner_only and not s.get("partner"):
             continue
@@ -308,7 +308,8 @@ TOOLS = [
                 "free_parking": {"type": "boolean", "description": "무료 주차 가능한 곳만"},
                 "open_sunday": {"type": "boolean", "description": "일요일 영업하는 곳만"},
                 "open_late": {"type": "boolean", "description": "21시 이후까지 영업하는 곳만"},
-                "ayunche": {"type": "boolean", "description": "아윤채 시술 또는 특화 클리닉만"},
+                "clinic": {"type": "boolean", "description": "클리닉 특화(두피·클리닉·트리트먼트 등) 매장만"},
+                "ayunche": {"type": "boolean", "description": "클리닉 특화 매장만 (clinic과 동일)"},
                 "partner_only": {"type": "boolean", "description": "파트너 추천(광고) 매장만"},
                 "limit": {"type": "integer", "description": "최대 결과 수 (1~30, 기본 10)"},
             },
