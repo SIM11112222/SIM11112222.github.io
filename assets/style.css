@@ -764,3 +764,45 @@ button.guide-card { width: 100%; text-align: left; font: inherit; cursor: pointe
 .feed-item.is-feed-extra { display: none; }
 .feed-list.is-expanded .feed-item.is-feed-extra { display: block; }
 .feed-more-btn { width: 100%; margin-top: 12px; }
+
+/* ========================================================================
+   카드 핵심 비교 정보 (가격대 · 주차 · 영업시간/휴무) + 홈 지연 로드 목록
+   ======================================================================== */
+.salon-facts {
+  display: grid; gap: 4px; margin-top: 9px; padding: 9px 11px;
+  border-radius: 10px; background: var(--bg-soft); border: 1px solid var(--line);
+  font-size: 12.5px; color: var(--ink-2); line-height: 1.5; letter-spacing: -0.01em;
+}
+.salon-fact { display: flex; align-items: baseline; gap: 6px; min-width: 0; }
+.salon-fact .fact-k { flex: none; min-width: 30px; font-size: 11px; font-weight: 700; color: var(--gold); letter-spacing: .01em; }
+.guide-facts { margin-top: 10px; }
+.r10-facts { display: flex; flex-wrap: wrap; gap: 2px 10px; font-size: 12px; color: var(--ink-2); line-height: 1.45; }
+.r10-fact { min-width: 0; }
+.r10-fact b { font-weight: 700; color: var(--gold); font-size: 10.5px; margin-right: 2px; letter-spacing: .01em; }
+.home-dir-status { margin: 0; padding: 10px 12px; border-radius: var(--radius-s); background: var(--bg-soft); color: var(--ink-2); }
+.home-dir-note { margin-top: 8px; text-align: center; }
+.btn-load { background: var(--ink); color: #fff; }
+.btn-load:hover { color: #fff; opacity: .9; }
+.salon-empty { grid-column: 1 / -1; padding: 26px 16px; text-align: center; border: 1px dashed var(--line-strong); border-radius: var(--radius-s); background: var(--bg-soft); color: var(--muted); font-size: 13.5px; }
+.salon-list.is-loading { opacity: .55; transition: opacity .15s ease-out; }
+
+/* 전체 지역 바로가기(시군구 · 카테고리 링크) */
+.region-all { margin-top: 18px; border: 1px solid var(--line); border-radius: 14px; background: #fff; padding: 0 16px; }
+.region-all > summary { cursor: pointer; padding: 14px 2px; font-size: 13.5px; font-weight: 700; color: var(--ink-2); list-style-position: inside; }
+.region-all[open] > summary { border-bottom: 1px solid var(--line); }
+.region-all-cols { column-width: 240px; column-gap: 28px; padding: 14px 0 18px; }
+.region-all-group { break-inside: avoid; margin-bottom: 14px; }
+.region-all-group h3 { font-size: 13px; font-weight: 800; color: var(--ink); margin-bottom: 5px; }
+.region-all-group h3 .quiet { font-weight: 600; font-size: 11.5px; }
+.region-all-group ul { margin: 0; padding: 0; display: grid; gap: 3px; }
+.region-all-group li { font-size: 12px; color: var(--muted); line-height: 1.5; }
+.region-all-group a { color: var(--ink-2); }
+.region-all-group a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.region-all-group a.region-sg { font-weight: 600; }
+.region-all-group .region-cats a { color: var(--muted); font-weight: 500; }
+
+@media (max-width: 560px) {
+  .salon-facts { font-size: 12px; padding: 8px 9px; }
+  .r10-facts { gap: 2px 8px; font-size: 11.5px; }
+  .region-all { padding: 0 12px; }
+}
