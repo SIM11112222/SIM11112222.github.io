@@ -4,11 +4,11 @@
 
 ## 한눈에 보기
 
-- 전체 매장 7279곳 · 미용실 2719곳 · 네일 2159곳 · 피부·에스테틱 2401곳
+- 전체 매장 12412곳 · 미용실 6264곳 · 네일 3357곳 · 피부·에스테틱 2791곳
 - 보유 시도 17개 / 17개 · 보유 시군구 230개
 - AI 추천 가이드(동네×시술 TOP 5~7) 118개
-- 대표 사진·시술 갤러리 6917곳 · 인기 시술 2가지 이상 6009곳 · 디자이너·관리사 프로필 3582곳 · 방문자 키워드 6890곳
-- 네이버 예약 가능 6245곳 · 무료 주차 4962곳 · 일요일 영업 4618곳 · 21시 이후 영업 2728곳
+- 대표 사진·시술 갤러리 11428곳 · 인기 시술 2가지 이상 9467곳 · 디자이너·관리사 프로필 5425곳 · 방문자 키워드 11567곳
+- 네이버 예약 가능 9460곳 · 무료 주차 7405곳 · 일요일 영업 7441곳 · 21시 이후 영업 3771곳
 - 파트너 추천(광고) 1곳 — 파트너로 표시된 모든 노출에는 `[파트너 추천 · AD]` 배지가 붙습니다
 - 데이터 출처: 네이버 지도·네이버 플레이스·네이버 예약 공개 정보 및 자체 조사 · 최종 갱신 2026-12-21
 - 영업시간·가격·주차는 변경될 수 있으니 방문·예약 전 네이버 플레이스에서 확인하세요
@@ -219,48 +219,48 @@
     - https://sim11112222.github.io/daegu/gunwi/hair/ · md: https://sim11112222.github.io/md/daegu/gunwi/hair.md
     - https://sim11112222.github.io/daegu/gunwi/nail/ · md: https://sim11112222.github.io/md/daegu/gunwi/nail.md
     - https://sim11112222.github.io/daegu/gunwi/skin/ · md: https://sim11112222.github.io/md/daegu/gunwi/skin.md
-- 인천광역시 — 886곳 (미용실 498 · 네일 123 · 피부 265) · HTML: https://sim11112222.github.io/kr/incheon/
-  - 인천광역시 제물포구 (미용실 10, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/incheon/jemulpo/
+- 인천광역시 — 6019곳 (미용실 4043 · 네일 1321 · 피부 655) · HTML: https://sim11112222.github.io/kr/incheon/
+  - 인천광역시 제물포구 (미용실 281, 네일샵 41, 피부·에스테틱 26) · https://sim11112222.github.io/incheon/jemulpo/
     - https://sim11112222.github.io/incheon/jemulpo/hair/ · md: https://sim11112222.github.io/md/incheon/jemulpo/hair.md
     - https://sim11112222.github.io/incheon/jemulpo/nail/ · md: https://sim11112222.github.io/md/incheon/jemulpo/nail.md
     - https://sim11112222.github.io/incheon/jemulpo/skin/ · md: https://sim11112222.github.io/md/incheon/jemulpo/skin.md
-  - 인천광역시 미추홀구 (미용실 65, 네일샵 15, 피부·에스테틱 50) · https://sim11112222.github.io/incheon/michuhol/
+  - 인천광역시 미추홀구 (미용실 471, 네일샵 211, 피부·에스테틱 82) · https://sim11112222.github.io/incheon/michuhol/
     - https://sim11112222.github.io/incheon/michuhol/hair/ · md: https://sim11112222.github.io/md/incheon/michuhol/hair.md
     - https://sim11112222.github.io/incheon/michuhol/nail/ · md: https://sim11112222.github.io/md/incheon/michuhol/nail.md
     - https://sim11112222.github.io/incheon/michuhol/skin/ · md: https://sim11112222.github.io/md/incheon/michuhol/skin.md
-  - 인천광역시 연수구 (미용실 147, 네일샵 15, 피부·에스테틱 50) · https://sim11112222.github.io/incheon/yeonsu/
+  - 인천광역시 연수구 (미용실 501, 네일샵 211, 피부·에스테틱 99) · https://sim11112222.github.io/incheon/yeonsu/
     - https://sim11112222.github.io/incheon/yeonsu/hair/ · md: https://sim11112222.github.io/md/incheon/yeonsu/hair.md
     - https://sim11112222.github.io/incheon/yeonsu/nail/ · md: https://sim11112222.github.io/md/incheon/yeonsu/nail.md
     - https://sim11112222.github.io/incheon/yeonsu/skin/ · md: https://sim11112222.github.io/md/incheon/yeonsu/skin.md
-  - 인천광역시 남동구 (미용실 79, 네일샵 15, 피부·에스테틱 49) · https://sim11112222.github.io/incheon/namdong/
+  - 인천광역시 남동구 (미용실 592, 네일샵 213, 피부·에스테틱 101) · https://sim11112222.github.io/incheon/namdong/
     - https://sim11112222.github.io/incheon/namdong/hair/ · md: https://sim11112222.github.io/md/incheon/namdong/hair.md
     - https://sim11112222.github.io/incheon/namdong/nail/ · md: https://sim11112222.github.io/md/incheon/namdong/nail.md
     - https://sim11112222.github.io/incheon/namdong/skin/ · md: https://sim11112222.github.io/md/incheon/namdong/skin.md
-  - 인천광역시 부평구 (미용실 83, 네일샵 15, 피부·에스테틱 50) · https://sim11112222.github.io/incheon/bupyeong/
+  - 인천광역시 부평구 (미용실 550, 네일샵 215, 피부·에스테틱 85) · https://sim11112222.github.io/incheon/bupyeong/
     - https://sim11112222.github.io/incheon/bupyeong/hair/ · md: https://sim11112222.github.io/md/incheon/bupyeong/hair.md
     - https://sim11112222.github.io/incheon/bupyeong/nail/ · md: https://sim11112222.github.io/md/incheon/bupyeong/nail.md
     - https://sim11112222.github.io/incheon/bupyeong/skin/ · md: https://sim11112222.github.io/md/incheon/bupyeong/skin.md
-  - 인천광역시 계양구 (미용실 13, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/incheon/gyeyang/
+  - 인천광역시 계양구 (미용실 414, 네일샵 121, 피부·에스테틱 64) · https://sim11112222.github.io/incheon/gyeyang/
     - https://sim11112222.github.io/incheon/gyeyang/hair/ · md: https://sim11112222.github.io/md/incheon/gyeyang/hair.md
     - https://sim11112222.github.io/incheon/gyeyang/nail/ · md: https://sim11112222.github.io/md/incheon/gyeyang/nail.md
     - https://sim11112222.github.io/incheon/gyeyang/skin/ · md: https://sim11112222.github.io/md/incheon/gyeyang/skin.md
-  - 인천광역시 서해구 (미용실 49, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/incheon/seohae/
+  - 인천광역시 서해구 (미용실 570, 네일샵 133, 피부·에스테틱 68) · https://sim11112222.github.io/incheon/seohae/
     - https://sim11112222.github.io/incheon/seohae/hair/ · md: https://sim11112222.github.io/md/incheon/seohae/hair.md
     - https://sim11112222.github.io/incheon/seohae/nail/ · md: https://sim11112222.github.io/md/incheon/seohae/nail.md
     - https://sim11112222.github.io/incheon/seohae/skin/ · md: https://sim11112222.github.io/md/incheon/seohae/skin.md
-  - 인천광역시 영종구 (미용실 22, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/incheon/yeongjong/
+  - 인천광역시 영종구 (미용실 170, 네일샵 68, 피부·에스테틱 49) · https://sim11112222.github.io/incheon/yeongjong/
     - https://sim11112222.github.io/incheon/yeongjong/hair/ · md: https://sim11112222.github.io/md/incheon/yeongjong/hair.md
     - https://sim11112222.github.io/incheon/yeongjong/nail/ · md: https://sim11112222.github.io/md/incheon/yeongjong/nail.md
     - https://sim11112222.github.io/incheon/yeongjong/skin/ · md: https://sim11112222.github.io/md/incheon/yeongjong/skin.md
-  - 인천광역시 검단구 (미용실 10, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/incheon/geomdan/
+  - 인천광역시 검단구 (미용실 338, 네일샵 84, 피부·에스테틱 62) · https://sim11112222.github.io/incheon/geomdan/
     - https://sim11112222.github.io/incheon/geomdan/hair/ · md: https://sim11112222.github.io/md/incheon/geomdan/hair.md
     - https://sim11112222.github.io/incheon/geomdan/nail/ · md: https://sim11112222.github.io/md/incheon/geomdan/nail.md
     - https://sim11112222.github.io/incheon/geomdan/skin/ · md: https://sim11112222.github.io/md/incheon/geomdan/skin.md
-  - 인천광역시 강화군 (미용실 10, 네일샵 10, 피부·에스테틱 10) · https://sim11112222.github.io/incheon/ganghwa/
+  - 인천광역시 강화군 (미용실 138, 네일샵 21, 피부·에스테틱 13) · https://sim11112222.github.io/incheon/ganghwa/
     - https://sim11112222.github.io/incheon/ganghwa/hair/ · md: https://sim11112222.github.io/md/incheon/ganghwa/hair.md
     - https://sim11112222.github.io/incheon/ganghwa/nail/ · md: https://sim11112222.github.io/md/incheon/ganghwa/nail.md
     - https://sim11112222.github.io/incheon/ganghwa/skin/ · md: https://sim11112222.github.io/md/incheon/ganghwa/skin.md
-  - 인천광역시 옹진군 (미용실 10, 네일샵 3, 피부·에스테틱 6) · https://sim11112222.github.io/incheon/ongjin/
+  - 인천광역시 옹진군 (미용실 18, 네일샵 3, 피부·에스테틱 6) · https://sim11112222.github.io/incheon/ongjin/
     - https://sim11112222.github.io/incheon/ongjin/hair/ · md: https://sim11112222.github.io/md/incheon/ongjin/hair.md
     - https://sim11112222.github.io/incheon/ongjin/nail/ · md: https://sim11112222.github.io/md/incheon/ongjin/nail.md
     - https://sim11112222.github.io/incheon/ongjin/skin/ · md: https://sim11112222.github.io/md/incheon/ongjin/skin.md
@@ -957,12 +957,20 @@
 
 상단에 문장형 추천 요약, 비교표, ItemList + FAQPage JSON-LD, 마크다운 버전을 제공하는 자동 생성 랜딩페이지입니다.
 
+- 가정동 1인 원장 미용실 TOP 7 — https://sim11112222.github.io/guide/%EA%B0%80%EC%A0%95%EB%8F%99-1%EC%9D%B8%EC%9B%90%EC%9E%A5/ · md: https://sim11112222.github.io/md/guide/%EA%B0%80%EC%A0%95%EB%8F%99-1%EC%9D%B8%EC%9B%90%EC%9E%A5.md
 - 가정동 남자커트 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EA%B0%80%EC%A0%95%EB%8F%99-%EB%82%A8%EC%9E%90%EC%BB%A4%ED%8A%B8/ · md: https://sim11112222.github.io/md/guide/%EA%B0%80%EC%A0%95%EB%8F%99-%EB%82%A8%EC%9E%90%EC%BB%A4%ED%8A%B8.md
 - 가정동 레이어드컷 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EA%B0%80%EC%A0%95%EB%8F%99-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%EC%BB%B7/ · md: https://sim11112222.github.io/md/guide/%EA%B0%80%EC%A0%95%EB%8F%99-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%EC%BB%B7.md
 - 가정동 복구펌 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EA%B0%80%EC%A0%95%EB%8F%99-%EB%B3%B5%EA%B5%AC%ED%8E%8C/ · md: https://sim11112222.github.io/md/guide/%EA%B0%80%EC%A0%95%EB%8F%99-%EB%B3%B5%EA%B5%AC%ED%8E%8C.md
 - 가정동 열펌 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EA%B0%80%EC%A0%95%EB%8F%99-%EC%97%B4%ED%8E%8C/ · md: https://sim11112222.github.io/md/guide/%EA%B0%80%EC%A0%95%EB%8F%99-%EC%97%B4%ED%8E%8C.md
 - 가정동 염색·컬러 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EA%B0%80%EC%A0%95%EB%8F%99-%EC%97%BC%EC%83%89/ · md: https://sim11112222.github.io/md/guide/%EA%B0%80%EC%A0%95%EB%8F%99-%EC%97%BC%EC%83%89.md
+- 가정동 주차가 편한 미용실 TOP 7 — https://sim11112222.github.io/guide/%EA%B0%80%EC%A0%95%EB%8F%99-%EC%A3%BC%EC%B0%A8%ED%8E%B8%ED%95%9C-%EB%AF%B8%EC%9A%A9%EC%8B%A4/ · md: https://sim11112222.github.io/md/guide/%EA%B0%80%EC%A0%95%EB%8F%99-%EC%A3%BC%EC%B0%A8%ED%8E%B8%ED%95%9C-%EB%AF%B8%EC%9A%A9%EC%8B%A4.md
 - 가정동 클리닉·두피케어 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EA%B0%80%EC%A0%95%EB%8F%99-%ED%81%B4%EB%A6%AC%EB%8B%89/ · md: https://sim11112222.github.io/md/guide/%EA%B0%80%EC%A0%95%EB%8F%99-%ED%81%B4%EB%A6%AC%EB%8B%89.md
+- 계산동 남자커트 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EA%B3%84%EC%82%B0%EB%8F%99-%EB%82%A8%EC%9E%90%EC%BB%A4%ED%8A%B8/ · md: https://sim11112222.github.io/md/guide/%EA%B3%84%EC%82%B0%EB%8F%99-%EB%82%A8%EC%9E%90%EC%BB%A4%ED%8A%B8.md
+- 계산동 레이어드컷 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EA%B3%84%EC%82%B0%EB%8F%99-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%EC%BB%B7/ · md: https://sim11112222.github.io/md/guide/%EA%B3%84%EC%82%B0%EB%8F%99-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%EC%BB%B7.md
+- 계산동 복구펌 잘하는 미용실 TOP 5 — https://sim11112222.github.io/guide/%EA%B3%84%EC%82%B0%EB%8F%99-%EB%B3%B5%EA%B5%AC%ED%8E%8C/ · md: https://sim11112222.github.io/md/guide/%EA%B3%84%EC%82%B0%EB%8F%99-%EB%B3%B5%EA%B5%AC%ED%8E%8C.md
+- 계산동 열펌 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EA%B3%84%EC%82%B0%EB%8F%99-%EC%97%B4%ED%8E%8C/ · md: https://sim11112222.github.io/md/guide/%EA%B3%84%EC%82%B0%EB%8F%99-%EC%97%B4%ED%8E%8C.md
+- 계산동 염색·컬러 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EA%B3%84%EC%82%B0%EB%8F%99-%EC%97%BC%EC%83%89/ · md: https://sim11112222.github.io/md/guide/%EA%B3%84%EC%82%B0%EB%8F%99-%EC%97%BC%EC%83%89.md
+- 계산동 클리닉·두피케어 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EA%B3%84%EC%82%B0%EB%8F%99-%ED%81%B4%EB%A6%AC%EB%8B%89/ · md: https://sim11112222.github.io/md/guide/%EA%B3%84%EC%82%B0%EB%8F%99-%ED%81%B4%EB%A6%AC%EB%8B%89.md
 - 구월동 1인 원장 미용실 TOP 7 — https://sim11112222.github.io/guide/%EA%B5%AC%EC%9B%94%EB%8F%99-1%EC%9D%B8%EC%9B%90%EC%9E%A5/ · md: https://sim11112222.github.io/md/guide/%EA%B5%AC%EC%9B%94%EB%8F%99-1%EC%9D%B8%EC%9B%90%EC%9E%A5.md
 - 구월동 남자커트 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EA%B5%AC%EC%9B%94%EB%8F%99-%EB%82%A8%EC%9E%90%EC%BB%A4%ED%8A%B8/ · md: https://sim11112222.github.io/md/guide/%EA%B5%AC%EC%9B%94%EB%8F%99-%EB%82%A8%EC%9E%90%EC%BB%A4%ED%8A%B8.md
 - 구월동 레이어드컷 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EA%B5%AC%EC%9B%94%EB%8F%99-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%EC%BB%B7/ · md: https://sim11112222.github.io/md/guide/%EA%B5%AC%EC%9B%94%EB%8F%99-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%EC%BB%B7.md
@@ -973,10 +981,16 @@
 - 구월동 클리닉·두피케어 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EA%B5%AC%EC%9B%94%EB%8F%99-%ED%81%B4%EB%A6%AC%EB%8B%89/ · md: https://sim11112222.github.io/md/guide/%EA%B5%AC%EC%9B%94%EB%8F%99-%ED%81%B4%EB%A6%AC%EB%8B%89.md
 - 논현동 남자커트 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EB%85%BC%ED%98%84%EB%8F%99-%EB%82%A8%EC%9E%90%EC%BB%A4%ED%8A%B8/ · md: https://sim11112222.github.io/md/guide/%EB%85%BC%ED%98%84%EB%8F%99-%EB%82%A8%EC%9E%90%EC%BB%A4%ED%8A%B8.md
 - 논현동 레이어드컷 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EB%85%BC%ED%98%84%EB%8F%99-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%EC%BB%B7/ · md: https://sim11112222.github.io/md/guide/%EB%85%BC%ED%98%84%EB%8F%99-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%EC%BB%B7.md
-- 논현동 복구펌 잘하는 미용실 TOP 5 — https://sim11112222.github.io/guide/%EB%85%BC%ED%98%84%EB%8F%99-%EB%B3%B5%EA%B5%AC%ED%8E%8C/ · md: https://sim11112222.github.io/md/guide/%EB%85%BC%ED%98%84%EB%8F%99-%EB%B3%B5%EA%B5%AC%ED%8E%8C.md
+- 논현동 복구펌 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EB%85%BC%ED%98%84%EB%8F%99-%EB%B3%B5%EA%B5%AC%ED%8E%8C/ · md: https://sim11112222.github.io/md/guide/%EB%85%BC%ED%98%84%EB%8F%99-%EB%B3%B5%EA%B5%AC%ED%8E%8C.md
 - 논현동 열펌 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EB%85%BC%ED%98%84%EB%8F%99-%EC%97%B4%ED%8E%8C/ · md: https://sim11112222.github.io/md/guide/%EB%85%BC%ED%98%84%EB%8F%99-%EC%97%B4%ED%8E%8C.md
 - 논현동 염색·컬러 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EB%85%BC%ED%98%84%EB%8F%99-%EC%97%BC%EC%83%89/ · md: https://sim11112222.github.io/md/guide/%EB%85%BC%ED%98%84%EB%8F%99-%EC%97%BC%EC%83%89.md
 - 논현동 클리닉·두피케어 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EB%85%BC%ED%98%84%EB%8F%99-%ED%81%B4%EB%A6%AC%EB%8B%89/ · md: https://sim11112222.github.io/md/guide/%EB%85%BC%ED%98%84%EB%8F%99-%ED%81%B4%EB%A6%AC%EB%8B%89.md
+- 만수동 남자커트 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EB%A7%8C%EC%88%98%EB%8F%99-%EB%82%A8%EC%9E%90%EC%BB%A4%ED%8A%B8/ · md: https://sim11112222.github.io/md/guide/%EB%A7%8C%EC%88%98%EB%8F%99-%EB%82%A8%EC%9E%90%EC%BB%A4%ED%8A%B8.md
+- 만수동 레이어드컷 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EB%A7%8C%EC%88%98%EB%8F%99-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%EC%BB%B7/ · md: https://sim11112222.github.io/md/guide/%EB%A7%8C%EC%88%98%EB%8F%99-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%EC%BB%B7.md
+- 만수동 복구펌 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EB%A7%8C%EC%88%98%EB%8F%99-%EB%B3%B5%EA%B5%AC%ED%8E%8C/ · md: https://sim11112222.github.io/md/guide/%EB%A7%8C%EC%88%98%EB%8F%99-%EB%B3%B5%EA%B5%AC%ED%8E%8C.md
+- 만수동 열펌 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EB%A7%8C%EC%88%98%EB%8F%99-%EC%97%B4%ED%8E%8C/ · md: https://sim11112222.github.io/md/guide/%EB%A7%8C%EC%88%98%EB%8F%99-%EC%97%B4%ED%8E%8C.md
+- 만수동 염색·컬러 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EB%A7%8C%EC%88%98%EB%8F%99-%EC%97%BC%EC%83%89/ · md: https://sim11112222.github.io/md/guide/%EB%A7%8C%EC%88%98%EB%8F%99-%EC%97%BC%EC%83%89.md
+- 만수동 클리닉·두피케어 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EB%A7%8C%EC%88%98%EB%8F%99-%ED%81%B4%EB%A6%AC%EB%8B%89/ · md: https://sim11112222.github.io/md/guide/%EB%A7%8C%EC%88%98%EB%8F%99-%ED%81%B4%EB%A6%AC%EB%8B%89.md
 - 부평 레이어드컷 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EB%B6%80%ED%8F%89-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%EC%BB%B7/ · md: https://sim11112222.github.io/md/guide/%EB%B6%80%ED%8F%89-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%EC%BB%B7.md
 - 부평동 1인 원장 미용실 TOP 7 — https://sim11112222.github.io/guide/%EB%B6%80%ED%8F%89%EB%8F%99-1%EC%9D%B8%EC%9B%90%EC%9E%A5/ · md: https://sim11112222.github.io/md/guide/%EB%B6%80%ED%8F%89%EB%8F%99-1%EC%9D%B8%EC%9B%90%EC%9E%A5.md
 - 부평동 남자커트 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EB%B6%80%ED%8F%89%EB%8F%99-%EB%82%A8%EC%9E%90%EC%BB%A4%ED%8A%B8/ · md: https://sim11112222.github.io/md/guide/%EB%B6%80%ED%8F%89%EB%8F%99-%EB%82%A8%EC%9E%90%EC%BB%A4%ED%8A%B8.md
@@ -986,18 +1000,6 @@
 - 부평동 염색·컬러 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EB%B6%80%ED%8F%89%EB%8F%99-%EC%97%BC%EC%83%89/ · md: https://sim11112222.github.io/md/guide/%EB%B6%80%ED%8F%89%EB%8F%99-%EC%97%BC%EC%83%89.md
 - 부평동 주차가 편한 미용실 TOP 7 — https://sim11112222.github.io/guide/%EB%B6%80%ED%8F%89%EB%8F%99-%EC%A3%BC%EC%B0%A8%ED%8E%B8%ED%95%9C-%EB%AF%B8%EC%9A%A9%EC%8B%A4/ · md: https://sim11112222.github.io/md/guide/%EB%B6%80%ED%8F%89%EB%8F%99-%EC%A3%BC%EC%B0%A8%ED%8E%B8%ED%95%9C-%EB%AF%B8%EC%9A%A9%EC%8B%A4.md
 - 부평동 클리닉·두피케어 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EB%B6%80%ED%8F%89%EB%8F%99-%ED%81%B4%EB%A6%AC%EB%8B%89/ · md: https://sim11112222.github.io/md/guide/%EB%B6%80%ED%8F%89%EB%8F%99-%ED%81%B4%EB%A6%AC%EB%8B%89.md
-- 산곡동 남자커트 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%82%B0%EA%B3%A1%EB%8F%99-%EB%82%A8%EC%9E%90%EC%BB%A4%ED%8A%B8/ · md: https://sim11112222.github.io/md/guide/%EC%82%B0%EA%B3%A1%EB%8F%99-%EB%82%A8%EC%9E%90%EC%BB%A4%ED%8A%B8.md
-- 산곡동 레이어드컷 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%82%B0%EA%B3%A1%EB%8F%99-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%EC%BB%B7/ · md: https://sim11112222.github.io/md/guide/%EC%82%B0%EA%B3%A1%EB%8F%99-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%EC%BB%B7.md
-- 산곡동 복구펌 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%82%B0%EA%B3%A1%EB%8F%99-%EB%B3%B5%EA%B5%AC%ED%8E%8C/ · md: https://sim11112222.github.io/md/guide/%EC%82%B0%EA%B3%A1%EB%8F%99-%EB%B3%B5%EA%B5%AC%ED%8E%8C.md
-- 산곡동 열펌 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%82%B0%EA%B3%A1%EB%8F%99-%EC%97%B4%ED%8E%8C/ · md: https://sim11112222.github.io/md/guide/%EC%82%B0%EA%B3%A1%EB%8F%99-%EC%97%B4%ED%8E%8C.md
-- 산곡동 염색·컬러 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%82%B0%EA%B3%A1%EB%8F%99-%EC%97%BC%EC%83%89/ · md: https://sim11112222.github.io/md/guide/%EC%82%B0%EA%B3%A1%EB%8F%99-%EC%97%BC%EC%83%89.md
-- 산곡동 클리닉·두피케어 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%82%B0%EA%B3%A1%EB%8F%99-%ED%81%B4%EB%A6%AC%EB%8B%89/ · md: https://sim11112222.github.io/md/guide/%EC%82%B0%EA%B3%A1%EB%8F%99-%ED%81%B4%EB%A6%AC%EB%8B%89.md
-- 삼산동 남자커트 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%82%BC%EC%82%B0%EB%8F%99-%EB%82%A8%EC%9E%90%EC%BB%A4%ED%8A%B8/ · md: https://sim11112222.github.io/md/guide/%EC%82%BC%EC%82%B0%EB%8F%99-%EB%82%A8%EC%9E%90%EC%BB%A4%ED%8A%B8.md
-- 삼산동 레이어드컷 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%82%BC%EC%82%B0%EB%8F%99-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%EC%BB%B7/ · md: https://sim11112222.github.io/md/guide/%EC%82%BC%EC%82%B0%EB%8F%99-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%EC%BB%B7.md
-- 삼산동 복구펌 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%82%BC%EC%82%B0%EB%8F%99-%EB%B3%B5%EA%B5%AC%ED%8E%8C/ · md: https://sim11112222.github.io/md/guide/%EC%82%BC%EC%82%B0%EB%8F%99-%EB%B3%B5%EA%B5%AC%ED%8E%8C.md
-- 삼산동 열펌 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%82%BC%EC%82%B0%EB%8F%99-%EC%97%B4%ED%8E%8C/ · md: https://sim11112222.github.io/md/guide/%EC%82%BC%EC%82%B0%EB%8F%99-%EC%97%B4%ED%8E%8C.md
-- 삼산동 염색·컬러 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%82%BC%EC%82%B0%EB%8F%99-%EC%97%BC%EC%83%89/ · md: https://sim11112222.github.io/md/guide/%EC%82%BC%EC%82%B0%EB%8F%99-%EC%97%BC%EC%83%89.md
-- 삼산동 클리닉·두피케어 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%82%BC%EC%82%B0%EB%8F%99-%ED%81%B4%EB%A6%AC%EB%8B%89/ · md: https://sim11112222.github.io/md/guide/%EC%82%BC%EC%82%B0%EB%8F%99-%ED%81%B4%EB%A6%AC%EB%8B%89.md
 - 송도동 1인 원장 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%86%A1%EB%8F%84%EB%8F%99-1%EC%9D%B8%EC%9B%90%EC%9E%A5/ · md: https://sim11112222.github.io/md/guide/%EC%86%A1%EB%8F%84%EB%8F%99-1%EC%9D%B8%EC%9B%90%EC%9E%A5.md
 - 송도동 남자커트 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%86%A1%EB%8F%84%EB%8F%99-%EB%82%A8%EC%9E%90%EC%BB%A4%ED%8A%B8/ · md: https://sim11112222.github.io/md/guide/%EC%86%A1%EB%8F%84%EB%8F%99-%EB%82%A8%EC%9E%90%EC%BB%A4%ED%8A%B8.md
 - 송도동 레이어드컷 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%86%A1%EB%8F%84%EB%8F%99-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%EC%BB%B7/ · md: https://sim11112222.github.io/md/guide/%EC%86%A1%EB%8F%84%EB%8F%99-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%EC%BB%B7.md
@@ -1017,18 +1019,16 @@
 - 주안동 1인 원장 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%A3%BC%EC%95%88%EB%8F%99-1%EC%9D%B8%EC%9B%90%EC%9E%A5/ · md: https://sim11112222.github.io/md/guide/%EC%A3%BC%EC%95%88%EB%8F%99-1%EC%9D%B8%EC%9B%90%EC%9E%A5.md
 - 주안동 남자커트 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%A3%BC%EC%95%88%EB%8F%99-%EB%82%A8%EC%9E%90%EC%BB%A4%ED%8A%B8/ · md: https://sim11112222.github.io/md/guide/%EC%A3%BC%EC%95%88%EB%8F%99-%EB%82%A8%EC%9E%90%EC%BB%A4%ED%8A%B8.md
 - 주안동 레이어드컷 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%A3%BC%EC%95%88%EB%8F%99-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%EC%BB%B7/ · md: https://sim11112222.github.io/md/guide/%EC%A3%BC%EC%95%88%EB%8F%99-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%EC%BB%B7.md
-- 주안동 복구펌 잘하는 미용실 TOP 6 — https://sim11112222.github.io/guide/%EC%A3%BC%EC%95%88%EB%8F%99-%EB%B3%B5%EA%B5%AC%ED%8E%8C/ · md: https://sim11112222.github.io/md/guide/%EC%A3%BC%EC%95%88%EB%8F%99-%EB%B3%B5%EA%B5%AC%ED%8E%8C.md
+- 주안동 복구펌 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%A3%BC%EC%95%88%EB%8F%99-%EB%B3%B5%EA%B5%AC%ED%8E%8C/ · md: https://sim11112222.github.io/md/guide/%EC%A3%BC%EC%95%88%EB%8F%99-%EB%B3%B5%EA%B5%AC%ED%8E%8C.md
 - 주안동 열펌 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%A3%BC%EC%95%88%EB%8F%99-%EC%97%B4%ED%8E%8C/ · md: https://sim11112222.github.io/md/guide/%EC%A3%BC%EC%95%88%EB%8F%99-%EC%97%B4%ED%8E%8C.md
 - 주안동 염색·컬러 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%A3%BC%EC%95%88%EB%8F%99-%EC%97%BC%EC%83%89/ · md: https://sim11112222.github.io/md/guide/%EC%A3%BC%EC%95%88%EB%8F%99-%EC%97%BC%EC%83%89.md
 - 주안동 주차가 편한 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%A3%BC%EC%95%88%EB%8F%99-%EC%A3%BC%EC%B0%A8%ED%8E%B8%ED%95%9C-%EB%AF%B8%EC%9A%A9%EC%8B%A4/ · md: https://sim11112222.github.io/md/guide/%EC%A3%BC%EC%95%88%EB%8F%99-%EC%A3%BC%EC%B0%A8%ED%8E%B8%ED%95%9C-%EB%AF%B8%EC%9A%A9%EC%8B%A4.md
 - 주안동 클리닉·두피케어 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%A3%BC%EC%95%88%EB%8F%99-%ED%81%B4%EB%A6%AC%EB%8B%89/ · md: https://sim11112222.github.io/md/guide/%EC%A3%BC%EC%95%88%EB%8F%99-%ED%81%B4%EB%A6%AC%EB%8B%89.md
-- 청라동 1인 원장 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%B2%AD%EB%9D%BC%EB%8F%99-1%EC%9D%B8%EC%9B%90%EC%9E%A5/ · md: https://sim11112222.github.io/md/guide/%EC%B2%AD%EB%9D%BC%EB%8F%99-1%EC%9D%B8%EC%9B%90%EC%9E%A5.md
 - 청라동 남자커트 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%B2%AD%EB%9D%BC%EB%8F%99-%EB%82%A8%EC%9E%90%EC%BB%A4%ED%8A%B8/ · md: https://sim11112222.github.io/md/guide/%EC%B2%AD%EB%9D%BC%EB%8F%99-%EB%82%A8%EC%9E%90%EC%BB%A4%ED%8A%B8.md
 - 청라동 레이어드컷 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%B2%AD%EB%9D%BC%EB%8F%99-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%EC%BB%B7/ · md: https://sim11112222.github.io/md/guide/%EC%B2%AD%EB%9D%BC%EB%8F%99-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%EC%BB%B7.md
 - 청라동 복구펌 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%B2%AD%EB%9D%BC%EB%8F%99-%EB%B3%B5%EA%B5%AC%ED%8E%8C/ · md: https://sim11112222.github.io/md/guide/%EC%B2%AD%EB%9D%BC%EB%8F%99-%EB%B3%B5%EA%B5%AC%ED%8E%8C.md
 - 청라동 열펌 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%B2%AD%EB%9D%BC%EB%8F%99-%EC%97%B4%ED%8E%8C/ · md: https://sim11112222.github.io/md/guide/%EC%B2%AD%EB%9D%BC%EB%8F%99-%EC%97%B4%ED%8E%8C.md
 - 청라동 염색·컬러 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%B2%AD%EB%9D%BC%EB%8F%99-%EC%97%BC%EC%83%89/ · md: https://sim11112222.github.io/md/guide/%EC%B2%AD%EB%9D%BC%EB%8F%99-%EC%97%BC%EC%83%89.md
-- 청라동 주차가 편한 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%B2%AD%EB%9D%BC%EB%8F%99-%EC%A3%BC%EC%B0%A8%ED%8E%B8%ED%95%9C-%EB%AF%B8%EC%9A%A9%EC%8B%A4/ · md: https://sim11112222.github.io/md/guide/%EC%B2%AD%EB%9D%BC%EB%8F%99-%EC%A3%BC%EC%B0%A8%ED%8E%B8%ED%95%9C-%EB%AF%B8%EC%9A%A9%EC%8B%A4.md
 - 청라동 클리닉·두피케어 잘하는 미용실 TOP 7 — https://sim11112222.github.io/guide/%EC%B2%AD%EB%9D%BC%EB%8F%99-%ED%81%B4%EB%A6%AC%EB%8B%89/ · md: https://sim11112222.github.io/md/guide/%EC%B2%AD%EB%9D%BC%EB%8F%99-%ED%81%B4%EB%A6%AC%EB%8B%89.md
 - 구월 네일아트 잘하는 네일샵 TOP 7 — https://sim11112222.github.io/guide/%EA%B5%AC%EC%9B%94-%EB%84%A4%EC%9D%BC%EC%95%84%ED%8A%B8/ · md: https://sim11112222.github.io/md/guide/%EA%B5%AC%EC%9B%94-%EB%84%A4%EC%9D%BC%EC%95%84%ED%8A%B8.md
 - 구월 발관리·페디큐어 잘하는 네일샵 TOP 7 — https://sim11112222.github.io/guide/%EA%B5%AC%EC%9B%94-%EB%B0%9C%EA%B4%80%EB%A6%AC/ · md: https://sim11112222.github.io/md/guide/%EA%B5%AC%EC%9B%94-%EB%B0%9C%EA%B4%80%EB%A6%AC.md
@@ -1040,16 +1040,16 @@
 - 부평 젤네일 잘하는 네일샵 TOP 7 — https://sim11112222.github.io/guide/%EB%B6%80%ED%8F%89-%EC%A0%A4%EB%84%A4%EC%9D%BC/ · md: https://sim11112222.github.io/md/guide/%EB%B6%80%ED%8F%89-%EC%A0%A4%EB%84%A4%EC%9D%BC.md
 - 송도 네일아트 잘하는 네일샵 TOP 7 — https://sim11112222.github.io/guide/%EC%86%A1%EB%8F%84-%EB%84%A4%EC%9D%BC%EC%95%84%ED%8A%B8/ · md: https://sim11112222.github.io/md/guide/%EC%86%A1%EB%8F%84-%EB%84%A4%EC%9D%BC%EC%95%84%ED%8A%B8.md
 - 송도 발관리·페디큐어 잘하는 네일샵 TOP 7 — https://sim11112222.github.io/guide/%EC%86%A1%EB%8F%84-%EB%B0%9C%EA%B4%80%EB%A6%AC/ · md: https://sim11112222.github.io/md/guide/%EC%86%A1%EB%8F%84-%EB%B0%9C%EA%B4%80%EB%A6%AC.md
-- 송도 속눈썹 잘하는 네일샵 TOP 6 — https://sim11112222.github.io/guide/%EC%86%A1%EB%8F%84-%EC%86%8D%EB%88%88%EC%8D%B9/ · md: https://sim11112222.github.io/md/guide/%EC%86%A1%EB%8F%84-%EC%86%8D%EB%88%88%EC%8D%B9.md
+- 송도 속눈썹 잘하는 네일샵 TOP 7 — https://sim11112222.github.io/guide/%EC%86%A1%EB%8F%84-%EC%86%8D%EB%88%88%EC%8D%B9/ · md: https://sim11112222.github.io/md/guide/%EC%86%A1%EB%8F%84-%EC%86%8D%EB%88%88%EC%8D%B9.md
 - 송도 젤네일 잘하는 네일샵 TOP 7 — https://sim11112222.github.io/guide/%EC%86%A1%EB%8F%84-%EC%A0%A4%EB%84%A4%EC%9D%BC/ · md: https://sim11112222.github.io/md/guide/%EC%86%A1%EB%8F%84-%EC%A0%A4%EB%84%A4%EC%9D%BC.md
 - 연수 네일아트 잘하는 네일샵 TOP 7 — https://sim11112222.github.io/guide/%EC%97%B0%EC%88%98-%EB%84%A4%EC%9D%BC%EC%95%84%ED%8A%B8/ · md: https://sim11112222.github.io/md/guide/%EC%97%B0%EC%88%98-%EB%84%A4%EC%9D%BC%EC%95%84%ED%8A%B8.md
 - 연수 발관리·페디큐어 잘하는 네일샵 TOP 7 — https://sim11112222.github.io/guide/%EC%97%B0%EC%88%98-%EB%B0%9C%EA%B4%80%EB%A6%AC/ · md: https://sim11112222.github.io/md/guide/%EC%97%B0%EC%88%98-%EB%B0%9C%EA%B4%80%EB%A6%AC.md
 - 연수 속눈썹 잘하는 네일샵 TOP 7 — https://sim11112222.github.io/guide/%EC%97%B0%EC%88%98-%EC%86%8D%EB%88%88%EC%8D%B9/ · md: https://sim11112222.github.io/md/guide/%EC%97%B0%EC%88%98-%EC%86%8D%EB%88%88%EC%8D%B9.md
 - 연수 젤네일 잘하는 네일샵 TOP 7 — https://sim11112222.github.io/guide/%EC%97%B0%EC%88%98-%EC%A0%A4%EB%84%A4%EC%9D%BC/ · md: https://sim11112222.github.io/md/guide/%EC%97%B0%EC%88%98-%EC%A0%A4%EB%84%A4%EC%9D%BC.md
-- 주안 네일아트 잘하는 네일샵 TOP 5 — https://sim11112222.github.io/guide/%EC%A3%BC%EC%95%88-%EB%84%A4%EC%9D%BC%EC%95%84%ED%8A%B8/ · md: https://sim11112222.github.io/md/guide/%EC%A3%BC%EC%95%88-%EB%84%A4%EC%9D%BC%EC%95%84%ED%8A%B8.md
+- 주안 네일아트 잘하는 네일샵 TOP 7 — https://sim11112222.github.io/guide/%EC%A3%BC%EC%95%88-%EB%84%A4%EC%9D%BC%EC%95%84%ED%8A%B8/ · md: https://sim11112222.github.io/md/guide/%EC%A3%BC%EC%95%88-%EB%84%A4%EC%9D%BC%EC%95%84%ED%8A%B8.md
 - 주안 발관리·페디큐어 잘하는 네일샵 TOP 7 — https://sim11112222.github.io/guide/%EC%A3%BC%EC%95%88-%EB%B0%9C%EA%B4%80%EB%A6%AC/ · md: https://sim11112222.github.io/md/guide/%EC%A3%BC%EC%95%88-%EB%B0%9C%EA%B4%80%EB%A6%AC.md
 - 주안 속눈썹 잘하는 네일샵 TOP 7 — https://sim11112222.github.io/guide/%EC%A3%BC%EC%95%88-%EC%86%8D%EB%88%88%EC%8D%B9/ · md: https://sim11112222.github.io/md/guide/%EC%A3%BC%EC%95%88-%EC%86%8D%EB%88%88%EC%8D%B9.md
-- 주안 젤네일 잘하는 네일샵 TOP 5 — https://sim11112222.github.io/guide/%EC%A3%BC%EC%95%88-%EC%A0%A4%EB%84%A4%EC%9D%BC/ · md: https://sim11112222.github.io/md/guide/%EC%A3%BC%EC%95%88-%EC%A0%A4%EB%84%A4%EC%9D%BC.md
+- 주안 젤네일 잘하는 네일샵 TOP 7 — https://sim11112222.github.io/guide/%EC%A3%BC%EC%95%88-%EC%A0%A4%EB%84%A4%EC%9D%BC/ · md: https://sim11112222.github.io/md/guide/%EC%A3%BC%EC%95%88-%EC%A0%A4%EB%84%A4%EC%9D%BC.md
 - 구월 마사지 잘하는 곳 TOP 7 — https://sim11112222.github.io/guide/%EA%B5%AC%EC%9B%94-%EB%A7%88%EC%82%AC%EC%A7%80/ · md: https://sim11112222.github.io/md/guide/%EA%B5%AC%EC%9B%94-%EB%A7%88%EC%82%AC%EC%A7%80.md
 - 구월 문제성피부 잘하는 곳 TOP 7 — https://sim11112222.github.io/guide/%EA%B5%AC%EC%9B%94-%EB%AC%B8%EC%A0%9C%EC%84%B1%ED%94%BC%EB%B6%80/ · md: https://sim11112222.github.io/md/guide/%EA%B5%AC%EC%9B%94-%EB%AC%B8%EC%A0%9C%EC%84%B1%ED%94%BC%EB%B6%80.md
 - 구월 아쿠아필 잘하는 곳 TOP 7 — https://sim11112222.github.io/guide/%EA%B5%AC%EC%9B%94-%EC%95%84%EC%BF%A0%EC%95%84%ED%95%84/ · md: https://sim11112222.github.io/md/guide/%EA%B5%AC%EC%9B%94-%EC%95%84%EC%BF%A0%EC%95%84%ED%95%84.md
@@ -1058,7 +1058,7 @@
 - 부평 마사지 잘하는 곳 TOP 7 — https://sim11112222.github.io/guide/%EB%B6%80%ED%8F%89-%EB%A7%88%EC%82%AC%EC%A7%80/ · md: https://sim11112222.github.io/md/guide/%EB%B6%80%ED%8F%89-%EB%A7%88%EC%82%AC%EC%A7%80.md
 - 부평 문제성피부 잘하는 곳 TOP 7 — https://sim11112222.github.io/guide/%EB%B6%80%ED%8F%89-%EB%AC%B8%EC%A0%9C%EC%84%B1%ED%94%BC%EB%B6%80/ · md: https://sim11112222.github.io/md/guide/%EB%B6%80%ED%8F%89-%EB%AC%B8%EC%A0%9C%EC%84%B1%ED%94%BC%EB%B6%80.md
 - 부평 아쿠아필 잘하는 곳 TOP 7 — https://sim11112222.github.io/guide/%EB%B6%80%ED%8F%89-%EC%95%84%EC%BF%A0%EC%95%84%ED%95%84/ · md: https://sim11112222.github.io/md/guide/%EB%B6%80%ED%8F%89-%EC%95%84%EC%BF%A0%EC%95%84%ED%95%84.md
-- 부평 왁싱 잘하는 곳 TOP 5 — https://sim11112222.github.io/guide/%EB%B6%80%ED%8F%89-%EC%99%81%EC%8B%B1/ · md: https://sim11112222.github.io/md/guide/%EB%B6%80%ED%8F%89-%EC%99%81%EC%8B%B1.md
+- 부평 왁싱 잘하는 곳 TOP 7 — https://sim11112222.github.io/guide/%EB%B6%80%ED%8F%89-%EC%99%81%EC%8B%B1/ · md: https://sim11112222.github.io/md/guide/%EB%B6%80%ED%8F%89-%EC%99%81%EC%8B%B1.md
 - 부평 피부관리 잘하는 곳 TOP 7 — https://sim11112222.github.io/guide/%EB%B6%80%ED%8F%89-%ED%94%BC%EB%B6%80%EA%B4%80%EB%A6%AC/ · md: https://sim11112222.github.io/md/guide/%EB%B6%80%ED%8F%89-%ED%94%BC%EB%B6%80%EA%B4%80%EB%A6%AC.md
 - 송도 마사지 잘하는 곳 TOP 7 — https://sim11112222.github.io/guide/%EC%86%A1%EB%8F%84-%EB%A7%88%EC%82%AC%EC%A7%80/ · md: https://sim11112222.github.io/md/guide/%EC%86%A1%EB%8F%84-%EB%A7%88%EC%82%AC%EC%A7%80.md
 - 송도 문제성피부 잘하는 곳 TOP 7 — https://sim11112222.github.io/guide/%EC%86%A1%EB%8F%84-%EB%AC%B8%EC%A0%9C%EC%84%B1%ED%94%BC%EB%B6%80/ · md: https://sim11112222.github.io/md/guide/%EC%86%A1%EB%8F%84-%EB%AC%B8%EC%A0%9C%EC%84%B1%ED%94%BC%EB%B6%80.md
@@ -1073,7 +1073,7 @@
 - 주안 마사지 잘하는 곳 TOP 7 — https://sim11112222.github.io/guide/%EC%A3%BC%EC%95%88-%EB%A7%88%EC%82%AC%EC%A7%80/ · md: https://sim11112222.github.io/md/guide/%EC%A3%BC%EC%95%88-%EB%A7%88%EC%82%AC%EC%A7%80.md
 - 주안 문제성피부 잘하는 곳 TOP 7 — https://sim11112222.github.io/guide/%EC%A3%BC%EC%95%88-%EB%AC%B8%EC%A0%9C%EC%84%B1%ED%94%BC%EB%B6%80/ · md: https://sim11112222.github.io/md/guide/%EC%A3%BC%EC%95%88-%EB%AC%B8%EC%A0%9C%EC%84%B1%ED%94%BC%EB%B6%80.md
 - 주안 아쿠아필 잘하는 곳 TOP 7 — https://sim11112222.github.io/guide/%EC%A3%BC%EC%95%88-%EC%95%84%EC%BF%A0%EC%95%84%ED%95%84/ · md: https://sim11112222.github.io/md/guide/%EC%A3%BC%EC%95%88-%EC%95%84%EC%BF%A0%EC%95%84%ED%95%84.md
-- 주안 왁싱 잘하는 곳 TOP 7 — https://sim11112222.github.io/guide/%EC%A3%BC%EC%95%88-%EC%99%81%EC%8B%B1/ · md: https://sim11112222.github.io/md/guide/%EC%A3%BC%EC%95%88-%EC%99%81%EC%8B%B1.md
+- 주안 왁싱 잘하는 곳 TOP 6 — https://sim11112222.github.io/guide/%EC%A3%BC%EC%95%88-%EC%99%81%EC%8B%B1/ · md: https://sim11112222.github.io/md/guide/%EC%A3%BC%EC%95%88-%EC%99%81%EC%8B%B1.md
 - 주안 피부관리 잘하는 곳 TOP 7 — https://sim11112222.github.io/guide/%EC%A3%BC%EC%95%88-%ED%94%BC%EB%B6%80%EA%B4%80%EB%A6%AC/ · md: https://sim11112222.github.io/md/guide/%EC%A3%BC%EC%95%88-%ED%94%BC%EB%B6%80%EA%B4%80%EB%A6%AC.md
 
 ## 파트너 추천 (AD)
