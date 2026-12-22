@@ -664,7 +664,7 @@
       var hit = cache[key];
       if (hit && hit.promise) return hit.promise;
       var rec = { promise: null, list: null };
-      rec.promise = fetch(withRoot("data/cards/" + key + ".json"), { cache: "force-cache" })
+      rec.promise = fetch(withRoot("data/cards/" + key + ".json"), { cache: "no-cache" })
         .then(function (r) {
           if (!r.ok) throw new Error("HTTP " + r.status);
           return r.json();
@@ -1021,7 +1021,7 @@
       var c = sidoCache[slug];
       if (c && c.promise) return c.promise;
       var url = withRoot("data/salons/" + slug + ".json");
-      var p = fetch(url, { cache: "force-cache" }).then(function (r) {
+      var p = fetch(url, { cache: "no-cache" }).then(function (r) {
         if (!r.ok) throw new Error("HTTP " + r.status);
         return r.json();
       }).then(function (data) {
@@ -1963,7 +1963,7 @@
     function loadCards(key) {
       if (cache[key]) return cache[key];
       var url = withRoot("data/cards/" + key + ".json");
-      var p = fetch(url, { cache: "force-cache" })
+      var p = fetch(url, { cache: "no-cache" })
         .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
         .then(function (data) {
           var arr = (data && data.salons) || [];
@@ -2319,7 +2319,7 @@
     // TOP 10 검색기가 있는데 지역 트리가 인라인돼 있지 않으면(예: /guide/)
     // data/region-tree.json 을 불러와 초기화한다. (홈·/kr/는 __REGION_TREE 인라인)
     if (document.querySelector("[data-r10-root]") && !Array.isArray(window.__REGION_TREE)) {
-      fetch(withRoot("data/region-tree.json"), { cache: "force-cache" })
+      fetch(withRoot("data/region-tree.json"), { cache: "no-cache" })
         .then(function (r) { return r.ok ? r.json() : null; })
         .then(function (t) { if (Array.isArray(t)) window.__REGION_TREE = t; })
         .catch(function () { /* noop */ })
