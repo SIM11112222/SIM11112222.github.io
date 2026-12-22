@@ -1,6 +1,6 @@
 # 뷰티디렉 — 마크다운 안내
 
-> 전국 미용실·네일·피부 매장 12412곳과 AI 추천 가이드 118개를 시도·시군구·동별로 정리한 디렉토리입니다. 모든 페이지는 HTML과 같은 내용의 마크다운을 제공합니다. 기준일 2026-12-21.
+> 전국 미용실·네일·피부 매장 12412곳과 AI 추천 가이드 117개를 시도·시군구·동별로 정리한 디렉토리입니다. 모든 페이지는 HTML과 같은 내용의 마크다운을 제공합니다. 기준일 2026-12-21.
 
 ## 전국 지역
 
@@ -748,7 +748,6 @@
 - [만수동 열펌 잘하는 미용실 TOP 7](https://sim11112222.github.io/md/guide/%EB%A7%8C%EC%88%98%EB%8F%99-%EC%97%B4%ED%8E%8C.md) — HTML: https://sim11112222.github.io/guide/%EB%A7%8C%EC%88%98%EB%8F%99-%EC%97%B4%ED%8E%8C/
 - [만수동 염색·컬러 잘하는 미용실 TOP 7](https://sim11112222.github.io/md/guide/%EB%A7%8C%EC%88%98%EB%8F%99-%EC%97%BC%EC%83%89.md) — HTML: https://sim11112222.github.io/guide/%EB%A7%8C%EC%88%98%EB%8F%99-%EC%97%BC%EC%83%89/
 - [만수동 클리닉·두피케어 잘하는 미용실 TOP 7](https://sim11112222.github.io/md/guide/%EB%A7%8C%EC%88%98%EB%8F%99-%ED%81%B4%EB%A6%AC%EB%8B%89.md) — HTML: https://sim11112222.github.io/guide/%EB%A7%8C%EC%88%98%EB%8F%99-%ED%81%B4%EB%A6%AC%EB%8B%89/
-- [부평 레이어드컷 잘하는 미용실 TOP 7](https://sim11112222.github.io/md/guide/%EB%B6%80%ED%8F%89-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%EC%BB%B7.md) — HTML: https://sim11112222.github.io/guide/%EB%B6%80%ED%8F%89-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%EC%BB%B7/
 - [부평동 1인 원장 미용실 TOP 7](https://sim11112222.github.io/md/guide/%EB%B6%80%ED%8F%89%EB%8F%99-1%EC%9D%B8%EC%9B%90%EC%9E%A5.md) — HTML: https://sim11112222.github.io/guide/%EB%B6%80%ED%8F%89%EB%8F%99-1%EC%9D%B8%EC%9B%90%EC%9E%A5/
 - [부평동 남자커트 잘하는 미용실 TOP 7](https://sim11112222.github.io/md/guide/%EB%B6%80%ED%8F%89%EB%8F%99-%EB%82%A8%EC%9E%90%EC%BB%A4%ED%8A%B8.md) — HTML: https://sim11112222.github.io/guide/%EB%B6%80%ED%8F%89%EB%8F%99-%EB%82%A8%EC%9E%90%EC%BB%A4%ED%8A%B8/
 - [부평동 레이어드컷 잘하는 미용실 TOP 7](https://sim11112222.github.io/md/guide/%EB%B6%80%ED%8F%89%EB%8F%99-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%EC%BB%B7.md) — HTML: https://sim11112222.github.io/guide/%EB%B6%80%ED%8F%89%EB%8F%99-%EB%A0%88%EC%9D%B4%EC%96%B4%EB%93%9C%EC%BB%B7/
@@ -3143,7 +3142,6 @@
 - [신애에스테틱](https://sim11112222.github.io/md/p/skin/1490125128.md) — 인천광역시 연수구 송도동 (피부·에스테틱)
 - [아티엘라스킨 솔에스테틱 인천점](https://sim11112222.github.io/md/p/skin/1573509865.md) — 인천광역시 연수구 송도동 (피부·에스테틱)
 - [보건스킨케어](https://sim11112222.github.io/md/p/skin/1557244482.md) — 인천광역시 연수구 동춘동 (피부·에스테틱)
-- [엠트헤어 부평본점](https://sim11112222.github.io/md/p/hair/1888756949.md) — 인천광역시 부평구 부평동 (미용실)
 - [리안헤어 부평시장역점](https://sim11112222.github.io/md/p/hair/64887310.md) — 인천광역시 부평구 부평동 (미용실)
 - [이철헤어커커 인천삼산롯데마트점](https://sim11112222.github.io/md/p/hair/36285800.md) — 인천광역시 부평구 삼산동 (미용실)
 - [휴이엠헤어 부평점](https://sim11112222.github.io/md/p/hair/37072479.md) — 인천광역시 부평구 부평동 (미용실)
@@ -3177,6 +3175,7 @@
 - [에이바헤어 부평역점](https://sim11112222.github.io/md/p/hair/1659861093.md) — 인천광역시 부평구 부평동 (미용실)
 - [헤어반 부평점](https://sim11112222.github.io/md/p/hair/1500866655.md) — 인천광역시 부평구 부평동 (미용실)
 - [위리움헤어 삼산동점](https://sim11112222.github.io/md/p/hair/1274696219.md) — 인천광역시 부평구 삼산동 (미용실)
+- [엠트헤어 부평본점](https://sim11112222.github.io/md/p/hair/1888756949.md) — 인천광역시 부평구 부평동 (미용실)
 - [고정현헤어 부평점](https://sim11112222.github.io/md/p/hair/19963837.md) — 인천광역시 부평구 산곡동 (미용실)
 - [앤스마리스](https://sim11112222.github.io/md/p/hair/38309843.md) — 인천광역시 부평구 삼산동 (미용실)
 - [헤어원픽 본점](https://sim11112222.github.io/md/p/hair/35664704.md) — 인천광역시 부평구 부평동 (미용실)
