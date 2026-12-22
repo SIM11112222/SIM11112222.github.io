@@ -581,13 +581,13 @@
       return rec.promise;
     }
     function ensureLoaded(resetLimit) {
-      var key = activeSido || "_all";
+      var key = activeSido || "all";
       if (resetLimit) limit = PAGE;
       if (curKey === key && curList) { render(); return; }
       var seq = ++reqSeq;
       curKey = key;
       curList = null;
-      setStatus(key === "_all" ? "전체 매장 목록을 불러오는 중…" : "지역 매장 목록을 불러오는 중…");
+      setStatus(key === "all" ? "전체 매장 목록을 불러오는 중…" : "지역 매장 목록을 불러오는 중…");
       listEl.classList.add("is-loading");
       loadKey(key).then(function (arr) {
         if (seq !== reqSeq) return;
