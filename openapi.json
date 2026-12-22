@@ -121,7 +121,7 @@
         ],
         "operationId": "getSalonsBySido",
         "summary": "시도별 전체 살롱 데이터(상세)",
-        "description": "시도 하나의 전체 살롱 상세 레코드. 시도 슬러그: seoul, busan, daegu, incheon, gwangju, daejeon, ulsan, sejong, gyeonggi, gangwon, chungbuk, chungnam, jeonbuk, jeonnam, gyeongbuk, gyeongnam, jeju. 기준일 2026-12-21.",
+        "description": "시도 하나의 전체 살롱 상세 레코드. 시도 슬러그: gangwon, gyeonggi, gyeongnam, gyeongbuk, gwangju, daegu, daejeon, busan, seoul, sejong, ulsan, incheon, jeonnam, jeonbuk, jeju, chungnam, chungbuk. 기준일 2026-12-21.",
         "parameters": [
           {
             "name": "sido_slug",
@@ -130,23 +130,23 @@
             "schema": {
               "type": "string",
               "enum": [
-                "seoul",
-                "busan",
-                "daegu",
-                "incheon",
-                "gwangju",
-                "daejeon",
-                "ulsan",
-                "sejong",
-                "gyeonggi",
                 "gangwon",
-                "chungbuk",
-                "chungnam",
-                "jeonbuk",
-                "jeonnam",
-                "gyeongbuk",
+                "gyeonggi",
                 "gyeongnam",
-                "jeju"
+                "gyeongbuk",
+                "gwangju",
+                "daegu",
+                "daejeon",
+                "busan",
+                "seoul",
+                "sejong",
+                "ulsan",
+                "incheon",
+                "jeonnam",
+                "jeonbuk",
+                "jeju",
+                "chungnam",
+                "chungbuk"
               ]
             },
             "description": "시도 슬러그 (예: seoul, gyeonggi, gangwon)"

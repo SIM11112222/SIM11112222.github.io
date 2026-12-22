@@ -206,7 +206,39 @@
   }
 
   function regionTree() {
-    return Array.isArray(window.__REGION_TREE) ? window.__REGION_TREE : [];
+    if (!Array.isArray(window.__REGION_TREE)) return [];
+    if (!window.__REGION_TREE_SORTED) {
+      window.__REGION_TREE = sortRegionTree(window.__REGION_TREE);
+      window.__REGION_TREE_SORTED = true;
+    }
+    return window.__REGION_TREE;
+  }
+  /* 한국어 가나다순 비교 — 시/도·시/군/구·동 이름 전체에 일관되게 적용한다.
+     (옵션 라벨에 " (550곳)" 접미사가 붙어도 정렬은 이름(n) 기준) */
+  function cmpKo(a, b) {
+    return String(a == null ? "" : a).localeCompare(String(b == null ? "" : b), "ko");
+  }
+  function sortRegionTree(tree) {
+    return (Array.isArray(tree) ? tree : []).map(function (s) {
+      var sj = {};
+      for (var sk in s) sj[sk] = s[sk];
+      sj.g = (s.g || []).slice().sort(function (a, b) { return cmpKo(a.n, b.n); }).map(function (g) {
+        if (!Array.isArray(g.d)) return g;
+        var gj = {};
+        for (var gk in g) gj[gk] = g[gk];
+        gj.d = g.d.slice().sort(cmpKo);
+        return gj;
+      });
+      return sj;
+    }).sort(function (a, b) { return cmpKo(a.n, b.n); });
+  }
+  function sortSlotTree(tree) {
+    return (Array.isArray(tree) ? tree : []).map(function (s) {
+      var sj = {};
+      for (var sk in s) sj[sk] = s[sk];
+      sj.g = (s.g || []).slice().sort(function (a, b) { return cmpKo(a.n, b.n); });
+      return sj;
+    }).sort(function (a, b) { return cmpKo(a.n, b.n); });
   }
   // 페이지 루트 기준 상대경로(홈="", /guide/=".."). body[data-root] 에서 읽는다.
   function pageRoot() {
@@ -1468,7 +1500,7 @@
   function initSlotCheck() {
     var panel = document.querySelector("[data-slot-check]");
     if (!panel) return;
-    var tree = Array.isArray(window.__SLOT_TREE) ? window.__SLOT_TREE : [];
+    var tree = sortSlotTree(Array.isArray(window.__SLOT_TREE) ? window.__SLOT_TREE : []);
     if (!tree.length) return;
     var cs = cascadeSelects(panel);
     var catBtns = Array.prototype.slice.call(panel.querySelectorAll("[data-slot-cat]"));
@@ -1489,6 +1521,7 @@
           if (!seen[d]) { seen[d] = true; out.push({ v: d, t: d }); }
         });
       });
+      out.sort(function (a, b) { return cmpKo(a.t, b.t); });
       return out;
     }
 
