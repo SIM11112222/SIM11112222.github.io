@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T22:02:05+09:00",
+  "generated_at": "2026-12-23T19:22:25+09:00",
   "updated_at": "2026-12-21",
   "sido_count": 17,
   "sidos_with_data": 17,
   "sigungus_with_data": 230,
   "counts": {
-    "hair": 6264,
+    "hair": 6265,
     "nail": 3357,
     "skin": 2791
   },
@@ -4914,11 +4914,11 @@
       "short": "인천",
       "slug": "incheon",
       "counts": {
-        "hair": 4043,
+        "hair": 4044,
         "nail": 1321,
         "skin": 655
       },
-      "total": 6019,
+      "total": 6020,
       "sigungus": [
         {
           "name": "강화군",
@@ -5230,11 +5230,11 @@
           "name": "연수구",
           "slug": "yeonsu",
           "counts": {
-            "hair": 501,
+            "hair": 502,
             "nail": 211,
             "skin": 99
           },
-          "total": 811,
+          "total": 812,
           "dongs": {
             "hair": [
               "동춘3동",

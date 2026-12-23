@@ -19,7 +19,7 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://sim11112222.github.io/sitemap.xml
+Sitemap: https://beautydirec.com/sitemap.xml
 
-# LLM 안내: https://sim11112222.github.io/llms.txt
-# 전체 안내: https://sim11112222.github.io/llms-full.txt
+# LLM 안내: https://beautydirec.com/llms.txt
+# 전체 안내: https://beautydirec.com/llms-full.txt
