@@ -1,6 +1,6 @@
 # 경기도 구리시 네일샵 (10곳)
 
-> 경기도 구리시의 네일샵 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-21.
+> 경기도 구리시의 네일샵 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-23.
 
 - 페이지: https://beautydirec.com/gyeonggi/guri/nail/
 - 마크다운: https://beautydirec.com/md/gyeonggi/guri/nail.md

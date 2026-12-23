@@ -1,6 +1,6 @@
 # 인천광역시 옹진군 피부관리샵 (6곳)
 
-> 인천광역시 옹진군의 피부관리샵 6곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-21.
+> 인천광역시 옹진군의 피부관리샵 6곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-23.
 
 - 페이지: https://beautydirec.com/incheon/ongjin/skin/
 - 마크다운: https://beautydirec.com/md/incheon/ongjin/skin.md

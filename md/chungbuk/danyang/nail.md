@@ -1,6 +1,6 @@
 # 충청북도 단양군 네일샵 (2곳)
 
-> 충청북도 단양군의 네일샵 2곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-21.
+> 충청북도 단양군의 네일샵 2곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-23.
 
 - 페이지: https://beautydirec.com/chungbuk/danyang/nail/
 - 마크다운: https://beautydirec.com/md/chungbuk/danyang/nail.md

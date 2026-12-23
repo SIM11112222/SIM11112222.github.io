@@ -1,6 +1,6 @@
 # 전북특별자치도 군산시 네일샵 (10곳)
 
-> 전북특별자치도 군산시의 네일샵 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-21.
+> 전북특별자치도 군산시의 네일샵 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-23.
 
 - 페이지: https://beautydirec.com/jeonbuk/gunsan/nail/
 - 마크다운: https://beautydirec.com/md/jeonbuk/gunsan/nail.md

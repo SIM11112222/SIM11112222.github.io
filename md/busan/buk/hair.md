@@ -1,6 +1,6 @@
 # 부산광역시 북구 미용실 (10곳)
 
-> 부산광역시 북구의 미용실 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-21.
+> 부산광역시 북구의 미용실 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-23.
 
 - 페이지: https://beautydirec.com/busan/buk/hair/
 - 마크다운: https://beautydirec.com/md/busan/buk/hair.md

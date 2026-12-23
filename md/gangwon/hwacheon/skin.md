@@ -1,6 +1,6 @@
 # 강원특별자치도 화천군 피부관리샵 (7곳)
 
-> 강원특별자치도 화천군의 피부관리샵 7곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-21.
+> 강원특별자치도 화천군의 피부관리샵 7곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-23.
 
 - 페이지: https://beautydirec.com/gangwon/hwacheon/skin/
 - 마크다운: https://beautydirec.com/md/gangwon/hwacheon/skin.md

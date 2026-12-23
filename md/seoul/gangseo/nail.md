@@ -1,6 +1,6 @@
 # 서울특별시 강서구 네일샵 (10곳)
 
-> 서울특별시 강서구의 네일샵 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-21.
+> 서울특별시 강서구의 네일샵 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-23.
 
 - 페이지: https://beautydirec.com/seoul/gangseo/nail/
 - 마크다운: https://beautydirec.com/md/seoul/gangseo/nail.md

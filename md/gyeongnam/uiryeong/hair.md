@@ -1,6 +1,6 @@
 # 경상남도 의령군 미용실 (10곳)
 
-> 경상남도 의령군의 미용실 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-21.
+> 경상남도 의령군의 미용실 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-23.
 
 - 페이지: https://beautydirec.com/gyeongnam/uiryeong/hair/
 - 마크다운: https://beautydirec.com/md/gyeongnam/uiryeong/hair.md

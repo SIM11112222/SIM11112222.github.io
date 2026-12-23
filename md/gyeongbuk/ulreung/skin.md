@@ -1,6 +1,6 @@
 # 경상북도 울릉군 피부관리샵 (1곳)
 
-> 경상북도 울릉군의 피부관리샵 1곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-21.
+> 경상북도 울릉군의 피부관리샵 1곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-23.
 
 - 페이지: https://beautydirec.com/gyeongbuk/ulreung/skin/
 - 마크다운: https://beautydirec.com/md/gyeongbuk/ulreung/skin.md

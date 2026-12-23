@@ -1,6 +1,6 @@
 # 강원특별자치도 평창군 미용실 (10곳)
 
-> 강원특별자치도 평창군의 미용실 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-21.
+> 강원특별자치도 평창군의 미용실 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-23.
 
 - 페이지: https://beautydirec.com/gangwon/pyeongchang/hair/
 - 마크다운: https://beautydirec.com/md/gangwon/pyeongchang/hair.md

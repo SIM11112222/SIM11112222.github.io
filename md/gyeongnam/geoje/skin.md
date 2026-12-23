@@ -1,6 +1,6 @@
 # 경상남도 거제시 피부관리샵 (10곳)
 
-> 경상남도 거제시의 피부관리샵 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-21.
+> 경상남도 거제시의 피부관리샵 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-23.
 
 - 페이지: https://beautydirec.com/gyeongnam/geoje/skin/
 - 마크다운: https://beautydirec.com/md/gyeongnam/geoje/skin.md

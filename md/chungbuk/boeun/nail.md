@@ -1,6 +1,6 @@
 # 충청북도 보은군 네일샵 (7곳)
 
-> 충청북도 보은군의 네일샵 7곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-21.
+> 충청북도 보은군의 네일샵 7곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-23.
 
 - 페이지: https://beautydirec.com/chungbuk/boeun/nail/
 - 마크다운: https://beautydirec.com/md/chungbuk/boeun/nail.md

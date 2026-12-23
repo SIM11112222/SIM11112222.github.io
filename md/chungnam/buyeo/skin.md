@@ -1,6 +1,6 @@
 # 충청남도 부여군 피부관리샵 (10곳)
 
-> 충청남도 부여군의 피부관리샵 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-21.
+> 충청남도 부여군의 피부관리샵 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-23.
 
 - 페이지: https://beautydirec.com/chungnam/buyeo/skin/
 - 마크다운: https://beautydirec.com/md/chungnam/buyeo/skin.md

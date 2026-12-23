@@ -1,6 +1,6 @@
 # 전북특별자치도 남원시 미용실 (10곳)
 
-> 전북특별자치도 남원시의 미용실 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-21.
+> 전북특별자치도 남원시의 미용실 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-23.
 
 - 페이지: https://beautydirec.com/jeonbuk/namwon/hair/
 - 마크다운: https://beautydirec.com/md/jeonbuk/namwon/hair.md

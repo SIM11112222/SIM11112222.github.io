@@ -1,6 +1,6 @@
 # 경기도 안성시 피부관리샵 (10곳)
 
-> 경기도 안성시의 피부관리샵 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-21.
+> 경기도 안성시의 피부관리샵 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-23.
 
 - 페이지: https://beautydirec.com/gyeonggi/anseong/skin/
 - 마크다운: https://beautydirec.com/md/gyeonggi/anseong/skin.md

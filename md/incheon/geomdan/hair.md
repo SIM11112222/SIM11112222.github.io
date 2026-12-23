@@ -1,6 +1,6 @@
 # 인천광역시 검단구 미용실 (338곳)
 
-> 인천광역시 검단구의 미용실 338곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-21.
+> 인천광역시 검단구의 미용실 338곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-23.
 
 - 페이지: https://beautydirec.com/incheon/geomdan/hair/
 - 마크다운: https://beautydirec.com/md/incheon/geomdan/hair.md

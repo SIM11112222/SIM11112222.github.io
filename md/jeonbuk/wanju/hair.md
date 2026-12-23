@@ -1,6 +1,6 @@
 # 전북특별자치도 완주군 미용실 (10곳)
 
-> 전북특별자치도 완주군의 미용실 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-21.
+> 전북특별자치도 완주군의 미용실 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-23.
 
 - 페이지: https://beautydirec.com/jeonbuk/wanju/hair/
 - 마크다운: https://beautydirec.com/md/jeonbuk/wanju/hair.md

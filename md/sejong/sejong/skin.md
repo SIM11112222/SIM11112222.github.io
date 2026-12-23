@@ -1,6 +1,6 @@
 # 세종특별자치시 세종시 피부관리샵 (10곳)
 
-> 세종특별자치시 세종시의 피부관리샵 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-21.
+> 세종특별자치시 세종시의 피부관리샵 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-23.
 
 - 페이지: https://beautydirec.com/sejong/sejong/skin/
 - 마크다운: https://beautydirec.com/md/sejong/sejong/skin.md

@@ -1,6 +1,6 @@
 # 충청남도 아산시 미용실 (10곳)
 
-> 충청남도 아산시의 미용실 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-21.
+> 충청남도 아산시의 미용실 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-23.
 
 - 페이지: https://beautydirec.com/chungnam/asan/hair/
 - 마크다운: https://beautydirec.com/md/chungnam/asan/hair.md

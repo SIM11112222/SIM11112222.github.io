@@ -1,6 +1,6 @@
 # 인천광역시 미추홀구 네일샵 (211곳)
 
-> 인천광역시 미추홀구의 네일샵 211곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-21.
+> 인천광역시 미추홀구의 네일샵 211곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-23.
 
 - 페이지: https://beautydirec.com/incheon/michuhol/nail/
 - 마크다운: https://beautydirec.com/md/incheon/michuhol/nail.md

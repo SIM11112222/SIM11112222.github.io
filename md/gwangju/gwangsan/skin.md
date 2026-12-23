@@ -1,6 +1,6 @@
 # 광주광역시 광산구 피부관리샵 (10곳)
 
-> 광주광역시 광산구의 피부관리샵 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-21.
+> 광주광역시 광산구의 피부관리샵 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-23.
 
 - 페이지: https://beautydirec.com/gwangju/gwangsan/skin/
 - 마크다운: https://beautydirec.com/md/gwangju/gwangsan/skin.md

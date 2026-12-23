@@ -1,6 +1,6 @@
 # 인천광역시 서해구 미용실 (570곳)
 
-> 인천광역시 서해구의 미용실 570곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-21.
+> 인천광역시 서해구의 미용실 570곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-23.
 
 - 페이지: https://beautydirec.com/incheon/seohae/hair/
 - 마크다운: https://beautydirec.com/md/incheon/seohae/hair.md

@@ -1,6 +1,6 @@
 # 충청남도 청양군 네일샵 (5곳)
 
-> 충청남도 청양군의 네일샵 5곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-21.
+> 충청남도 청양군의 네일샵 5곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-23.
 
 - 페이지: https://beautydirec.com/chungnam/cheongyang/nail/
 - 마크다운: https://beautydirec.com/md/chungnam/cheongyang/nail.md

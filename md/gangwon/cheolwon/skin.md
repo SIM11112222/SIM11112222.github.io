@@ -1,6 +1,6 @@
 # 강원특별자치도 철원군 피부관리샵 (10곳)
 
-> 강원특별자치도 철원군의 피부관리샵 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-21.
+> 강원특별자치도 철원군의 피부관리샵 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-23.
 
 - 페이지: https://beautydirec.com/gangwon/cheolwon/skin/
 - 마크다운: https://beautydirec.com/md/gangwon/cheolwon/skin.md

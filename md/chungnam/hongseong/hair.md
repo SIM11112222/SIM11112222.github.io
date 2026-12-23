@@ -1,6 +1,6 @@
 # 충청남도 홍성군 미용실 (10곳)
 
-> 충청남도 홍성군의 미용실 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-21.
+> 충청남도 홍성군의 미용실 10곳입니다. 파트너 추천(광고) 0곳. 기준일 2026-12-23.
 
 - 페이지: https://beautydirec.com/chungnam/hongseong/hair/
 - 마크다운: https://beautydirec.com/md/chungnam/hongseong/hair.md
